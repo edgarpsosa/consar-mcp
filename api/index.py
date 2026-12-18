@@ -47,4 +47,14 @@ async def app(scope, receive, send):
         if ruta is not None:
             ruta = "/" + ruta.strip("/")
             scope = dict(scope, path=ruta, raw_path=ruta.encode(), query_string=urlencode([(k, v) for k, v in q if k != "ruta"]).encode())
+        if scope["path"] == "/mcp" and scope["method"] == "GET":
+            # Sin estado no hay nada que empujar al cliente: el canal de eventos sólo mandaría "ping" hasta agotar la función.
+            # A un navegador se le manda a la portada; a un cliente MCP, el 405 que prevé el protocolo.
+            acepta = dict(scope["headers"]).get(b"accept", b"").decode()
+            if "text/html" in acepta:
+                await send({"type": "http.response.start", "status": 307, "headers": [(b"location", b"/")]})
+            else:
+                await send({"type": "http.response.start", "status": 405, "headers": [(b"allow", b"POST"), (b"content-type", b"application/json")]})
+            await send({"type": "http.response.body", "body": b"" if "text/html" in acepta else b'{"error":"Este servidor MCP atiende por POST; no abre canal de eventos."}'})
+            return
     await _app(scope, receive, send)
