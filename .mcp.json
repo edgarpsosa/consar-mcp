@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "consar-normativo": {
+      "command": ".venv/bin/consar-mcp",
+      "args": []
+    }
+  }
+}

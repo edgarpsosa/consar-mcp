@@ -1,0 +1,1601 @@
+[
+ {
+  "id": 1114,
+  "titulo": "Ley de los Sistemas de Ahorro para el Retiro",
+  "tipo": "Leyes",
+  "fecha_dof": "2024-01-24",
+  "registro": "2023-06-19",
+  "posicion": 38,
+  "archivo": null,
+  "liga": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSAR.pdf",
+  "asociados": []
+ },
+ {
+  "id": 1115,
+  "titulo": "Ley del Seguro Social",
+  "tipo": "Leyes",
+  "fecha_dof": "1995-12-21",
+  "registro": "2023-06-19",
+  "posicion": 1,
+  "archivo": null,
+  "liga": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf",
+  "asociados": []
+ },
+ {
+  "id": 1116,
+  "titulo": "Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado",
+  "tipo": "Leyes",
+  "fecha_dof": "2007-03-31",
+  "registro": "2023-06-19",
+  "posicion": 23,
+  "archivo": null,
+  "liga": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISSSTE.pdf",
+  "asociados": []
+ },
+ {
+  "id": 1123,
+  "titulo": "Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores",
+  "tipo": "Leyes",
+  "fecha_dof": "1972-04-24",
+  "registro": "2023-06-19",
+  "posicion": 2,
+  "archivo": null,
+  "liga": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIFNVT.pdf",
+  "asociados": []
+ },
+ {
+  "id": 1124,
+  "titulo": "Ley de Protección y Defensa al Usuario de Servicios Financieros",
+  "tipo": "Leyes",
+  "fecha_dof": "1999-01-18",
+  "registro": "2023-06-19",
+  "posicion": 3,
+  "archivo": null,
+  "liga": "https://www.diputados.gob.mx/LeyesBiblio/pdf/64_090318.pdf",
+  "asociados": []
+ },
+ {
+  "id": 1147,
+  "titulo": "Reglamento Interior de la Comisión Nacional del Sistema de Ahorro para el Retiro",
+  "tipo": "Reglamentos",
+  "fecha_dof": "2021-12-23",
+  "registro": "2023-06-20",
+  "posicion": 37,
+  "archivo": "Reglamento_Interior_CONSAR_compilado_23_dic_2021.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1159,
+  "titulo": "DISPOSICIONES de carácter general en materia financiera de los Sistemas de Ahorro para el Retiro (CUF)",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2025-07-21",
+  "registro": "2023-07-11",
+  "posicion": 50,
+  "archivo": "CUF_20250723_c.pdf",
+  "liga": null,
+  "asociados": [
+   {
+    "id": 1382,
+    "titulo": "DISPOSICIONES de carácter general en materia financiera de los Sistemas de Ahorro para el Retiro",
+    "fecha_dof": "2019-09-18",
+    "archivo": "1 DISPOSICIONES en materia financiera CUF 20190918.pdf",
+    "liga": null
+   },
+   {
+    "id": 1380,
+    "titulo": "MODIFICACIONES y adiciones de la CUF",
+    "fecha_dof": "2020-03-03",
+    "archivo": null,
+    "liga": null
+   },
+   {
+    "id": 1379,
+    "titulo": "MODIFICACIONES y adiciones de la CUF",
+    "fecha_dof": "2020-09-07",
+    "archivo": null,
+    "liga": null
+   },
+   {
+    "id": 1377,
+    "titulo": "MODIFICACIONES Y adiciones de la CUF",
+    "fecha_dof": "2022-02-03",
+    "archivo": "4 DISPOSICIONES en materia financiera CUF 20220203.pdf",
+    "liga": null
+   },
+   {
+    "id": 1376,
+    "titulo": "MODIFICACIONES Y adiciones de la CUF",
+    "fecha_dof": "2022-03-29",
+    "archivo": "5 DISPOSICIONES en materia financiera CUF 20220329.pdf",
+    "liga": null
+   },
+   {
+    "id": 1375,
+    "titulo": "MODIFICACIONES Y adiciones de la CUF",
+    "fecha_dof": "2022-09-27",
+    "archivo": "6 DISPOSICIONES en materia financiera CUF 20220927.pdf",
+    "liga": null
+   },
+   {
+    "id": 1374,
+    "titulo": "MODIFICACIONES de la CUF",
+    "fecha_dof": "2022-12-27",
+    "archivo": null,
+    "liga": null
+   },
+   {
+    "id": 1373,
+    "titulo": "MODIFICACIONES Y adiciones de la CUF",
+    "fecha_dof": "2024-02-16",
+    "archivo": "8 DISPOSICIONES en materia financiera CUF 20240216.pdf",
+    "liga": null
+   },
+   {
+    "id": 1413,
+    "titulo": "MODIFICACIÓN a las Disposiciones de Carácter General en materia financiera de los Sistemas de Ahorro para el Retiro.",
+    "fecha_dof": "2024-05-22",
+    "archivo": "MODIFICACIÓN a las Disposiciones de Carácter General en materia financiera de los Sistemas de Ahorro",
+    "liga": null
+   }
+  ]
+ },
+ {
+  "id": 1160,
+  "titulo": "Disposiciones de carácter general que establecen el procedimiento para la construcción de los indicadores de rendimiento neto de las sociedades de inversión especializadas de fondos para el retiro (IRN)",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2024-04-23",
+  "registro": "2023-07-17",
+  "posicion": 59,
+  "archivo": "Disposiciones IRN compilación 20260225.pdf",
+  "liga": null,
+  "asociados": [
+   {
+    "id": 1385,
+    "titulo": "Disposiciones de carácter general para el Rendimiento Neto (IRN)",
+    "fecha_dof": "2022-06-02",
+    "archivo": "Disposiciones de carácter genral para el Rendimiento Neto (IRN) 20220602.pdf",
+    "liga": null
+   },
+   {
+    "id": 1359,
+    "titulo": "Modificaciones para el Rendimiento Neto (IRN)",
+    "fecha_dof": "2024-04-23",
+    "archivo": "MODIFICACIÓN IRN 20240423.pdf",
+    "liga": null
+   },
+   {
+    "id": 1432,
+    "titulo": "MODIFICACIONES y adiciones a las Disposiciones de carácter general que establecen el procedimiento para la construcción de los indicadores de rendimiento neto de las sociedades de inversión especializadas de fondos para el retiro.",
+    "fecha_dof": "2026-02-25",
+    "archivo": "DOF_SHCP_IRN.pdf",
+    "liga": null
+   },
+   {
+    "id": 1435,
+    "titulo": "Modificaciones y adiciones a las Disposiciones de carácter general que establecen el procedimiento para la construcción de los indicadores de rendimiento neto de las sociedades de inversión especializadas de fondos para el retiro",
+    "fecha_dof": "2026-09-02",
+    "archivo": "SHCP_IRN.pdf",
+    "liga": null
+   },
+   {
+    "id": 1436,
+    "titulo": "Disposiciones de carácter general que establecen el procedimiento para la construcción de los indicadores de rendimiento neto de las sociedades de inversión especializadas de fondos para el retiro (IRN)",
+    "fecha_dof": "2026-09-02",
+    "archivo": "IRN_compilado 20260902.pdf",
+    "liga": null
+   }
+  ]
+ },
+ {
+  "id": 1161,
+  "titulo": "DISPOSICIONES DE CARÁCTER GENERAL EN MATERIA DE OPERACIONES DE LOS SISTEMAS DE AHORRO PARA EL RETIRO (CUO)",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2026-12-03",
+  "registro": "2023-07-17",
+  "posicion": 64,
+  "archivo": "CUO compilación 20261203 F.pdf",
+  "liga": null,
+  "asociados": [
+   {
+    "id": 1389,
+    "titulo": "DISPOSICIONES de carácter general en materia de operaciones de los Sistemas de Ahorro para el Retiro (CUO)",
+    "fecha_dof": "2015-12-28",
+    "archivo": "1. DISPOSICIONES en materia de operaciones CUO 20151228.pdf",
+    "liga": null
+   },
+   {
+    "id": 1391,
+    "titulo": "MODIFICACIONES las disposiciones de carácter general en materia de operaciones (CUO)",
+    "fecha_dof": "2016-04-21",
+    "archivo": "2. DISPOSICIONES en materia de operaciones CUO 20160421.pdf",
+    "liga": null
+   },
+   {
+    "id": 1392,
+    "titulo": "MODIFICACIONES las disposiciones de carácter general en materia de operaciones (CUO)",
+    "fecha_dof": "2016-06-29",
+    "archivo": "3. DISPOSICIONES en materia de operacionesCUO 20160629.pdf",
+    "liga": null
+   },
+   {
+    "id": 1393,
+    "titulo": "MODIFICACIONES y adiciones las disposiciones de carácter general en materia de operaciones (CUO)",
+    "fecha_dof": "2016-08-25",
+    "archivo": "4. DISPOSICIONES en materia de operaciones CUO 20160825.pdf",
+    "liga": null
+   },
+   {
+    "id": 1394,
+    "titulo": "MODIFICACIONES y adiciones las disposiciones de carácter general en materia de operaciones (CUO)",
+    "fecha_dof": "2016-10-18",
+    "archivo": "5. DISPOSICIONES en materia de operaciones CUO 20161018.pdf",
+    "liga": null
+   },
+   {
+    "id": 1395,
+    "titulo": "MODIFICACIONES y adiciones las disposiciones de carácter general en materia de operaciones (CUO)",
+    "fecha_dof": "2017-07-04",
+    "archivo": "6. DISPOSICIONES en materia de operaciones CUO 20170704.pdf",
+    "liga": null
+   },
+   {
+    "id": 1396,
+    "titulo": "MODIFICACIONES y adiciones las disposiciones de carácter general en materia de operaciones (CUO)",
+    "fecha_dof": "2018-11-16",
+    "archivo": "7. DISPOSICIONES en materia de operaciones CUO 20181116.pdf",
+    "liga": null
+   },
+   {
+    "id": 1397,
+    "titulo": "MODIFICACIONES y adiciones las disposiciones de carácter general en materia de operaciones (CUO)",
+    "fecha_dof": "2019-03-20",
+    "archivo": "8. DISPOSICIONES en materia de operaciones CUO 20190320.pdf",
+    "liga": null
+   },
+   {
+    "id": 1399,
+    "titulo": "MODIFICACIONES las disposiciones de carácter general en materia de operaciones (CUO)",
+    "fecha_dof": "2019-06-18",
+    "archivo": "9. DISPOSICIONES en materia de operaciones CUO 20190618.pdf",
+    "liga": null
+   },
+   {
+    "id": 1400,
+    "titulo": "MODIFICACIONES y adiciones las disposiciones de carácter general en materia de operaciones (CUO)",
+    "fecha_dof": "2019-09-13",
+    "archivo": "10. DISPOSICIONES en materia de operaciones CUO 20190913.pdf",
+    "liga": null
+   },
+   {
+    "id": 1401,
+    "titulo": "MODIFICACIONES las disposiciones de carácter general en materia de operaciones (CUO)",
+    "fecha_dof": "2019-11-29",
+    "archivo": "11. DISPOSICIONES en materia de operaciones CUO 20191129.pdf",
+    "liga": null
+   },
+   {
+    "id": 1402,
+    "titulo": "MODIFICACIONES y adiciones las disposiciones de carácter general en materia de operaciones (CUO)",
+    "fecha_dof": "2020-05-15",
+    "archivo": "12. DISPOSICIONES en materia de operaciones CUO 20200515.pdf",
+    "liga": null
+   },
+   {
+    "id": 1403,
+    "titulo": "MODIFICACIONES y adiciones las disposiciones de carácter general en materia de operaciones (CUO)",
+    "fecha_dof": "2020-11-23",
+    "archivo": "13. DISPOSICIONES en materia de operaciones CUO 20201123.pdf",
+    "liga": null
+   },
+   {
+    "id": 1404,
+    "titulo": "MODIFICACIONES las disposiciones de carácter general en materia de operaciones (CUO)",
+    "fecha_dof": "2020-12-10",
+    "archivo": "14. DISPOSICIONES en materia de operaciones CUO 20201210.pdf",
+    "liga": null
+   },
+   {
+    "id": 1405,
+    "titulo": "MODIFICACIONES y adiciones las disposiciones de carácter general en materia de operaciones (CUO)",
+    "fecha_dof": "2021-06-29",
+    "archivo": "15. DISPOSICIONES en materia de operaciones CUO 20210629.pdf",
+    "liga": null
+   },
+   {
+    "id": 1406,
+    "titulo": "MODIFICACIONES las disposiciones de carácter general en materia de operaciones (CUO)",
+    "fecha_dof": "2022-01-13",
+    "archivo": "16. DISPOSICIONES en materia de operaciones CUO 20220113.pdf",
+    "liga": null
+   },
+   {
+    "id": 1407,
+    "titulo": "MODIFICACIONES las disposiciones de carácter general en materia de operaciones (CUO)",
+    "fecha_dof": "2022-08-23",
+    "archivo": "17. DISPOSICIONES en materia de operaciones CUO 20220823.pdf",
+    "liga": null
+   },
+   {
+    "id": 1408,
+    "titulo": "MODIFICACIONES y adiciones las disposiciones de carácter general en materia de operaciones (CUO)",
+    "fecha_dof": "2023-08-08",
+    "archivo": "18. DISPOSICIONES en materia de operaciones CUO 20230808.pdf",
+    "liga": null
+   },
+   {
+    "id": 1411,
+    "titulo": "ADICIÓN a las Disposiciones de Carácter General en materia de operaciones de los Sistemas de Ahorro para el Retiro (CUO)",
+    "fecha_dof": "2024-05-22",
+    "archivo": "ADICIÓN a las Disposiciones de Carácter General en materia de operaciones de los Sistemas de Ahorro ",
+    "liga": null
+   },
+   {
+    "id": 1415,
+    "titulo": "Modificaciones y Adiciones CUO 21 jun 2024",
+    "fecha_dof": "2024-06-21",
+    "archivo": "Modificaciones y adiciones CUO 20240621.pdf",
+    "liga": null
+   },
+   {
+    "id": 1438,
+    "titulo": "Modificaciones y Adiciones a las disposiciones de carácter general en materia de operaciones de los Sistemas de Ahorro para el Retitro",
+    "fecha_dof": "2026-12-03",
+    "archivo": "MODIFICACIÓN CUO 20261203 DOF.pdf",
+    "liga": null
+   }
+  ]
+ },
+ {
+  "id": 1162,
+  "titulo": "DISPOSICIONES de carácter general relativas a las sociedades autorizadas para operar modelos novedosos a que hace referencia la Ley para Regular las Instituciones de Tecnología Financiera.",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2019-03-08",
+  "registro": "2023-07-18",
+  "posicion": 4,
+  "archivo": "DISPOSICIONES_MODELOS_NOVEDODOS_20190311 (1).pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1163,
+  "titulo": "DISPOSICIONES de carácter general que regulan los Programas de Autocorrección.",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2019-03-08",
+  "registro": "2023-07-18",
+  "posicion": 5,
+  "archivo": "DISPOSICIONES_PROGRAMAS_DE_AUTOCORRECCIO_N_20190311.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1164,
+  "titulo": "LINEAMIENTOS para la divulgación de las sanciones que imponga la Comisión Nacional del Sistema de Ahorro para el Retiro en términos de la Ley para Regular las Instituciones de Tecnología Financiera.",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2019-03-12",
+  "registro": "2023-07-18",
+  "posicion": 5,
+  "archivo": "LINEAMIENTOS_DIVULGACION_SANCIONES_LFINTECH_20190312.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1165,
+  "titulo": "DISPOSICIONES DE CARÁCTER GENERAL EN MATERIA DE SERVICIO A LOS USUARIOS DE LOS SISTEMAS DE AHORRO PARA EL RETIRO (CUS)",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2024-02-14",
+  "registro": "2023-07-18",
+  "posicion": 47,
+  "archivo": "CUS Compilada 20240214.pdf",
+  "liga": null,
+  "asociados": [
+   {
+    "id": 1249,
+    "titulo": "DISPOSICIONES de carácter general en materia de servicio a los Usuarios de los Sistemas de Ahorro para el Retiro.",
+    "fecha_dof": "2018-11-16",
+    "archivo": "CUS_ 20181116.pdf",
+    "liga": null
+   },
+   {
+    "id": 1248,
+    "titulo": "MODIFICACIONES A LAS DISPOSICIONES DE CARÁCTER GENERAL EN MATERIA DE SERVICIO A LOS USUARIOS DE LOS SISTEMAS DE AHORRO PARA EL RETIRO",
+    "fecha_dof": "2019-01-17",
+    "archivo": "CUS_20190117.pdf",
+    "liga": null
+   },
+   {
+    "id": 1247,
+    "titulo": "MODIFICACIONES a las Disposiciones de carácter general en materia de servicio a los usuarios de los Sistemas de Ahorro para el Retiro.",
+    "fecha_dof": "2019-08-02",
+    "archivo": "CUS_20190802.pdf",
+    "liga": null
+   },
+   {
+    "id": 1246,
+    "titulo": "MODIFICACIONES A LAS DISPOSICIONES DE CARÁCTER GENERAL EN MATERIA DE SERVICIO A LOS USUARIOS DE LOS SISTEMAS DE AHORRO PARA EL RETIRO1",
+    "fecha_dof": "2019-12-17",
+    "archivo": "CUS_20191217.pdf",
+    "liga": null
+   },
+   {
+    "id": 1245,
+    "titulo": "MODIFICACIONES a las Disposiciones de carácter general en materia de servicio a los usuarios de los Sistemas de Ahorro para el Retiro.",
+    "fecha_dof": "2020-04-13",
+    "archivo": "CUS_20200413.pdf",
+    "liga": null
+   },
+   {
+    "id": 1244,
+    "titulo": "DISPOSICIONES DE CARÁCTER GENERAL EN MATERIA DE SERVICIO A LOS USUARIOS DE LOS SISTEMAS DE AHORRO PARA EL RETIRO",
+    "fecha_dof": "2020-06-25",
+    "archivo": "CUS_20200625.pdf",
+    "liga": null
+   },
+   {
+    "id": 1330,
+    "titulo": "DISPOSICIONES DE CARÁCTER GENERAL EN MATERIA DE SERVICIO A LOS USUARIOS DE LOS SISTEMAS DE AHORRO PARA EL RETIRO",
+    "fecha_dof": "2022-02-22",
+    "archivo": "Circular_de_Servicio_compilada_20220222.pdf",
+    "liga": null
+   },
+   {
+    "id": 1331,
+    "titulo": "MODIFICACIONES a las Disposiciones de carácter general en materia de servicio a los usuarios de los sistemas de ahorro para el retiro",
+    "fecha_dof": "2022-12-14",
+    "archivo": "servicio_a_los_usuarios_de_los_SAR 2022.pdf",
+    "liga": null
+   },
+   {
+    "id": 1345,
+    "titulo": "MODIFICACIONES y adiciones a las Disposiciones de carácter general en materia de servicio a los usuarios de los Sistemas de Ahorro para el Retiro.",
+    "fecha_dof": "2024-02-14",
+    "archivo": "Modificación y Adiciones a las Disposiciones de carácter general en materia de servicios a los Usuar",
+    "liga": null
+   }
+  ]
+ },
+ {
+  "id": 1167,
+  "titulo": "DISPOSICIONES de carácter general aplicables a las sociedades controladoras de grupos financieros y subcontroladoras que regulan las materias que corresponden de manera conjunta a las Comisiones Nacionales Supervisoras",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2021-12-21",
+  "registro": "2023-07-18",
+  "posicion": 48,
+  "archivo": "Resolucio_n_Sociedades_Controladoras_de_Grupos_Financieros.pdf",
+  "liga": null,
+  "asociados": [
+   {
+    "id": 1250,
+    "titulo": "DISPOSICIONES de carácter general aplicables a las sociedades controladoras de grupos financieros y subcontroladoras que regulan las materias que corresponden de manera conjunta a las Comisiones Nacionales Supervisoras.",
+    "fecha_dof": "2018-06-29",
+    "archivo": "D_CONTROLADORAS_2018_06_29.pdf",
+    "liga": null
+   },
+   {
+    "id": 1335,
+    "titulo": "DISPOSICIONES de carácter general aplicables a las sociedades controladoras de grupos financieros y subcontroladoras que regulan las materias que corresponden de manera conjunta a las Comisiones Nacionales Supervisoras",
+    "fecha_dof": "2021-12-21",
+    "archivo": "Resolucio_n_Sociedades_Controladoras_de_Grupos_Financieros.pdf",
+    "liga": null
+   },
+   {
+    "id": 1420,
+    "titulo": "RESOLUCIÓN que modifica las Disposiciones de carácter general aplicables a las sociedades controladoras de grupos financieros y subcontroladoras que regulan las materias que corresponden de manera conjunta a las comisiones nacionales supervisoras",
+    "fecha_dof": "2025-03-14",
+    "archivo": "RESOLUCIÓN CONTROLADORAS 20250314.pdf",
+    "liga": null
+   }
+  ]
+ },
+ {
+  "id": 1168,
+  "titulo": "DISPOSICIONES DE CARÁCTER GENERAL APLICABLES A LOS CONTRALORES NORMATIVOS.",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2022-12-29",
+  "registro": "2023-07-18",
+  "posicion": 31,
+  "archivo": "CONTRALORES_20221229.pdf",
+  "liga": null,
+  "asociados": [
+   {
+    "id": 1252,
+    "titulo": "DISPOSICIONES de Carácter General aplicables a los Contralores Normativos.",
+    "fecha_dof": "2016-11-29",
+    "archivo": "CONTRALORES_20161129.pdf",
+    "liga": null
+   },
+   {
+    "id": 1336,
+    "titulo": "MODIFICACIONES a las Disposiciones de Carácter General aplicables a los Contralores Normativos.",
+    "fecha_dof": "2022-12-29",
+    "archivo": "Modificaciones_CUCN_DOF_20221229.pdf",
+    "liga": null
+   }
+  ]
+ },
+ {
+  "id": 1170,
+  "titulo": "DISPOSICIONES de carácter general sobre el registro de la contabilidad, elaboración y presentación de estados financieros a las que deberán sujetarse los participantes en los Sistemas de Ahorro para el Retiro.",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2024-06-13",
+  "registro": "2023-07-19",
+  "posicion": 43,
+  "archivo": "Disposiciones contabilidad COMPILADA 20240613.pdf",
+  "liga": null,
+  "asociados": [
+   {
+    "id": 1256,
+    "titulo": "DISPOSICIONES de carácter general sobre el registro de la contabilidad, elaboración y presentación de estados financieros a las que deberán sujetarse los participantes en los Sistemas de Ahorro para el Retiro.",
+    "fecha_dof": "2019-10-23",
+    "archivo": "Contabilidad_20191023.pdf",
+    "liga": null
+   },
+   {
+    "id": 1255,
+    "titulo": "ADICIÓN a las Disposiciones de carácter general sobre el registro de la contabilidad, elaboración y presentación de estados financieros a las que deberán sujetarse los participantes en los Sistemas de Ahorro para el Retiro.",
+    "fecha_dof": "2020-06-25",
+    "archivo": "Contabilidad_20200625.pdf",
+    "liga": null
+   },
+   {
+    "id": 1254,
+    "titulo": "MODIFICACIÓN a las Disposiciones de carácter general sobre el registro de la contabilidad, elaboración y presentación de estados financieros a las que deberán sujetarse los participantes en los Sistemas de Ahorro para el Retiro.",
+    "fecha_dof": "2020-11-24",
+    "archivo": "dispo_carac__general_sobre_registro_de_contabili_24-11-20.pdf",
+    "liga": null
+   },
+   {
+    "id": 1253,
+    "titulo": "MODIFICACIONES A LAS DISPOSICIONES DE CARÁCTER GENERAL SOBRE EL REGISTRO DE LA CONTABILIDAD, ELABORACIÓN Y PRESENTACIÓN DE ESTADOS FINANCIEROS A LAS QUE DEBERÁN SUJETARSE LOS PARTICIPANTES EN LOS SISTEMAS DE AHORRO PARA EL RETIRO.",
+    "fecha_dof": "2021-12-14",
+    "archivo": "Contabilidad_20211214.pdf",
+    "liga": null
+   },
+   {
+    "id": 1337,
+    "titulo": "MODIFICACIONES a las Disposiciones de carácter general sobre el registro de la contabilidad, elaboración y presentación de estados financieros a las que deberán sujetarse los participantes en los Sistemas de Ahorro para el Retiro",
+    "fecha_dof": "2022-11-22",
+    "archivo": "Modificaciones_disposiciones_contabilidad_20221122.pdf",
+    "liga": null
+   },
+   {
+    "id": 1416,
+    "titulo": "MODIFICACIONES a las Disposiciones de carácter general sobre el registro de la contabilidad, elaboración y presentación de estados financieros a las que deberán sujetarse los participantes en los Sistemas de Ahorro para el Retiro 20240613",
+    "fecha_dof": "2024-06-13",
+    "archivo": "Modificaciones a las disposiciones de contabilidad 20240613.pdf",
+    "liga": null
+   }
+  ]
+ },
+ {
+  "id": 1171,
+  "titulo": "DISPOSICIONES de carácter general aplicables a los retiros programados.",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2022-11-16",
+  "registro": "2023-07-19",
+  "posicion": 32,
+  "archivo": "RETIROS_20221116.pdf",
+  "liga": null,
+  "asociados": [
+   {
+    "id": 1258,
+    "titulo": "DISPOSICIONES de carácter general aplicables a los retiros programados.1",
+    "fecha_dof": "2021-06-18",
+    "archivo": "RETIROS_18062021.pdf",
+    "liga": null
+   },
+   {
+    "id": 1338,
+    "titulo": "DISPOSICIONES de carácter general aplicables a los retiros programados",
+    "fecha_dof": "2022-11-16",
+    "archivo": "DISPOSICIONES_RETIROS_PROGRAMADOS_20221116.pdf",
+    "liga": null
+   }
+  ]
+ },
+ {
+  "id": 1172,
+  "titulo": "DISPOSICIONES DE CARÁCTER GENERAL A LAS QUE DEBERÁN SUJETARSE LAS ADMINISTRADORAS DE FONDOS PARA EL RETIRO EN RELACIÓN CON SUS AGENTES PROMOTORES (CUAP)",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2025-11-05",
+  "registro": "2023-07-19",
+  "posicion": 60,
+  "archivo": "CUAP Compilada 20260910.pdf",
+  "liga": null,
+  "asociados": [
+   {
+    "id": 1260,
+    "titulo": "DISPOSICIONES de carácter general a las que deberán sujetarse las administradoras de fondos para el retiro en relación con sus agentes promotores.",
+    "fecha_dof": "2015-01-06",
+    "archivo": "ASESORES 20150106.pdf",
+    "liga": null
+   },
+   {
+    "id": 1259,
+    "titulo": "MODIFICACIÓN a las disposiciones de carácter general a las que deberán sujetarse las administradoras de fondos para el retiro en relación con sus agentes promotores.",
+    "fecha_dof": "2015-12-28",
+    "archivo": "ASESORES 20151228.pdf",
+    "liga": null
+   },
+   {
+    "id": 1339,
+    "titulo": "MODIFICACIÓN a las Disposiciones de carácter general a las que deberán sujetarse las Administradoras de Fondos para el Retiro en relación con sus Agentes Promotores",
+    "fecha_dof": "2022-02-22",
+    "archivo": "MODIFICACIO_N_Disposiciones_de_Agentes_Promotores_20220222.pdf",
+    "liga": null
+   },
+   {
+    "id": 1422,
+    "titulo": "MODIFICACIONES y adiciones a las Disposiciones de carácter general a las que deberán sujetarse las administradoras de fondos para el retiro en relación con sus agentes promotores",
+    "fecha_dof": "2025-03-21",
+    "archivo": "2025_03_21_MAT_shcp.pdf",
+    "liga": null
+   },
+   {
+    "id": 1427,
+    "titulo": "MODIFICACIONES y adiciones a las Disposiciones de carácter general a las que deberán sujetarse las administradoras de fondos para el retiro en relación con sus agentes promotores",
+    "fecha_dof": "2025-11-05",
+    "archivo": "CUAP_20251105.pdf",
+    "liga": null
+   },
+   {
+    "id": 1433,
+    "titulo": "MODIFICACIONES y adiciones a las Disposiciones de carácter general a las que deberán sujetarse las administradoras de fondos para el retiro en relación con sus agentes promotores",
+    "fecha_dof": "2026-02-25",
+    "archivo": "DOF_SHCP_CUAP.pdf",
+    "liga": null
+   },
+   {
+    "id": 1437,
+    "titulo": "MODIFICACIONES y adiciones a las Disposiciones de carácter general a las que deberán sujetarse las administradoras de fondos para el retiro en relación con sus agentes promotores.",
+    "fecha_dof": "2026-09-10",
+    "archivo": "CUAP_202609810.pdf",
+    "liga": null
+   }
+  ]
+ },
+ {
+  "id": 1173,
+  "titulo": "DISPOSICIONES de carácter general en materia de publicidad y promoción de los Sistemas de Ahorro para el Retiro.",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2026-12-15",
+  "registro": "2023-07-19",
+  "posicion": 66,
+  "archivo": "CUPP COMPILADA_20261215.pdf",
+  "liga": null,
+  "asociados": [
+   {
+    "id": 1263,
+    "titulo": "DISPOSICIONES de carácter general en materia de publicidad y promoción de los Sistemas de Ahorro para el Retiro.",
+    "fecha_dof": "2017-12-15",
+    "archivo": "PUBLICIDAD_20171215.pdf",
+    "liga": null
+   },
+   {
+    "id": 1262,
+    "titulo": "MODIFICACIONES y Adiciones a las Disposiciones de carácter general en materia de publicidad y promoción de los Sistemas de Ahorro para el Retiro.",
+    "fecha_dof": "2018-09-06",
+    "archivo": "PUBLICIDAD_20180906.pdf",
+    "liga": null
+   },
+   {
+    "id": 1261,
+    "titulo": "MODIFICACIONES y Adiciones a las disposiciones de carácter general en materia de publicidad y promoción de los sistemas de ahorro para el retiro.",
+    "fecha_dof": "2019-05-31",
+    "archivo": "PUBLICIDAD_20190531.pdf",
+    "liga": null
+   },
+   {
+    "id": 1340,
+    "titulo": "MODIFICACIONES y adiciones a las Disposiciones de carácter general en materia de publicidad y promoción de los Sistemas de Ahorro para el Retiro",
+    "fecha_dof": "2020-12-22",
+    "archivo": "SHCP_CONSAR_-_Modificaciones_disposiciones_publicidad.pdf",
+    "liga": null
+   },
+   {
+    "id": 1439,
+    "titulo": "Modificaciones y Adiciones a las Disposiciones de carácter general en materia de publicidad y promoción de los Sistemas de Ahorro para el Retiro",
+    "fecha_dof": "2026-12-15",
+    "archivo": "MODIFICACIONES CUPP 20261215.pdf",
+    "liga": null
+   }
+  ]
+ },
+ {
+  "id": 1175,
+  "titulo": "DISPOSICIONES de carácter general aplicables a los planes de pensiones",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2025-11-13",
+  "registro": "2023-07-19",
+  "posicion": 54,
+  "archivo": "Disposiciones Planes de Pensiones compilada 20251114 120000.pdf",
+  "liga": null,
+  "asociados": [
+   {
+    "id": 1386,
+    "titulo": "DISPOSICIONES de carácter general aplicables a los planes de pensiones",
+    "fecha_dof": "2016-01-21",
+    "archivo": "1. DISPOSICIONES de carácter general aplicables a los planes de pensiones  20160121.pdf",
+    "liga": null
+   },
+   {
+    "id": 1387,
+    "titulo": "MODIFICACIONES a las Disposiciones de Planes de Pensiones",
+    "fecha_dof": "2016-06-13",
+    "archivo": null,
+    "liga": null
+   },
+   {
+    "id": 1388,
+    "titulo": "MODIFICACIONES a las Disposiciones de Planes de Pensiones",
+    "fecha_dof": "2018-05-02",
+    "archivo": "3. DISPOSICIONES de carácter general aplicables a los planes de pensiones  20180502.pdf",
+    "liga": null
+   },
+   {
+    "id": 1429,
+    "titulo": "Modificaciones y adiciones a las Disposiciones de carácter general aplicables a los planes de pensiones",
+    "fecha_dof": "2025-11-13",
+    "archivo": "MODIFICACIONES y adiciones a las Disposiciones de carácter general aplicables a los planes de pensio",
+    "liga": null
+   }
+  ]
+ },
+ {
+  "id": 1177,
+  "titulo": "DISPOSICIONES de carácter general que establecen el régimen patrimonial al que se sujetarán las administradoras de fondos para el retiro, el PENSIONISSSTE y las sociedades de inversión especializadas de fondos para el retiro y la reserva especial.",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2021-12-31",
+  "registro": "2023-07-21",
+  "posicion": 46,
+  "archivo": "COMPILACIÓN RESERVA ESPECIAL 20241202.pdf",
+  "liga": null,
+  "asociados": [
+   {
+    "id": 1268,
+    "titulo": "DISPOSICIONES de carácter general que establecen el régimen patrimonial al que se sujetarán las administradoras de fondos para el retiro, el PENSIONISSSTE y las sociedades de inversión especializadas de fondos para el retiro y la reserva especial.",
+    "fecha_dof": "2019-10-22",
+    "archivo": "RPATRIMONIAL 20191022.pdf",
+    "liga": null
+   },
+   {
+    "id": 1341,
+    "titulo": "MODIFICACIONES a las Disposiciones de carácter general que establecen el Régimen Patrimonial",
+    "fecha_dof": "2021-12-31",
+    "archivo": "Regimen_Patrimonial_y_Reserva_Especial.pdf",
+    "liga": null
+   },
+   {
+    "id": 1269,
+    "titulo": "Criterios del CAR para la evaluación externa",
+    "fecha_dof": "2022-06-20",
+    "archivo": "CAR_criterios_RE_29062022_VPF.pdf",
+    "liga": null
+   },
+   {
+    "id": 1419,
+    "titulo": "Modificaciones a las Disposiciones de carácter general que establecen el régimen patrimonial al que se sujetarán las administradoras de fondos para el retiro, el PENSIONISSSTE y las sociedades de inversión especializadas de fondos para el retiro y la reserva especial",
+    "fecha_dof": "2024-12-02",
+    "archivo": "MODIFICACIONES REGIMEN PATRIMONIAL 20241202.pdf",
+    "liga": null
+   }
+  ]
+ },
+ {
+  "id": 1178,
+  "titulo": "DISPOSICIONES de carácter general que establecen el régimen de comisiones al que deberán sujetarse las empresas operadoras de la Base de Datos Nacional SAR.",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2016-06-03",
+  "registro": "2023-07-21",
+  "posicion": 29,
+  "archivo": "RCOMISIONES_20160603.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1179,
+  "titulo": "CIRCULAR CONSAR 16-2",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2002-12-09",
+  "registro": "2023-07-21",
+  "posicion": 24,
+  "archivo": "Circular_CONSAR_16-2.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1180,
+  "titulo": "CIRCULAR CONSAR 54-1",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2003-02-07",
+  "registro": "2023-07-21",
+  "posicion": 6,
+  "archivo": "CIRCULAR 54-1 20030207.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1182,
+  "titulo": "CIRCULAR 19-8",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2025-04-11",
+  "registro": "2023-07-21",
+  "posicion": 52,
+  "archivo": "CIRCULAR CONSAR 19-8_ 20250411_compilación_.pdf",
+  "liga": null,
+  "asociados": [
+   {
+    "id": 1295,
+    "titulo": "CIRCULAR CONSAR 19-8",
+    "fecha_dof": "2008-08-18",
+    "archivo": "Circular_CONSAR_19-08 20080818.pdf",
+    "liga": null
+   },
+   {
+    "id": 1294,
+    "titulo": "CIRCULAR CONSAR 19-9, Modificaciones y adiciones",
+    "fecha_dof": "2010-01-22",
+    "archivo": "Circular_CONSAR_19-09 20100122.pdf",
+    "liga": null
+   },
+   {
+    "id": 1293,
+    "titulo": "CIRCULAR CONSAR 19-10, Modificaciones y adiciones",
+    "fecha_dof": "2010-07-02",
+    "archivo": "Circular_CONSAR_19-10 20130702.pdf",
+    "liga": null
+   },
+   {
+    "id": 1290,
+    "titulo": "CIRCULAR CONSAR 19-11, Modificaciones y adiciones.",
+    "fecha_dof": "2011-08-15",
+    "archivo": "Circular_CONSAR_19-11 20110815.pdf",
+    "liga": null
+   },
+   {
+    "id": 1289,
+    "titulo": "CIRCULAR CONSAR 19-12 Modificaciones y adiciones.",
+    "fecha_dof": "2012-07-06",
+    "archivo": "Circular_CONSAR_19-12 20120706.pdf",
+    "liga": null
+   },
+   {
+    "id": 1287,
+    "titulo": "CIRCULAR CONSAR 19-13, Modificaciones y adiciones.",
+    "fecha_dof": "2012-10-16",
+    "archivo": "Circular_CONSAR_19-13 20121016.pdf",
+    "liga": null
+   },
+   {
+    "id": 1286,
+    "titulo": "CIRCULAR CONSAR 19-14 Modificaciones.",
+    "fecha_dof": "2013-06-07",
+    "archivo": "Circular_CONSAR_19-14 20130607.pdf",
+    "liga": null
+   },
+   {
+    "id": 1284,
+    "titulo": "CIRCULAR CONSAR 19-15, Modificaciones",
+    "fecha_dof": "2013-09-27",
+    "archivo": "Circular__CONSAR_19-15 20130927.pdf",
+    "liga": null
+   },
+   {
+    "id": 1283,
+    "titulo": "CIRCULAR CONSAR 19-16 Modificaciones y adiciones.",
+    "fecha_dof": "2014-09-09",
+    "archivo": "Circular_CONSAR_19-16 20140909.pdf",
+    "liga": null
+   },
+   {
+    "id": 1282,
+    "titulo": "CIRCULAR CONSAR 19-17, Modificaciones y adiciones.",
+    "fecha_dof": "2015-08-17",
+    "archivo": "Circular_CONSAR_19-17 20150817.pdf",
+    "liga": null
+   },
+   {
+    "id": 1281,
+    "titulo": "CIRCULAR CONSAR 19-18, Modificaciones y adiciones.",
+    "fecha_dof": "2016-06-06",
+    "archivo": "Circular_CONSAR_19-18 20160606.pdf",
+    "liga": null
+   },
+   {
+    "id": 1280,
+    "titulo": "CIRCULAR CONSAR 19-19, Modificaciones y adiciones.",
+    "fecha_dof": "2017-09-06",
+    "archivo": "Circular_CONSAR_19-19_20170906.pdf",
+    "liga": null
+   },
+   {
+    "id": 1278,
+    "titulo": "CIRCULAR CONSAR 19-20, modificaciones y adiciones",
+    "fecha_dof": "2018-03-15",
+    "archivo": "Circular_CONSAR_19-20_20180315.pdf",
+    "liga": null
+   },
+   {
+    "id": 1277,
+    "titulo": "CIRCULAR CONSAR 19-21, Modificaciones y adiciones.",
+    "fecha_dof": "2019-01-18",
+    "archivo": "Circular 19_21 20190118.pdf",
+    "liga": null
+   },
+   {
+    "id": 1276,
+    "titulo": "CIRCULAR CONSAR 19-22, Modificaciones",
+    "fecha_dof": "2019-05-31",
+    "archivo": "Circular_CONSAR_19-22_20190531.pdf",
+    "liga": null
+   },
+   {
+    "id": 1275,
+    "titulo": "CIRCULAR CONSAR 19-23, Modificaciones",
+    "fecha_dof": "2019-10-08",
+    "archivo": "Circular_CONSAR_19-23__20191008.pdf",
+    "liga": null
+   },
+   {
+    "id": 1274,
+    "titulo": "CIRCULAR CONSAR 19-24, Modificaciones y adiciones",
+    "fecha_dof": "2019-12-05",
+    "archivo": "Circular_CONSAR_19-24 20191205.pdf",
+    "liga": null
+   },
+   {
+    "id": 1273,
+    "titulo": "CIRCULAR CONSAR 19-25 modificaciones y adiciones.",
+    "fecha_dof": "2020-12-17",
+    "archivo": "Circular_19-25_201217.pdf",
+    "liga": null
+   },
+   {
+    "id": 1272,
+    "titulo": "CIRCULAR CONSAR 19-26 Modificaciones y adiciones",
+    "fecha_dof": "2021-05-31",
+    "archivo": "Circular_19-26_20210531.pdf",
+    "liga": null
+   },
+   {
+    "id": 1271,
+    "titulo": "CIRCULAR CONSAR 19-27, Modificaciones y adiciones.",
+    "fecha_dof": "2022-02-04",
+    "archivo": "Circular_19-27_20220204.pdf",
+    "liga": null
+   },
+   {
+    "id": 1270,
+    "titulo": "CIRCULAR CONSAR 19-28 Modificaciones",
+    "fecha_dof": "2022-07-25",
+    "archivo": "Circular_19-28_20220725.pdf",
+    "liga": null
+   },
+   {
+    "id": 1342,
+    "titulo": "CIRCULAR CONSAR 19-29",
+    "fecha_dof": "2023-07-07",
+    "archivo": "CIRCULAR_19-29_20230707.pdf",
+    "liga": null
+   },
+   {
+    "id": 1343,
+    "titulo": "CIRCULAR 19-30",
+    "fecha_dof": "2023-10-02",
+    "archivo": "Circular 19_30.pdf",
+    "liga": null
+   },
+   {
+    "id": 1346,
+    "titulo": "CIRCULAR 19-31",
+    "fecha_dof": "2024-02-08",
+    "archivo": "Circular 19_31_20240208.pdf",
+    "liga": null
+   },
+   {
+    "id": 1417,
+    "titulo": "CIRCULAR CONSAR 19-32",
+    "fecha_dof": "2024-07-02",
+    "archivo": "Circular 19_32_20240702.pdf",
+    "liga": null
+   },
+   {
+    "id": 1424,
+    "titulo": "CIRCULAR CONSAR 19-33 Modificaciones",
+    "fecha_dof": "2025-04-11",
+    "archivo": "Circular 19_33_20250411.pdf",
+    "liga": null
+   }
+  ]
+ },
+ {
+  "id": 1183,
+  "titulo": "DISPOSICIONES DE CARÁCTER GENERAL QUE ESTABLECEN EL RÉGIMEN DE INVERSIÓN AL QUE DEBERÁN SUJETARSE LAS SOCIEDADES DE INVERSIÓN ESPECIALIZADAS DE FONDOS PARA EL RETIRO (RI)",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2025-11-04",
+  "registro": "2023-07-25",
+  "posicion": 55,
+  "archivo": "COMPILACION Mod al RI 20251104.pdf",
+  "liga": null,
+  "asociados": [
+   {
+    "id": 1430,
+    "titulo": "DISPOSICIONES de carácter general que establecen el régimen de inversión al que deberán sujetarse las sociedades de inversión especializadas de fondos para el retiro",
+    "fecha_dof": "2019-05-31",
+    "archivo": "RI_20190531.pdf",
+    "liga": null
+   },
+   {
+    "id": 1296,
+    "titulo": "MODIFICACIONES y adiciones a las Disposiciones de Carácter General que establecen el Régimen de Inversión al que deberán sujetarse las Sociedades de Inversión Especializadas de Fondos para el Retiro.",
+    "fecha_dof": "2021-05-06",
+    "archivo": "RI_20210506.pdf",
+    "liga": null
+   },
+   {
+    "id": 1431,
+    "titulo": "ACUERDO por el que se da a conocer la actualización de los Anexos \"A\", \"B\", \"C\", \"D\", y \"E\" de las Disposiciones de CarácterGeneral que establecen el Régimen de Inversión al que deberán sujetarse las Sociedades de Inversión Especializadas de Fondos para elRetiro, publicadas el 31 de mayo de 2019, con sus modificaciones y adiciones publicadas el 6 de mayo de 2021",
+    "fecha_dof": "2022-06-21",
+    "archivo": "Mod al RI 20220621.pdf",
+    "liga": null
+   },
+   {
+    "id": 1328,
+    "titulo": "MODIFICACIONES a las Disposiciones de Carácter General que establecen el Régimen de Inversión al que deberán sujetarse las Sociedades de Inversión Especializadas de Fondos para el Retiro",
+    "fecha_dof": "2023-08-11",
+    "archivo": "Modificaciones_DCG_Re_gimen_de_Inversio_20230811.pdf",
+    "liga": null
+   },
+   {
+    "id": 1414,
+    "titulo": "ACUERDO por el que se da a conocer la actualización de los anexos \"A\", \"B\", \"C\", \"D\", \"E\", \"F\", \"G\", \"H\", \"I\", \"J\" y \"K\", de las Disposiciones de Carácter General que establecen el Régimen de Inversión al que deberán sujetarse las Sociedades de Inversión Especializadas de Fondos para el Retiro, publicadas el 31 de mayo de 2019, con sus modificaciones y adiciones publicadas el 6 de mayo de 2021, 21 de junio de 2022 y 11 de agosto de 2023",
+    "fecha_dof": "2024-05-22",
+    "archivo": "ACUERDO por el que se da a conocer la actualización de los anexos RI.pdf",
+    "liga": null
+   },
+   {
+    "id": 1298,
+    "titulo": "Criterios aprobados por el Comité de Análisis de Riesgos CAR",
+    "fecha_dof": "2024-09-10",
+    "archivo": null,
+    "liga": "https://www.gob.mx/consar/documentos/circulares-consar-criterios-aprobados-por-el-comite-de-analisis-de-riesgos-car"
+   },
+   {
+    "id": 1418,
+    "titulo": "Modificaciones y adiciones a las Disposiciones de carácter general que establecen el régimen de inversión al que deberán sujetarse las SIEFORES (RI)",
+    "fecha_dof": "2024-10-25",
+    "archivo": "MODIFICACION RI 20241025.pdf",
+    "liga": null
+   },
+   {
+    "id": 1425,
+    "titulo": "MODIFICACIONES a las Disposiciones de carácter general que establecen el régimen de inversión al que deberán sujetarse las sociedades de inversión especializadas de fondos para el retiro",
+    "fecha_dof": "2025-08-01",
+    "archivo": "RI_20250801.pdf",
+    "liga": null
+   },
+   {
+    "id": 1428,
+    "titulo": "MODIFICACIONES a las disposiciones de carácter general que establecen el régimen de inversión al que deberán sujetarse las sociedades de inversión especializadas de fondos para el retiro",
+    "fecha_dof": "2025-11-04",
+    "archivo": null,
+    "liga": null
+   }
+  ]
+ },
+ {
+  "id": 1184,
+  "titulo": "CÓDIGO FISCAL DE LA FEDERACIÓN",
+  "tipo": "Leyes",
+  "fecha_dof": "1981-12-31",
+  "registro": "2023-07-27",
+  "posicion": 22,
+  "archivo": "CFF(2).pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1185,
+  "titulo": "MANUAL de Organización General de la Comisión Nacional del Sistema de Ahorro para el Retiro.",
+  "tipo": "Reglamentos",
+  "fecha_dof": "2025-12-11",
+  "registro": "2023-07-27",
+  "posicion": 56,
+  "archivo": "Manual de Organización CONSAR.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1188,
+  "titulo": "Disposiciones del Banco de México",
+  "tipo": "Disposiciones del Banco de México",
+  "fecha_dof": "2023-07-27",
+  "registro": "2023-07-27",
+  "posicion": 20,
+  "archivo": null,
+  "liga": "https://anterior.banxico.org.mx/disposiciones/index.html",
+  "asociados": []
+ },
+ {
+  "id": 1189,
+  "titulo": "RESOLUCION por la que se expiden las Disposiciones de carácter general a que se refieren los artículos 108 Bis de la Ley de los Sistemas de Ahorro para el Retiro y 91 de la Ley de Sociedades de Inversión.",
+  "tipo": "Resoluciones de PLD.",
+  "fecha_dof": "2004-05-14",
+  "registro": "2023-07-27",
+  "posicion": 7,
+  "archivo": "Lavado_de_Dinero-SHCP-108.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1190,
+  "titulo": "RESOLUCION por la que se expide el formato oficial para el reporte de operaciones relevantes, inusuales y preocupantes contemplado en las disposiciones de carácter general que se indican, así como el instructivo para su llenado.",
+  "tipo": "Resoluciones de PLD.",
+  "fecha_dof": "2004-12-14",
+  "registro": "2023-07-27",
+  "posicion": 8,
+  "archivo": "Resolucion_expiden_formato_oficial.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1191,
+  "titulo": "RESOLUCION por la que se reforma, deroga y adiciona la diversa que expide el formato oficial para el reporte de operaciones relevantes, inusuales y preocupantes contemplado en las Disposiciones de carácter general que se indican, así como el instructivo para su llenado.",
+  "tipo": "Resoluciones de PLD.",
+  "fecha_dof": "2005-05-18",
+  "registro": "2023-07-27",
+  "posicion": 9,
+  "archivo": "Resolucion_reforma_formato_oficial_reporte_operaciones.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1197,
+  "titulo": "Convocatoria de Prestadora de Servicios 2022",
+  "tipo": "Convocatoria para la Prestadoras de Servicios.",
+  "fecha_dof": "2022-08-22",
+  "registro": "2023-07-27",
+  "posicion": 40,
+  "archivo": "CONVOCATORIA_PS_SAR_20220822.pdf",
+  "liga": null,
+  "asociados": [
+   {
+    "id": 1314,
+    "titulo": "Junta de Aclaraciones Prestadora de Servicio 30/may/2018",
+    "fecha_dof": "2018-05-30",
+    "archivo": "Junta_Aclaraciones_Prestadora_2018.pdf",
+    "liga": null
+   },
+   {
+    "id": 1313,
+    "titulo": "Junta de Aclaraciones 24/Ago/2022",
+    "fecha_dof": "2022-08-24",
+    "archivo": "ACTA_DE_ACLARACIONES_24082022.pdf",
+    "liga": null
+   },
+   {
+    "id": 1317,
+    "titulo": "Acto de entrega y Recepción de Propuestas Técnicas y Económicas 01/Sep/2022",
+    "fecha_dof": "2022-09-01",
+    "archivo": "Acta_de_Entrega_y_Recepcio_n_de_Propuestas_Te_cnicas_y_Econo_micas.pdf",
+    "liga": null
+   },
+   {
+    "id": 1316,
+    "titulo": "Notificación de Fallo de la Prestadora de Servicios 08/Sep/2022",
+    "fecha_dof": "2022-09-08",
+    "archivo": "ACTA_DE_NOTIFICACIO_N_DE_FALLO_2022.pdf",
+    "liga": null
+   },
+   {
+    "id": 1410,
+    "titulo": "Adjudicación del servicio para fungir como Prestadoras de Servicios a Afore Azteca, S.A. de C.V.",
+    "fecha_dof": "2022-10-06",
+    "archivo": "D00_210_529_2024.pdf",
+    "liga": null
+   }
+  ]
+ },
+ {
+  "id": 1200,
+  "titulo": "Disposiciones vigentes a partir del 01 de enero de 2023.",
+  "tipo": "Reglas, Acuerdos y Lineamientos.",
+  "fecha_dof": "2022-12-15",
+  "registro": "2023-07-27",
+  "posicion": 21,
+  "archivo": "Disposiciones_di_as_inha_biles_CONSAR_para_2023 (1).pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1202,
+  "titulo": "REGLAS para el establecimiento de filiales de instituciones financieras del exterior.",
+  "tipo": "Reglas, Acuerdos y Lineamientos.",
+  "fecha_dof": "2014-12-31",
+  "registro": "2023-07-27",
+  "posicion": 9,
+  "archivo": "REGLAS_para_el_establecimiento_de_filiales_de_instituciones_financieras_del_exterior.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1204,
+  "titulo": "ACUERDO por el que se delega en el Presidente de la Comisión Nacional del Sistema de Ahorro para el Retiro la facultad para imponer las sanciones, en su esfera administrativa, a los actos o hechos que constituyan una infracción a lo previsto en la Ley para Regular las Agrupaciones Financieras o a las disposiciones de carácter general que de ella deriven, en términos de lo dispuesto en los artículos 102, 143, 144, 155 y 156 de la Ley para Regular las Agrupaciones Financieras.",
+  "tipo": "Reglas, Acuerdos y Lineamientos.",
+  "fecha_dof": "2018-05-29",
+  "registro": "2023-07-27",
+  "posicion": 9,
+  "archivo": "acuerdo_delegatorio_2018_05_29.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1205,
+  "titulo": "Disposiciones de carácter general que señalan los días del año 2027 en los que las Administradoras de Fondos para el Retiro, Instituciones Públicas que realicen funciones similares, Sociedades de Inversión Especializadas de Fondos para el Retiro y Empresas Operadoras de la Base de Datos Nacional SAR, deberán cerrar sus puertas y suspender operaciones",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2026-12-11",
+  "registro": "2023-07-27",
+  "posicion": 65,
+  "archivo": "Días inhábiles SAR 2027  20261211.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1206,
+  "titulo": "ACUERDO por el que se delega en el Presidente de la Comisión Nacional del Sistema de Ahorro para el Retiro la facultad de conocer de los incumplimientos y violaciones a las disposiciones normativas que regulan los Sistemas de Ahorro para el Retiro.",
+  "tipo": "Reglas, Acuerdos y Lineamientos.",
+  "fecha_dof": "2016-03-10",
+  "registro": "2023-07-27",
+  "posicion": 10,
+  "archivo": "Acuerdo_JG_a_Presidente_imponer_sanciones.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1207,
+  "titulo": "ACUERDO por el que se delega en el Vicepresidente Jurídico y en la Dirección General de Sanciones de la Comisión Nacional del Sistema de Ahorro para el Retiro.",
+  "tipo": "Reglas, Acuerdos y Lineamientos.",
+  "fecha_dof": "2022-02-03",
+  "registro": "2023-07-27",
+  "posicion": 11,
+  "archivo": "Acuerdo_delegatorio_sanciones_20220203.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1208,
+  "titulo": "ACUERDO por el que se delega en el Vicepresidente Jurídico, en la Dirección General de Sanciones y de lo Contencioso y en la Dirección General Adjunta de lo Contencioso de la Comisión Nacional del Sistema de Ahorro para el Retiro la facultad de representación legal de dicha Comisión en los procedimientos judiciales, administrativos y laborales en los que la misma sea parte o pueda resultar afectada.",
+  "tipo": "Reglas, Acuerdos y Lineamientos.",
+  "fecha_dof": "2016-04-05",
+  "registro": "2023-07-27",
+  "posicion": 13,
+  "archivo": "Acuerdo_Presidente_a_VJ_representa_legal05042016.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1209,
+  "titulo": "ACUERDO por el que se delega en el Director General de Supervisión Financiera de la Comisión Nacional del Sistema de Ahorro para el Retiro la facultad de supervisión de los participantes y actos relacionados en los Sistemas de Ahorro para el Retiro en materia de Administración de Riesgos Financieros.",
+  "tipo": "Reglas, Acuerdos y Lineamientos.",
+  "fecha_dof": "2016-03-18",
+  "registro": "2023-07-27",
+  "posicion": 12,
+  "archivo": "Acuerdo_Presidente_a_DGSF_riesgos_financieros 18032016.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1210,
+  "titulo": "RELACION de planes de pensiones autorizados y registrados ante la Comisión Nacional del Sistema de Ahorro para el Retiro.",
+  "tipo": "Reglas, Acuerdos y Lineamientos.",
+  "fecha_dof": "2026-08-18",
+  "registro": "2023-07-27",
+  "posicion": 58,
+  "archivo": "Relación Planes en DOF 20260818.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1211,
+  "titulo": "ACUERDO de la Junta de Gobierno de la Comisión Nacional del Sistema de Ahorro para el Retiro, por el que dicta políticas y criterios en materia de comisiones.",
+  "tipo": "Reglas, Acuerdos y Lineamientos.",
+  "fecha_dof": "2021-10-26",
+  "registro": "2023-07-27",
+  "posicion": 30,
+  "archivo": "Acuerdo Compilado 20211026 (003).pdf",
+  "liga": null,
+  "asociados": [
+   {
+    "id": 1324,
+    "titulo": "ACUERDO de la Junta de Gobierno de la Comisión Nacional del Sistema de Ahorro para el Retiro, por el que dicta Políticas y Criterios en materia de comisiones.",
+    "fecha_dof": "2021-05-21",
+    "archivo": "ACUERDO_de_la_Junta_de_Gobierno_de_la_CONSAR 210521.PDF",
+    "liga": null
+   }
+  ]
+ },
+ {
+  "id": 1212,
+  "titulo": "LINEAMIENTOS para la divulgación de las sanciones que imponga la Comisión Nacional del Sistema de Ahorro para el Retiro en términos de la Ley para Regular las Agrupaciones Financieras.",
+  "tipo": "Reglas, Acuerdos y Lineamientos.",
+  "fecha_dof": "2015-01-06",
+  "registro": "2023-07-27",
+  "posicion": 18,
+  "archivo": "Lineamientos_divulgacion_sanciones_20150106.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1213,
+  "titulo": "Lineamientos para la Coordinación de Facultades.",
+  "tipo": "Reglas, Acuerdos y Lineamientos.",
+  "fecha_dof": "2013-05-23",
+  "registro": "2023-07-27",
+  "posicion": 17,
+  "archivo": "Lineamientos_Coordinacion_Facultades_DGAE-CGIV_20130523.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1215,
+  "titulo": "ACUERDO por el que se dejan sin efectos diversos acuerdos delegatorios publicados el 27 de diciembre de 2002.",
+  "tipo": "Reglas, Acuerdos y Lineamientos.",
+  "fecha_dof": "2008-11-05",
+  "registro": "2023-07-27",
+  "posicion": 16,
+  "archivo": "Acuerdo_derogatorio 20081105.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1217,
+  "titulo": "ACUERDO por el que se delega en el Director General de Administración de la Comisión Nacional del Sistema de Ahorro para el Retiro, la facultad de contratar adquisiciones, arrendamientos y servicios a través de los procedimientos de invitación a cuando menos tres personas o de adjudicación directa.",
+  "tipo": "Reglas, Acuerdos y Lineamientos.",
+  "fecha_dof": "2008-11-05",
+  "registro": "2023-07-27",
+  "posicion": 15,
+  "archivo": "Acuerdo_delegatorio_Administracion 05112008 ad.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1218,
+  "titulo": "ACUERDO por el que se abrogan diversas disposiciones emitidas por la Comisión Nacional del Sistema de Ahorro para el Retiro.",
+  "tipo": "Reglas, Acuerdos y Lineamientos.",
+  "fecha_dof": "2010-06-02",
+  "registro": "2023-07-27",
+  "posicion": 14,
+  "archivo": "Acuerdo_abrogatorio_CONSAR_100602.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1219,
+  "titulo": "REGLAS para el ajuste de Bonos de Pensión.",
+  "tipo": "Reglas, Acuerdos y Lineamientos.",
+  "fecha_dof": "2010-08-16",
+  "registro": "2023-07-27",
+  "posicion": 14,
+  "archivo": "REGLAS_ajuste_Bonos_Pension 16082010.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1220,
+  "titulo": "REGLAS que establecen facilidades administrativas para el depósito del Ahorro Solidario.",
+  "tipo": "Reglas, Acuerdos y Lineamientos.",
+  "fecha_dof": "2010-04-29",
+  "registro": "2023-07-27",
+  "posicion": 19,
+  "archivo": "Reglas_que_establecen_facilidades_administrativas_deposito_del_Ahorro_Solidario_compilado.pdf",
+  "liga": null,
+  "asociados": [
+   {
+    "id": 1326,
+    "titulo": "REGLAS que establecen facilidades administrativas para el depósito del Ahorro Solidario.",
+    "fecha_dof": "2010-04-29",
+    "archivo": "Ahorro_Solidario_100429.pdf",
+    "liga": null
+   },
+   {
+    "id": 1325,
+    "titulo": "ACUERDO por el que se modifican las Reglas que establecen facilidades administrativas para el depósito del Ahorro Solidario.",
+    "fecha_dof": "2010-08-16",
+    "archivo": "Ahorro_Solidario_100816.pdf",
+    "liga": null
+   }
+  ]
+ },
+ {
+  "id": 1221,
+  "titulo": "LEY GENERAL DE PROTECCIÓN DE DATOS PERSONALES EN POSESIÓN DE SUJETOS OBLIGADOS",
+  "tipo": "Leyes",
+  "fecha_dof": "2017-01-26",
+  "registro": "2023-09-11",
+  "posicion": 26,
+  "archivo": null,
+  "liga": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPDPPSO.pdf",
+  "asociados": []
+ },
+ {
+  "id": 1222,
+  "titulo": "LEY GENERAL DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA",
+  "tipo": "Leyes",
+  "fecha_dof": "2015-05-04",
+  "registro": "2023-09-13",
+  "posicion": 28,
+  "archivo": "LGTAIP.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1224,
+  "titulo": "LEY FEDERAL DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA",
+  "tipo": "Leyes",
+  "fecha_dof": "2016-05-09",
+  "registro": "2023-09-13",
+  "posicion": 27,
+  "archivo": "LFTAIP.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1225,
+  "titulo": "DISPOSICIONES de carácter general que regulan los Programas de Autocorrección aplicables a las Sociedades Controladoras en términos de la Ley para Regular las Agrupaciones Financieras.",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2015-09-01",
+  "registro": "2024-01-11",
+  "posicion": 34,
+  "archivo": "DISPOSICIONES carácter general que regulan los Programas de Autocorrección aplicables a las Sociedad",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1226,
+  "titulo": "LINEAMIENTOS para la divulgación de las sanciones que imponga la Comisión Nacional del Sistema de Ahorro para el Retiro en términos de la Ley para Regular las Instituciones de Tecnología Financiera.",
+  "tipo": "Reglas, Acuerdos y Lineamientos.",
+  "fecha_dof": "2019-03-12",
+  "registro": "2024-01-11",
+  "posicion": 36,
+  "archivo": "LINEAMIENTOS las sanciones que imponga la CONSAR en términos de la Ley para Regular las Institucione",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1227,
+  "titulo": "Políticas, Bases y Lineamientos en Materia de Adquisiciones, Arrendamientos y Servicios de la Comisión Nacional del Sistema de Ahorro para el Retiro",
+  "tipo": "Reglas, Acuerdos y Lineamientos.",
+  "fecha_dof": "2023-02-05",
+  "registro": "2024-01-11",
+  "posicion": 35,
+  "archivo": "Políticas, Bases y Lineamientos en Materia de Adquisiciones, Arrendamientos y Servicios de la Comisi",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1231,
+  "titulo": "Relación de actuarios autorizados para dictaminar Planes de Pensiones",
+  "tipo": "Reglas, Acuerdos y Lineamientos.",
+  "fecha_dof": "2026-12-03",
+  "registro": "2024-03-20",
+  "posicion": 62,
+  "archivo": "Registro de Actuarios general 20261203.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1234,
+  "titulo": "Decreto del Fondo de Pensiones para el Bienestar",
+  "tipo": "Reglas, Acuerdos y Lineamientos.",
+  "fecha_dof": "2024-05-01",
+  "registro": "2024-05-02",
+  "posicion": 39,
+  "archivo": "42. Decreto del Fondo de Pensiones para el Bienestar.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1235,
+  "titulo": "REGLAMENTO de la Ley de los Sistemas de Ahorro para el Retiro",
+  "tipo": "Reglamentos",
+  "fecha_dof": "2024-09-27",
+  "registro": "2024-09-30",
+  "posicion": 44,
+  "archivo": "Reg_LSAR_Compilación 20240930.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1236,
+  "titulo": "Lineamientos que establecen la metodologia para determinar el limite de la participación en el mercado de los Sistemas de Ahorro para el Retiro",
+  "tipo": "Reglas, Acuerdos y Lineamientos.",
+  "fecha_dof": "2024-10-14",
+  "registro": "2024-10-15",
+  "posicion": 45,
+  "archivo": "Lineamientos_Metodologia Límite de Mercado.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1238,
+  "titulo": "Decrero por el que se reconoce el derecho a acceder a una pensión jubilatoria justa y digna de las personas trabajadoras al servicio del Estado, para realizar las acciones correspondientes a efecto de detener y reducir gradualmente la edad mínima para tener derecho a la pensión por jubilación",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2025-06-24",
+  "registro": "2025-06-25",
+  "posicion": 49,
+  "archivo": "DECRETO EDAD 10T 20250626.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1239,
+  "titulo": "Lineamientos para la designación de las Instituciones Educativas encargadas del diseño e impartición de los Cursos de Actualización y Programas de Profesionalización para Asesores Previsionales o Agentes Promotores",
+  "tipo": "Reglas, Acuerdos y Lineamientos.",
+  "fecha_dof": "2025-07-29",
+  "registro": "2025-07-30",
+  "posicion": 51,
+  "archivo": "Anexo Lineamientos.pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1240,
+  "titulo": "Acuerdopor el que se designan los representantes de la Secretaría de Hacienda y Crédito Público ante los órganos colegiados que se indican",
+  "tipo": "Reglas, Acuerdos y Lineamientos.",
+  "fecha_dof": "2013-01-23",
+  "registro": "2025-08-29",
+  "posicion": 53,
+  "archivo": "ACUERDO SHCP_25012013 JUNTA DE GOB.pdf",
+  "liga": null,
+  "asociados": [
+   {
+    "id": 1426,
+    "titulo": "ACUERDO que modifica el diverso por el que se designan los representantes de la Secretaría de Hacienda y Crédito Público ante los Órganos Colegiados que se indican (3o.)",
+    "fecha_dof": "2016-04-01",
+    "archivo": "MODIF ACUERDO SHCP JG CONSAR 20160104.pdf",
+    "liga": null
+   }
+  ]
+ },
+ {
+  "id": 1241,
+  "titulo": "Convocatoria de Prestadora de Servicios 2026",
+  "tipo": "Convocatoria para la Prestadoras de Servicios.",
+  "fecha_dof": "2026-07-22",
+  "registro": "2026-07-27",
+  "posicion": 57,
+  "archivo": "Convocatoria en DOF 20260722.pdf",
+  "liga": null,
+  "asociados": [
+   {
+    "id": 1434,
+    "titulo": "Junta de Aclaraciones 20260727",
+    "fecha_dof": "2026-07-27",
+    "archivo": "1 Acta de Junta de Aclaraciones 20260727.pdf",
+    "liga": null
+   }
+  ]
+ },
+ {
+  "id": 1244,
+  "titulo": "Resolución que modifica las Disposiciones de carácter general aplicables a las sociedades controladoras de grupos financieros y subcontroladoras que regulan las materias que corresponden de manera conjunta a las Comisiones Nacionales Supervisoras",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2026-10-28",
+  "registro": "2026-11-06",
+  "posicion": 61,
+  "archivo": "Modificaciones a las Disposiciones Aplicables a las Sociedades Controladoras y Subcontroladoras..pdf",
+  "liga": null,
+  "asociados": []
+ },
+ {
+  "id": 1245,
+  "titulo": "Formatos para trámites varios",
+  "tipo": "Disposiciones y circulares",
+  "fecha_dof": "2026-12-03",
+  "registro": "2026-12-03",
+  "posicion": 63,
+  "archivo": null,
+  "liga": "https://www.consar.gob.mx/gobmx/recursos/ATDT/Formatos_ATDT.html",
+  "asociados": []
+ }
+]

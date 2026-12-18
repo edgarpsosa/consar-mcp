@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+permissions:
+  contents: write
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalar
+        run: pip install -e ".[dev]"
+      - name: Construir la base desde los textos
+        run: |
+          cp data/manifest.json /tmp/manifest_en_git.json
+          consar-mcp-build --texto
+      - name: El manifiesto en git corresponde a los textos
+        run: diff <(python -c "import json;print(json.load(open('/tmp/manifest_en_git.json'))['manifest_sha256'])") <(python -c "import json;print(json.load(open('data/manifest.json'))['manifest_sha256'])")
+      - name: Pruebas
+        run: pytest -q
+      - name: El servidor arranca y responde por HTTP
+        run: |
+          consar-mcp --http --port 8931 &
+          sleep 5
+          curl -sf -X POST http://127.0.0.1:8931/mcp -H "Content-Type: application/json" -H "Accept: application/json, text/event-stream" \
+            -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | python -c "import sys,json; t=json.load(sys.stdin)['result']['tools']; assert len(t) >= 10, t; print(len(t), 'herramientas')"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: consar-sqlite
+          path: |
+            data/consar.sqlite
+            data/manifest.json
+      - name: Adjuntar la base a la versión
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "${GITHUB_REF_NAME}" data/consar.sqlite data/manifest.json --title "${GITHUB_REF_NAME}" --generate-notes
