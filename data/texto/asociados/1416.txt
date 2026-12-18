@@ -1,0 +1,1090 @@
+SECRETARIA DE HACIENDA Y CREDITO PUBLICO
+MODIFICACIONES a las Disposiciones de carácter general sobre el registro de la contabilidad, elaboración y
+presentación de estados financieros a las que deberán sujetarse los participantes en los Sistemas de Ahorro para el
+Retiro.1
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- HACIENDA.- Secretaría de
+Hacienda y Crédito Público.- Comisión Nacional del Sistema de Ahorro para el Retiro.
+    MODIFICACIONES A LAS DISPOSICIONES DE CARÁCTER GENERAL SOBRE EL REGISTRO DE LA
+      CONTABILIDAD, ELABORACIÓN Y PRESENTACIÓN DE ESTADOS FINANCIEROS A LAS QUE
+     DEBERÁN SUJETARSE LOS PARTICIPANTES EN LOS SISTEMAS DE AHORRO PARA EL RETIRO
+    El Presidente de la Comisión Nacional del Sistema de Ahorro para el Retiro, con fundamento en lo previsto
+en los artículos 1°, 2°, 5° fracciones I, II, III, VII, XIII bis y XVI, 12 fracciones I, VI, VIII y XVI, 18, 84, 85, 86, 87
+y 88 de la Ley de los Sistemas de Ahorro para el Retiro; 1°, 106, 107 y 108 del Reglamento de la Ley de los
+Sistemas de Ahorro para el Retiro; 1, 2 fracción III y 8o. primer párrafo del Reglamento Interior de la Comisión
+Nacional del Sistema de Ahorro para el Retiro, y
+                                                   CONSIDERANDO
+    Que derivado de la entrada en vigor de las Disposiciones de carácter general que establecen el régimen
+de inversión al que deberán sujetarse las Sociedades de Inversión Especializadas de Fondos para El Retiro,
+publicadas en el Diario Oficial de la Federación el 31 de mayo de 2019, que contempló del cambio del
+esquema de multifondos (familia de Sociedad de Inversión Especializada de Fondos para el Retiro-Siefores)
+hacia un modelo de ciclo de vida (Siefores generacionales), implica que cada cinco años debe crearse una
+nueva Siefore para la generación más joven de trabajadores, que recibirá los recursos depositados hasta
+entonces en al Siefore Básica Inicial, a esa acción se le conoce como transferencia quinquenal;
+    Que al cercarse la fecha de la transferencia quinquenal y dado que desaparece la Siefore Básica 55-59 y
+se crea la Siefore Básica 95-99 que iniciará operaciones el 23 de agosto de 2024, es necesario efectuar
+ajustes relativos a las reglas y catálogos contables con la finalidad de que las Administradoras se encuentren
+en posibilidad de cumplir de forma adecuada con sus obligaciones;
+    Que para efectos de lo anterior se estima necesario ajustar los catálogos de cuentas de activo del estado
+de situación financiera, las guías de registro de cuentas de estado de situación financiera y guías de registro
+en cuentas de orden, a efecto de que en las mismas ya se establezcan las referencias a la Siefore Básica 95-
+99;
+    Que, para mantener un control adecuado de la información contable en materia financiera, y precisar que
+los resarcimientos por las variaciones en el precio de la acción también deben efectuarse a las propias
+Siefores, es necesario realizar un ajuste en la metodología de dicho cálculo, así como actualizar los catálogos
+de cuentas para la agrupación y formulación de estados financieros de las sociedades de inversión y guía
+contable de operaciones para sociedades de inversión, en los cuales se refleje dicha información;
+   Que es necesario actualizar el Formato guía para la elaboración de los estados financieros, dado que
+actualmente no refleja conceptos que ya se encuentran dentro de los catálogos, sin embargo, no ha sido
+actualizado;
+    Que con la finalidad de que la información contable que presentan a esta Comisión las Administradoras,
+Sociedades de Inversión y Empresas Operadoras sea confiable, comprensible y comparable, como se
+establece en las Disposiciones que se modifican, es necesario realizar ajustes, actualizaciones y precisiones
+que robustecen la Guía Contable complementando aquellos registros contables que actualmente se reportan
+de manera habitual pero de forma muy general, dichas actualizaciones facilitarán a los Participantes en los
+Sistemas de ahorro para el retiro presentar dicha información con veracidad, representatividad, objetividad,
+verificabilidad, suficiencia y oportunidad y por otro lado, permitirán que los regulados mantengan un mejor
+control del registro de su contabilidad;
+    Que las presentes modificaciones no representan un costo para su implementación ya que las mismas
+únicamente implican precisiones que permitirán a los regulados una mejor observancia de la normatividad
+aplicable toda vez que los conceptos que se precisan ya se registran actualmente, por lo que no se generan
+cargas adicionales, y
+
+
+
+
+1   Publicado en el Diario Oficial de la Federación el 13 de junio de 2024
+   Que en términos del artículo 71 párrafo cuarto de la Ley General de Mejora Regulatoria, y conforme a lo
+determinado por la Comisión Nacional de Mejora Regulatoria mediante oficio CONAMER/24/2334 de fecha 27
+de mayo 2024 las presentes modificaciones no implican costos de cumplimiento para los particulares, por lo
+que ha tenido a bien expedir las siguientes:
+   MODIFICACIONES Y A ADICIONES LAS DISPOSICIONES DE CARÁCTER GENERAL SOBRE EL
+REGISTRO DE LA CONTABILIDAD, ELABORACIÓN Y PRESENTACIÓN DE ESTADOS FINANCIEROS A
+  LAS QUE DEBERÁN SUJETARSE LOS PARTICIPANTES EN LOS SISTEMAS DE AHORRO PARA EL
+                                      RETIRO
+    ÚNICO.- Se MODIFICAN los artículos 20, primer párrafo; 21, primer y segundo párrafos; del Anexo “A”
+denominado “Catálogo de Cuentas de Afore” “Catálogo de Cuentas de Activo del Estado de Situación
+Financiera la Cuenta 1230, subcuentas 04 y 11; la Cuenta 1232, subcuenta 10; la Cuenta 1233, subcuenta
+10; la Cuenta 1310, subcuenta 10; . la Cuenta 5101, subcuenta 10; la Cuenta 5106, subcuentas 10 y 31; la
+Cuenta 7106, subcuentas 01 y 02; la Cuenta 7107, subcuentas 01 y 02; la Cuenta 7124, subcuentas 01, 02,
+03, 04, 05, 06, 07, 08 y 09; la Cuenta 7125, subcuenta 01; en su formato 7206, subcuentas 01 y 02; la Cuenta
+7207, subcuentas 01 y 02; la Cuenta 7224 subcuentas 01, 02, 03, 04, 05, 06, 07, 08 y 09, y la Cuenta 7225
+subcuenta 01; del Anexo “B” denominado “Guías de registro de cuentas de Estado de situación
+financiera” ”Guía de Registro de cuentas de Activo” la Cuenta 1230, subcuentas 04 y 11; la Cuenta 1232,
+subcuenta 10; la Cuenta 1233, subcuenta 10, y la Cuenta 1310, subcuenta 10; del “Anexo C” denominado
+“Guías de Registro de Cuentas de Resultados” “Guía de Registro de Cuentas Acreedoras de
+Resultados” la Cuenta 5101, subcuenta 10 y la Cuenta 5106, subcuentas 10 y 31; “Anexo D” denominado
+“Guías de Registro en Cuentas de Orden” la Cuenta 7106 subcuentas 01 y 02; la Cuenta 7107, subcuentas
+01 y 02; la Cuenta 7124, subcuentas 01, 02, 03, 04, 05, 06, 07, 08 y 09, y la Cuenta 7125, subcuenta 01;
+“Anexo L” denominado “Guía Contable de Operaciones para Sociedades de Inversión” las descripción
+de la operación 82.1.3 ““Anexo N” denominado “Formato guía para la elaboración de los estados
+financieros” la cuenta 5133 “Otros premios y derechos / Otros productos” y la Cuenta 5133 “Resultado
+cambiario” ; Se ADICIONAN en el Anexo K” denominado “Catálogo de Cuentas para la Agrupación y
+Formulación de Estados Financieros de las Sociedades De Inversión” la Cuenta 1309, subcuenta 04, y la
+Cuenta 5133, subcuenta 25; en el “Anexo L” denominado “Guía Contable de Operaciones para
+Sociedades de Inversión” las descripciones de la operación 37.3.1 “Registro de la provisión del reembolso
+de costos o comisiones diario”; 37.3.2 “Valuación de la provisión del reembolso de costos o comisiones en
+Divisas”; 37.3.3 “COBRO DEL REEMBOLSO”; 37.3.3.1 “Cuando se recibe el reembolso en pesos”; 37.3.3.2
+“Cuando se recibe el reembolso en divisa”; 76.3 “Registro de la comisión sobre saldo por ajuste en el precio
+de las acciones representativas del capital social de las Siefore” todos con sus respectivas cuentas,
+subcuentas y descripciones; 79.1.1 “RENDIMIENTOS DE LAS CHEQUERAS”, “Intereses por pagar por
+gestión en chequeras”; 82.1.3 “Cuando se liquida en moneda extranjera. Cuando se identifica un
+incumplimiento”; 82.2 “Incumplimientos en la venta de activo objetos de inversión”; 82.2.2 LIQUIDACIÓN
+“Cuando se entregan los títulos y se liquida el incumplimiento. Se cancela el saldo por Incumplimiento”; 82.2.3
+“Cuando se liquida en moneda extranjera”; 82.2.4 "Valuación para el siguiente día”; 82.2.5 LIQUIDACIÓN
+“Cuando se entregan los títulos y se liquida el incumplimiento”; 89.1 “Incumplimiento de Liquidación de flujos
+en efectivo por IFD”; 89.1.1 LIQUIDACIÓN “Se cancela saldo por Incumpliendo de la cuenta por cobrar”;
+“89.1.2 “Incumplimiento de liquidación de flujos de efectivo en moneda extranjera”; 89.1.2.1 “Valuación para el
+siguiente día”; 89.1.2.2 “Liquidación” “Cuando se entregan los títulos y se liquida el incumplimiento”; “Anexo
+O” denominado “Determinación del Resarcimiento a los Trabajadores Afectados y a la Sociedad de
+Inversión” con un segundo párrafo, su fracción primera y una fórmula, para quedar como sigue:
+  MODIFICACIONES A LAS DISPOSICIONES DE CARÁCTER GENERAL SOBRE EL REGISTRO DE LA
+    CONTABILIDAD, ELABORACIÓN Y PRESENTACIÓN DE ESTADOS FINANCIEROS A LAS QUE
+   DEBERÁN SUJETARSE LOS PARTICIPANTES EN LOS SISTEMAS DE AHORRO PARA EL RETIRO
+    “Artículo 20.- En aquellos casos en que la Sociedad de Inversión incurra en errores u omisiones que
+impliquen Ajustes Contables retroactivos que tengan como consecuencia un impacto en la valuación del
+precio de las acciones representativas de su capital, la Administradora que opere la Sociedad de Inversión
+deberá realizar la actualización del mismo en la Bolsa de Valores de que se trate, en un plazo que no exceda
+de tres días hábiles contados a partir del día en que se realizó la corrección, proporcionando evidencia a la
+Comisión en el mismo plazo. Así mismo, la Administradora que opere a la Sociedad de Inversión de que se
+trate, deberá resarcir a los Trabajadores afectados por las variaciones en el precio de la acción y en su caso
+resarcir la afectación a la Sociedad de Inversión conforme a lo dispuesto en el artículo 21 de las presentes
+disposiciones de carácter general, proporcionando a esta Comisión evidencia detallada. Para tal efecto, las
+Sociedades de Inversión deberán sujetarse a lo previsto en el artículo 99 de la Ley.
+         …
+         …
+         …
+        …
+        …
+        …
+        …”
+   “Artículo 21.- En caso de resarcimiento a los Trabajadores o a la Sociedad de Inversión, la
+Administradora que opere la Sociedad de Inversión de que se trate, deberá cubrirlo, considerando lo previsto
+en el Anexo O.
+    La Administradora deberá cubrir los gastos que se deriven en caso de que la Sociedad de Inversión
+incurra en errores u omisiones que impliquen Ajustes Contables retroactivos, tales como el resarcimiento a los
+trabajadores afectados, resarcimiento a la Sociedad de Inversión, actualización del precio de las acciones
+representativas de su capital en la Bolsa de Valores o cualquier otro análogo que sea la denominación que se
+le dé, vinculado con las correcciones a que se refieren los artículos 19 y 20 de las presentes disposiciones.”
+
+
+                                                “ANEXO “A”
+                                  CATÁLOGO DE CUENTAS DE AFORE
+             CATÁLOGO DE CUENTAS DE ACTIVO DEL ESTADO DE SITUACIÓN FINANCIERA
+     Cuenta        Subcuenta                                              Concepto
+…                  …                     …
+      1230                  04           Inversiones en Instrumentos Financieros Negociables Siefore Básica 95-99
+…                  …                     …
+      1230                  11           Instrumento para cobrar o vender Siefore Básica 95-99
+…                  …                     …
+      1232                  10           Siefore Básica 95-99
+…                  …                     …
+      1233                  10           Siefore Básica 95-99
+…                  …                     …
+      1310                  10           Siefore Básica 95-99
+…                  …                     …
+      5101                  10           Comisiones por Saldos Siefore Básica 95-99
+…                  …                     …
+
+
+     Cuenta        Subcuenta             Concepto
+      5106                  10           Por Valuación Siefore Básica 95-99
+…                  …                     …
+      5106                  31           Por Venta Siefore Básica 95-99
+…                  …                     …
+      7106                  01           Siefore Básica 95-99 (número de acciones)
+      7106                  02           Siefore Básica 95-99 Complemento en pesos
+…                  …                     …
+      7107                  01           Siefore Básica 95-99 (número de acciones)
+      7107                  02           Siefore Básica 95-99 Complemento en pesos
+…                  …                     …
+      7124                  01           Siefore Básica 95-99 Retiro
+      7124                  02           Siefore Básica 95-99 Cesantía en Edad Avanzada y Vejez
+      7124                  03           Siefore Básica 95-99 Cuota Social
+         7124               04           Siefore Básica 95-99 SAR Anterior
+         7124               05           Siefore Básica 95-99 Ahorro Voluntario IMSS
+         7124               06           Siefore Básica 95-99 SAR ISSSTE 1992
+         7124               07           Siefore Básica 95-99 RVC ISSSTE
+         7124               08           Siefore Básica 95-99 Aportaciones de Ahorro Solidario ISSSTE
+         7124               09           Siefore Básica 95-99 Ahorro Voluntario ISSSTE
+…                   …                    …
+         7125               01           Complemento en pesos Siefore Básica 95-99
+…                   …                    …
+         7206               01           Número de acciones Siefore Básica 95-99
+         7206               02           Complemento en pesos Siefore Básica 95-99
+…                   …                    …
+         7207               01           Número de acciones Siefore Básica 95-99
+         7207               02           Complemento en pesos Siefore Básica 95-99
+…                   …                    …
+         7224               01           Retiro Siefore Básica 95-99
+         7224               02           Cesantía en Edad Avanzada y Vejez Siefore Básica 95-99
+         7224               03           Cuota social Siefore Básica 95-99
+         7224               04           SAR Anterior Siefore Básica 95-99
+         7224               05           Ahorro Voluntario IMSS Siefore Básica 95-99
+         7224               06           SAR ISSSTE 1992 Siefore Básica 95-99
+         7224               07           RCV ISSSTE Siefore Básica 95-99
+         7224               08           Aportaciones de Ahorro Solidario ISSSTE Siefore Básica 95-99
+         7224               09           Ahorro Voluntario ISSSTE Siefore Básica 95-99
+…                   …                    …
+         7225               01           Siefore Básica 95-99 Complemento en pesos
+…                   …                    …”
+
+
+    …”
+                                                     “ANEXO B
+                GUÍAS DE REGISTRO DE CUENTAS DE ESTADO DE SITUACIÓN FINANCIERA
+                              GUÍA DE REGISTRO DE CUENTAS DE ACTIVO
+Cuenta      Subcuenta   Concepto                                                 Descripción
+
+…          …            …                            …
+
+1230       04           Inversiones             en     Se registrarán las inversiones de excedentes en tesorería de la
+                        Instrumentos   Financieros     “Siefore Básica 95-99“ en instrumentos financieros cuyo objetivo
+                        Negociables Siefore Básica     es invertir con el propósito de obtener una utilidad entre el precio
+                        95-99                          de compra y el de venta, o sea en función de la administración
+                                                       de los riesgos de Mercado de dicho instrumento de acuerdo con
+                                                       la norma vigente correspondiente.
+
+                                                       Se registrará el importe de la diferencia por valuación a valor
+                                                       razonable de las inversiones en instrumentos financieros
+                                                       negociables en la “Siefore Básica 95-99“, que se determinará
+                                                       entre el valor en libros anterior contra su valor razonable (a la
+                                                       fecha de valuación), la cual deberá registrarse en el estado de
+                                          resultados del periodo en el que ocurra o, en su caso,
+                                          reconociendo en el ORI aquellos instrumentos que no se
+                                          negocian en el corto plazo, de conformidad con la Norma vigente
+                                          correspondiente.
+
+…      …    …                           …
+
+1230   11   Instrumento para cobrar o Se registrarán las inversiones de excedentes en tesorería en la
+            vender Siefore Básica 95- “Siefore Básica 95-99” en instrumentos financieros cuyo objetivo
+            99                          es cobrar los flujos de efectivo contractuales por cobros de
+                                        principal e interés, o bien obtener una utilidad en su venta, cuando
+                                        esta    sea   conveniente.   En   su   registro   o   valuación   de
+                                        reconocimiento inicial deberán ser valuados a su valor razonable
+                                        de acuerdo con la Norma vigente correspondiente. La inversión
+                                        debe reconocerse al precio de la contraprestación pactada de la
+                                        fecha de concertación.
+
+                                        Se registrará el importe de la diferencia por valuación a valor
+                                        razonable de las inversiones en instrumentos Financieros para
+                                        Cobrar o Vender en la “Siefore Básica 95-99”, que se determinará
+                                        entre el valor en libros anterior contra su valor razonable (a la
+                                        fecha de valuación), la cual deberá registrarse dentro del ORI de
+                                        conformidad con la Norma vigente correspondiente, antes de
+                                        afectar a ORI, las siguientes partidas deberán afectar a la utilidad
+                                        o pérdida neta y el valor del IFCV: -Intereses devengados sobre la
+                                        base de su tasa de interés efectiva,-fluctuaciones cambiarias en el
+                                        momento que ocurran y – disminuciones en el valor que sean
+                                        atribuibles al deterioro por pérdidas crediticias esperadas del
+                                        IFCV.
+
+…      …    …                           …
+
+1232   10   Siefore básica 95-99        Se registrará la inversión hecha por la Administradora en la
+                                        “Siefore Básica 95-99” considerando al menos el monto requerido
+                                        de conformidad con lo señalado en la regulación vigente emitida
+                                        por la CONSAR, sin exceder el margen de maniobra definido por
+                                        la Administradora para hacer frente a fluctuaciones en el valor de
+                                        los fondos. Esta inversión será considerada dentro del rubro de
+                                        “inversiones permanentes en acciones” valuadas a su costo de
+                                        adquisición con base en el método de participación, reconociendo
+                                        su efecto por valuación en el estado de resultados “Participación
+                                        en los resultados de subsidiarias”, como lo establecen las NIF´s
+                                        que le son aplicables.
+
+1233   10   Siefore básica 95-99        Se registrará la inversión hecha por la Administradora en la
+                                        “Siefore Básica 95-99” por el monto del capital mínimo fijo pagado
+                                        en cumplimiento con la regulación vigente emitida por la CONSAR.
+                                        Esta inversión será considerada dentro del rubro de “inversiones
+                                        permanentes en acciones” valuadas a su costo de adquisición con
+                                        base en el método de participación, reconociendo su efecto por
+                                        valuación en el estado de resultados “Participación en los
+                                        resultados de subsidiarias” como lo establecen las NIF´s que le
+                                        son aplicables.
+
+1310   10   Siefore básica 95-99        Se registrarán las comisiones pendientes de cobro por servicios
+                                        prestados por la administración de las cuentas individuales de los
+                                                              trabajadores de la “Siefore Básica 95-99”, de acuerdo al
+                                                              porcentaje autorizado, de conformidad con lo establecido en la
+                                                              regulación vigente y en la NIF correspondiente.
+
+…              …               …                              …
+
+…”
+
+                                                             “ANEXO C
+
+                                GUÍAS DE REGISTRO DE CUENTAS DE RESULTADOS
+
+                        GUÍA DE REGISTRO DE CUENTAS ACREEDORAS DE RESULTADOS
+
+     Cuenta         Subcuenta                        Concepto                                                Descripción
+
+…                   …                          …                                                   …
+
+       5101                    10              Comisiones por Saldos Siefore Básica95-99
+
+…                   …                          …
+
+       5106                    10              Por Valuación Siefore Básica 95-99                  …
+
+…                   …                          …
+
+       5106                    31              Por venta Siefore Básica 95-99
+
+     …”
+
+
+
+                                                             “ANEXO D
+
+                                     GUÍAS DE REGISTRO EN CUENTAS DE ORDEN
+
+Cta.      Sub           Cuenta de          Cta.      Sub          Cuenta de                           Descripción
+          Cta.          naturaleza                   Cta.         naturaleza
+                        deudora                                 acreedora.-
+                                                             CONTRACUENTA
+
+ …         …       …                      …         …       …                       …
+
+7106      01       Siefore Básica 95-      7206     01      Número de               Se registrará el número de acciones de
+                   99    (número     de                     acciones Siefore        Siefore   95-99    que   suscriba   un   tercero
+                   acciones)                                Básica 95-99            (diferente a la Administradora).
+
+7106      02       Siefore Básica 95-      7206     02      Complemento en          Se registrará el complemento en pesos que
+
+                   99Complemento en                         pesos Siefore           sumado al número de acciones de la cuenta
+
+                   pesos                                    Básica 95-99            anterior, reporte el saldo a valor nominal de las
+
+                                                                                    acciones de “Siefore Básica 95-99” a la fecha
+
+                                                                                    de emisión de la información.
+
+ …        …        …                      ..        …       …                       …
+
+7107      01       Siefore Básica 95-      7207     01      Número de               Se registrará el valor de las acciones de las
+
+                   99    (número     de                     acciones Siefore        que participa la Afore en la Siefore Básica 95-
+
+                   acciones)                                Básica 95-99            99.
+
+7107      02       Siefore Básica 95-      7207     02      Complemento en          Se registrará el complemento en pesos que su
+             99Complemento en                     pesos Siefore        sumado al número de acciones de la cuenta
+
+             pesos                                Básica 95-99         anterior, reporte el saldo a valor nominal de las
+
+                                                                       acciones de “Siefore Básica 95-99” a la fecha
+
+                                                                       de emisión de la información.
+
+ …     …     …                       …      …     …                    …
+
+7124   01    Siefore Básica 95-      7224   01    Retiro Siefore       Se registrará el valor de acciones de los
+             99 Retiro                            Básica 95-99         trabajadores o afiliados generadas por la
+                                                                       compra y venta de acciones en la “Siefore
+                                                                       Básica 95-99” en la “cuenta de Retiro”,
+                                                                       operados en la base de datos de trabajadores
+                                                                       administrada   por   la   Afore.   Esta   cuenta
+                                                                       reportará el saldo en acciones administrados
+                                                                       por la AFORE en esta Siefore.
+
+7124    02   Siefore Básica 95-      7224    02   Cesantía en Edad     Se registrará el valor de acciones de los
+             99   Cesantía      en                Avanzada y Vejez     trabajadores o afiliados generadas por la
+             Edad Avanzada y                      Siefore Básica 95-   compra y venta de acciones en la “Siefore
+             Vejez.                               99                   Básica 95-99“ en la “cuenta de Cesantía en
+                                                                       Edad Avanzada y Vejez”, operados en la base
+                                                                       de datos de trabajadores administrada por la
+                                                                       Afore. Esta cuenta reportará el saldo en
+                                                                       acciones administrados por la AFORE en esta
+                                                                       Siefore.
+
+        03   Siefore Básica 95-      7224    03   Cuota social Siefore Se registrará el valor de acciones de los
+
+7124         99 Cuota Social.                     Básica 95-99.        trabajadores o afiliados generadas por la
+                                                                       compra y venta de acciones en la “Siefore
+                                                                       Básica 95-99” en la “cuenta de Cuota Social”,
+                                                                       operados en la base de datos de trabajadores
+                                                                       administrada   por   la   Afore.   Esta   cuenta
+                                                                       reportará el saldo en acciones administradas
+                                                                       por la AFORE en esta Siefore.
+
+7124    04   Siefore Básica 95-      7224    04   SAR Anterior         Se registrará el valor de acciones de los
+             99 SAR Anterior                      Siefore Básica 95-   trabajadores o afiliados generadas por la
+                                                  99                   compra y venta de acciones en la “Siefore
+                                                                       Básica 95-99” en la “cuenta de SAR anterior”,
+                                                                       operados en la base de datos de trabajadores
+                                                                       administrada   por   la   Afore.   Esta   cuenta
+                                                                       reportará el saldo en acciones administradas
+                                                                       por la AFORE en esta Siefore.
+
+7124    05   Siefore Básica 95-      7224    05   Ahorro Voluntario    Se registrará el número de acciones de los
+             99          Ahorro                   IMSS Siefore         trabajadores o afiliados generadas por la
+             Voluntario IMSS                      Básica 95-99         compra y venta de acciones en la “Siefore
+                                                                  Básica 95-99” en la “cuenta de Ahorro
+                                                                  Voluntario IMSS”, operados en la base de
+                                                                  datos de trabajadores administrada por la
+                                                                  Afore. Esta cuenta reportará el saldo en
+                                                                  acciones administradas por la AFORE en esta
+                                                                  Siefore.
+
+7124   06   Siefore Básica 95-   7224   06   SAR ISSSTE 1992      Se registrará el número de acciones de los
+            99   SAR ISSSTE                  Siefore Básica 95-   trabajadores o afiliados generadas por la
+            1992                             99                   compra y venta de acciones en la “Siefore
+                                                                  Básica 95-99” en la “cuenta de SAR ISSSTE
+                                                                  1992”, operados en la base de datos de
+                                                                  trabajadores administrada por la Afore. Esta
+                                                                  cuenta     reportará   el   saldo    en     acciones
+                                                                  administradas por la AFORE en esta Siefore.
+
+7124   07   Siefore Básica 95-   7224   07   RCV ISSSTE           Se registrará el número de acciones de los
+            99 RCV ISSSTE                    Siefore Básica 95-   trabajadores o afiliados generadas por la
+                                             99                   compra y venta de acciones en la “Siefore
+                                                                  Básica 95-99” en la “cuenta de RVC ISSSTE”,
+                                                                  operados en la base de datos de trabajadores
+                                                                  administrada    por    la   Afore.   Esta    cuenta
+                                                                  reportará el saldo en acciones administradas
+                                                                  por la AFORE en esta Siefore.
+
+7124   08   Siefore Básica 95-   7224   08   Aportaciones de      Se registrará el número de acciones de los
+            99 Aportaciones de               Ahorro Solidario     trabajadores o afiliados generadas por la
+            Ahorro   Solidario               ISSSTE Siefore       compra y venta de acciones en la “Siefore
+            ISSSTE                           Básica 95-99         Básica 95-99” en la “cuenta de Aportaciones
+                                                                  de Ahorro Solidario ISSSTE”, operados en la
+                                                                  base de datos de trabajadores administrada
+                                                                  por la Afore. Esta cuenta reportará el saldo en
+                                                                  acciones administradas por la AFORE en esta
+                                                                  Siefore.
+
+7124   09   Siefore Básica 95-   7224   09   Ahorro Voluntario    Se registrará el número de acciones de los
+            99         Ahorro                ISSSTE Siefore       trabajadores o afiliados generadas por la
+            Voluntario ISSSTE                Básica 95-99         compra y venta de acciones en la “Siefore
+                                                                  Básica 95-99” en la “cuenta de Ahorro
+                                                                  Voluntario ISSSTE”, operados en la base de
+                                                                  datos de trabajadores administrada por la
+                                                                  Afore. Esta cuenta reportará el saldo en
+                                                                  acciones administradas por la AFORE en esta
+                                                                  Siefore.
+
+…      …    …                    …      …    …                    …
+
+7125   01   Complemento     en   7225   01   Siefore Básica 95-   Se registrará el complemento en pesos que
+            pesos      Siefore               99Complemento en     sumado al número de acciones de las
+                     Básica 95-99                            pesos                 subcuentas     de    la    cuenta      “Acciones
+                                                                                   administradas por cuenta de trabajadores”,
+                                                                                   reporte el saldo total a valor nominal en pesos
+                                                                                   de tales acciones en la “Siefore Básica 95-99”
+                                                                                   a la fecha de emisión de la información
+                                                                                   financiera o de su publicación.
+
+    …         …      …                      …        …       …                     …
+
+                                                              ANEXO K:
+
+CATÁLOGO DE CUENTAS PARA LA AGRUPACIÓN Y FORMULACIÓN DE ESTADOS FINANCIEROS DE
+                          LAS SOCIEDADES DE INVERSIÓN
+
+    Cuenta           Subcuenta                                              Concepto Propuesta
+
+         …                 …               …
+
+         13                 0              GRUPO 13: DEUDORES DIVERSOS
+
+         …                 …               …
+
+        1309               04                  Reembolsos por costos o comisiones de Renta Variable Extranjera
+
+         …                 …               …
+
+         51                 0              Grupo 51: cuentas de resultados acreedoras
+
+         …                 …               …
+
+        5133               25                  Reembolso de costos o comisiones Renta Variable Extranjera
+
+         …                 …               …
+
+
+
+     …”
+
+
+
+                                                              ANEXO L
+
+                      GUÍA CONTABLE DE OPERACIONES PARA SOCIEDADES DE INVERSIÓN
+
+                                    COMISIÓN NACIONAL DEL SISTEMA DE AHORRO PARA EL RETIRO
+
+                          ANEXO L. GUÍA CONTABLE DE OPERACIONES PARA SOCIEDADES DE INVERSIÓN
+
+    Descripción de la                       DEBE                                   HABER                       Descripción de la
+         operación                                                                                                   operación
+                           Cta.     Sub            Nombre            Cta.   Sub          Nombre
+                                    Cta.                                    Cta.
+
+
+
+
+                                                 INICIO DE OPERACIONES DE LA SIEFORE
+
+37.- COBRO DE DIVIDENDOS
+
+…
+
+37.3.1 Registro de la
+provisión del reembolso
+de costos o comisiones
+diario
+Registro de la provisión        1309        REEMBOLSOS Y                 5133        OTROS PRODUCTOS                Registro del reembolso
+del reembolso diario del                    OTROS INTERESES                                                         diario del Administrador
+Administrador             del                                                                                       del Vehículo a la Siefore
+Vehículo a la Siefore                                                                                               por    los      costos         o
+                                              Reembolsos por costos
+por      los     costos     o          04                                       25   Reembolso de costos o          comisiones por gestión.
+                                              o comisiones de Renta
+comisiones por gestión.                                                              comisiones Renta Variable
+                                              Variable Extranjera
+                                                                                     Extranjera
+
+
+
+37.3.2 Valuación de la
+provisión del reembolso
+de costos o comisiones
+en Divisas
+
+En su caso, registro de         1309        REEMBOLSOS Y                 5133        OTROS PRODUCTOS                En su caso, registro de la
+la    utilidad   cambiaria,                 OTROS INTERESES                                                         ganancia cambiaria. (Si
+actualización       de     la                                                                                       el nuevo tipo de cambio
+cuenta por cobrar del                                                                                               vigente      para        el   día
+reembolso, utilizando el                      Reembolsos por costos                                                 siguiente del vector de
+                                       04     o comisiones de Renta             XX   (Utilizar    la    subcuenta
+nuevo tipo de cambio                                                                                                precios es mayor al tipo
+                                              Variable Extranjera                    correspondiente)
+vigente del vector de                                                                                               de     cambio            vigente
+precios.                                                                                                            reportado en el vector de
+                                                                                                                    precios del día anterior).
+
+En su caso, registro de         5133        OTROS PRODUCTOS              1309        REEMBOLSOS Y OTROS             Actualización        de        la
+la pérdida cambiaria.                                                                INTERESES                      cuenta por cobrar por el
+(Si el nuevo tipo de                                                                                                importe del reembolso,
+cambio vigente para el                                                          04                                  utilizando el nuevo tipo
+día siguiente del vector                                                             Reembolsos por costos o        de cambio vigente para
+                                       XX   (Utilizar   la   subcuenta
+de precios es menor al                                                               comisiones        de   Renta   el día siguiente del vector
+                                            correspondiente)
+tipo de cambio vigente                                                               Variable Extranjera            de precios.
+reportado en el vector
+de     precios     del    día
+anterior).
+
+37.3.3     COBRO          DEL
+REEMBOLSO
+
+El día que se recibe el
+importe acumulado del
+reembolso
+
+37.3.3.1       Cuando      se   1301        LIQUIDADORA                  1309        REEMBOLSOS Y OTROS
+recibe el reembolso en                                                               INTERESES
+                                                                                04                                  Registro            de         la
+pesos
+                                                                                     Reembolsos por costos o        cancelación de la cuenta
+                                       01   Liquidación mismo día
+Registro del cobro del                                                               comisiones        de   Renta   por cobrar por el importe
+reembolso                                                                            Variable Extranjera            del reembolso.
+
+37.3.3.2       Cuando      se
+recibe el reembolso en
+divisa
+
+Registro del monto total        1103        BANCOS    MONEDAS            1309        REEMBOLSOS Y OTROS
+a recibir, utilizando el                    EXTRANJERAS                              INTERESES
+                                                                                                                    Registro       de      la
+tipo de cambio vigente
+                                                                                                                    cancelación de la cuenta
+en su caso, reportado
+                                                                                                                    por cobrar por el importe
+en el último vector de                      (Utilizar subcuenta                      Reembolsos por costos o
+                                       XX                                       04                                  del reembolso.
+precios conocido (el                                                                 comisiones     de   Renta
+                                            correspondiente)
+que se recibió el día                                                                Variable Extranjera
+anterior).
+Registro del número de                 7115        BANCOS DIVISAS EN         7215        BANCOS DIVISAS EN
+unidades de la divisa
+                                                   MONEDA EXTRANJERA                     MONEDA EXTRANJERA
+recibidas             por         la
+operación del cobro del
+reembolso                                     XX   (Utilizar la subcuenta           XX   (Utilizar la subcuenta
+
+                                                   correspondiente)                      correspondiente)
+
+
+
+
+…                                       …     …    …                         …      …    …                         …
+
+76.- PROVISIÓN Y PAGO DE COMISIONES SOBRE SALDO
+
+…
+
+76.3     Registro           de    la
+comisión sobre saldo
+por ajuste en el precio
+de        las          acciones
+representativas                  del
+capital social de las
+Siefore.
+
+En su caso, registro del               5230        GASTOS GENERALES          1301        LIQUIDADORA
+ajuste en la comisión                         02   Comisiones sobre saldos
+sobre           saldo            por               Trabajadores                     01   Liquidación mismo día
+subvaluación            en        el
+precio     de     la        acción
+(cuando          el         precio
+correcto fue mayor).
+
+
+
+En su caso, registro del               1301   01   LIQUIDADORA               5230        GASTOS GENERALES
+ajuste en la comisión                              Liquidación mismo día            02   Comisiones sobre saldos
+sobre           saldo            por                                                     Trabajadores
+sobrevaluación              en    el
+precio     de     la        acción
+(cuando          el         precio
+correcto fue menor)
+
+
+Nota:     El     registro se
+deberá realizar cuando
+se haga el ajuste en el
+saldo            de              las
+comisiones,            con        la
+finalidad de que dichas
+cuentas               contables
+registren         lo             que
+efectivamente           se       ha
+pagado por concepto
+de comisiones.
+
+…                                      …      …    …                         …      …    …                         …
+
+79.- RENDIMIENTOS DE LAS CHEQUERAS
+
+….
+
+79.1.1      Intereses            por
+pagar por gestión en
+chequeras
+
+Se       provisionan             los   5230        GASTOS GENERALES          2101        ACREEDORES                Se   provisionan   los
+intereses    por    pagar                                                                                         intereses      por        pagar
+generados por gestión                20   Otros                                 21   Otras cuentas por pagar      generados por gestión de
+de las chequeras.                                                                                                 las chequeras.
+
+Se registra el pago de        2101        ACREEDORES                     1301        LIQUIDADORA                  Registro         de          la
+los intereses pagados                                                                                             cancelación de la cuenta
+por   gestión      en   las          21   Otras cuentas por pagar               01   Liquidación mismo día        por    pagar         de     los
+chequeras.                                                                                                        intereses por gestión en
+                                                                                                                  las chequeras.
+…                             …      …    …                              …      …    …                            …
+
+82.- INCUMPLIMIENTOS EN LA COMPRA - VENTA DE INSTRUMENTOS FINANCIEROS
+
+82.1.- INCUMPLIMIENTOS EN LA COMPRA DE INSTRUMENTOS FINANCIEROS
+
+…
+
+82.1.3    Cuando  se
+liquida   en  moneda
+extranjera
+Cuando se identifica un       2108        DIVISAS                  POR   1103        BANCOS MONEDAS
+incumplimiento                       XX   ENTREGAR                                   EXTRANJERAS
+                                                                                                                  La cuenta por pagar
+Registro del pasivo por                   (Utilizar subcuenta                                                     liquidación 24 horas se
+el monto pagado por la                    correspondiente)                                                        traspasa a la liquidadora.
+operación, valuada en
+pesos con el tipo de
+cambio
+correspondiente.
+Registro en el caso de        1105        DEPÓSITOS                      2101        ACREEDORES
+exceso en la cuenta de                    RESERVADOS                                                              Se traspasa el saldo de
+Bancos.                                   AL PAGO DE                                                              la cuenta de depósitos
+                                          COMPROMISOS                                                             reservados al pago de
+Se traspasa el saldo de                   FUTUROS EN MONEDA                                                       compromisos futuros, a
+la cuenta de Bancos                                                                                               la        cuenta     de
+                                          EXTRANJERA
+monedas extranjeras a                                                                                             incumplimientos valuado
+depósitos reservados al                                                                                           al   tipo    de  cambio
+pago de compromisos                       (Utilizar subcuenta                                                     correspondiente.
+                                     XX                                         20   Por incumplimientos
+futuros valuado al tipo                   correspondiente)
+de cambio del vector.
+                                     XX   BANCOS, DIVISAS EN             7115        BANCOS, DIVISAS EN
+                              7215        MONEDA EXTRANJERA                     XX   MONEDA EXTRANJERA
+                                          (Utilizar la subcuenta                     (Utilizar la subcuenta
+                                          correspondiente)                           correspondiente)
+
+
+                              7117        DEPÓSITOS                      7217        DEPÓSITOS                    Se ingresa a la cuenta de
+                                          RESERVADOS AL                              RESERVADOS AL                depósitos reservados al
+                                          PAGO                      DE               PAGO DE COMPROMISOS          pago de compromiso
+                                          COMPROMISOS                                FUTUROS EN DIVISAS,          futuros
+Registro del número en
+                                          FUTUROS EN DIVISAS,                        MONEDA EXTRANJERA
+unidades de la divisa.
+                                          MONEDA
+                                          EXTRANJERA
+                                                                                     (Utilizar  la    subcuenta
+                                     XX                                         XX   correspondiente)
+                                          (Utilizar la subcuenta
+                                          correspondiente)
+                                     XX
+                              7218                                       7118        DIVISAS POR ENTREGAR
+                                          DIVISAS POR
+                                          ENTREGAR
+                                                                                XX   (Utilizar la subcuenta
+                                          (Utilizar la subcuenta                     correspondiente)
+                                          correspondiente)
+
+82.2- INCUMPLIMIENTOS EN LA VENTA DE ACTIVO OBJETOS DE INVERSIÓN
+
+…
+
+82.2.2 Liquidación
+Cuando se entregan los        1301        LIQUIDADORA                    1301        LIQUIDADORA
+títulos y se liquida el
+incumplimiento.
+                                      01   Liquidación mismo día          20   Por incumplimientos
+Se cancela el saldo por                                                                                      La cuenta por pagar por
+Incumplimiento.                                                     ó
+                                                                                                             incumplimientos      se
+                                                                                                             liquida
+                                                                   1301        LIQUIDADORA
+                                                                          21
+                                                                               Incumplimientos         por
+                                                                               Intereses,      dividendos,
+                                                                               premios o derechos
+
+82.2.3       Cuando      se
+liquida      en     moneda                                                                                   La cuenta de bancos en
+extranjera                                                                                                   moneda       extranjera   se
+                               1301        LIQUIDADORA             1103
+                                                                                                             traspasa                  a
+                                                                               BANCOS             MONEDAS
+                                                                                                             Incumplimientos.
+                                                                               EXTRANJERAS
+Cuando se identifica un
+                                           Por incumplimientos
+incumplimiento
+
+                                      20                                  XX   (Utilizar subcuenta
+La cuenta por cobrar
+                                                                               correspondiente)
+liquidación 24 horas se
+traspasa                  a
+incumplimientos.
+
+
+
+
+                                            DIVISAS POR RECIBIR
+                                      XX
+                               7116        (Utilizar subcuenta     7216   XX   DIVISAS POR RECIBIR
+                                           correspondiente)
+Se        mantiene       las                                                   (Utilizar subcuenta           Se traspasa la cuenta de
+cuentas de órdenes de                                                          correspondiente)              bancos       en     moneda
+las unidades de las                                                                                          extranjera a divisas por
+                                           BANCOS, DIVISAS EN
+divisas recibidas                                                                                            recibir
+                                           MONEDA EXTRANJERA
+por la operación de
+                               7215   XX                           7115   XX   BANCOS,      DIVISAS    EN
+venta
+                                           (Utilizar subcuenta                 MONEDA EXTRANJERA
+                                           correspondiente)
+                                                                               (Utilizar subcuenta
+                                                                               correspondiente)
+
+82.2.4 Valuación para
+el siguiente día
+
+                               1301        LIQUIDADORA             5133        OTROS PRODUCTOS
+                                      20    Por incumplimientos
+El   Tipo     de    Cambio                                                XX   (Utilizar subcuenta
+sube:
+                                                                               correspondiente)
+                                                                                                             Registro de la ganancia
+Registro de la ganancia                                                                                      cambiaría         por     la
+cambiaría          por    la                                                                                 valuación del monto total
+valuación, utilizando el                                                                                     a liquidar, utilizando el
+nuevo tipo de cambio                                                                                         nuevo tipo de cambio
+reportado por el vector                    OTROS PRODUCTOS                                                   reportado por el vector
+de precios para el día                                                                                       de precios para el día
+siguiente.                            XX   (Utilizar subcuenta                                               siguiente.
+
+                               5133        correspondiente)        1301        LIQUIDADORA
+
+
+El   Tipo     de    Cambio                                                20   Por incumplimientos
+baja:
+Registro de la pérdida
+cambiaría          por       la
+valuación        del     monto
+total       a          liquidar,
+utilizando el nuevo tipo
+de      cambio     reportado
+por el vector de precios
+para el día siguiente.
+
+82.2.5 Liquidación
+
+
+Cuando se entregan los             1103        BANCOS    MONEDAS            1301        LIQUIDADORA
+títulos y se liquida el                   XX   EXTRANJERAS                         20                                  Se liquidan las divisas
+incumplimiento.                                                                                                        por el incumplimiento.
+                                                                                        Por incumplimientos
+                                               (Utilizar subcuenta
+                                               correspondiente)
+
+
+Se cancela el saldo por            7115        BANCOS, DIVISAS EN           7215        BANCOS, DIVISAS EN             Se traspasa la cuenta de
+Incumplimiento valuado                         MONEDA EXTRANJERA                        MONEDA EXTRANJERA              divisas por recibir a
+al tipo de cambio del                                                                                                  bancos     en    moneda
+vector de precios.                                                                                                     extranjera
+                                          XX   (Utilizar subcuenta                 XX   (Utilizar subcuenta
+                                               correspondiente)                         correspondiente)
+
+
+Registro del número de             7216        DIVISAS POR RECIBIR          7116        DIVISAS POR RECIBIR
+unidades en divisas                                                                     (Utilizar subcuenta
+cuando se liquida el
+                                          XX   (Utilizar subcuenta                 XX   correspondiente)
+incumplimiento
+                                               correspondiente)
+
+89. INCUMPLIMIENTO DE LIQUIDACIÓN DE FLUJOS EN EFECTIVO POR IFD
+
+89.1 Incumplimiento de
+liquidación de flujos en
+efectivo por IFD
+Cuando se identifica un
+incumplimiento
+
+La cuenta por cobrar se            1301        LIQUIDADORA                  1301        LIQUIDADORA                    La cuenta liquidadora del
+traspasa a cuenta de                      21   Incumplimientos       por           01   Liquidación mismo día          corte de cupón de swaps
+incumplimientos,                               Intereses,     dividendos,                                              se traspasa a una cuenta
+dependiente el caso del                        premios o derechos                                                      por        cobrar    por
+IFD.                                                                                                                   Incumplimientos.
+
+
+
+La cuenta por pagar se                         LIQUIDADORA                  2101        ACREEDORES                     La cuenta liquidadora del
+traspasa a cuenta de               1301                                            20                                  corte de cupón de swaps
+incumplimientos                                                                                                        se traspasa a una cuenta
+                                          01     Liquidación mismo día                    Por incumplimientos
+dependiente el caso del                                                                                                por        pagar     por
+IFD Swap.                                                                                                              Incumplimientos.
+
+89.1.1 LIQUIDACIÓN
+
+
+
+Se cancela el saldo por            1301        LIQUIDADORA                  1301        LIQUIDADORA                    La cuenta por cobrar por
+Incumplimiento          de   la                                                                                        incumplimientos       se
+cuenta por cobrar                                                                                                      liquida.
+                                          01     Liquidación mismo día             21     Incumplimientos       por
+                                                                                          Intereses,     dividendos,
+                                                                                          premios o derechos
+
+
+
+Se cancela el saldo por            2101   20   ACREEDORES                   1301   01   LIQUIDADORA                    La cuenta por pagar por
+Incumplimiento          de   la                Por incumplimientos                      Liquidación mismo día          incumplimientos       se
+cuenta por pagar                                                                                                       liquida.
+89.1.2       Incumplimiento
+de liquidación de flujos
+de efectivo en moneda
+extranjera
+
+
+
+Cuando se identifica un           1301        LIQUIDADORA                    1103        BANCOS             MONEDAS      La cuenta liquidadora se
+incumplimiento                                                                           EXTRANJERAS                     traspasa a
+                                                                                                                         Incumplimientos
+
+La cuenta por cobrar se                  21     Incumplimientos        por          XX   (Utilizar subcuenta
+traspasa a cuenta de                            Intereses,     dividendos,               Correspondiente
+incumplimientos,                                premios o derechos
+dependiente el caso del
+IFD
+
+                                               BANCOS, DIVISAS EN                         BANCOS,      DIVISAS     EN     Se cancela el registro
+                                  7215        MONEDA EXTRANJERA              7115        MONEDA EXTRANJERA               del número de divisas
+                                                                                                                         utilizadas para el cobro
+Se cancela el registro                   XX                                         XX
+                                                                                                                         de la operación
+del        número           de                  (Utilizar subcuenta                        (Utilizar subcuenta
+unidades       en     divisas                 correspondiente)                           correspondiente)
+cuando se conoce el
+incumplimiento
+
+
+
+La cuenta por pagar se            1103          BANCOS         MONEDAS       2101        ACREEDORES                      La cuenta de bancos en
+traspasa a cuenta de                            EXTRANJERAS                                                              moneda       extranjera      se
+incumplimientos                                                                                                          traspasa                      a
+dependiente el caso del                                                                                                  Incumplimientos.
+                                         XX     (Utilizar subcuenta                 20     Por incumplimientos
+IFD
+                                              correspondiente
+
+
+
+Se cancela el registro            7115         BANCOS, DIVISAS EN            7215        BANCOS,      DIVISAS      EN    Se cancela el registro del
+del        número           de                MONEDA EXTRANJERA                          MONEDA EXTRANJERA               número        de         divisas
+unidades       en     divisas                    (Utilizar subcuenta                         (Utilizar subcuenta         utilizadas para el cobro
+                                         XX                                         XX
+cuando se conoce el                               correspondiente)                            correspondiente)           de la operación
+incumplimiento
+
+89.1.2.1      VALUACIÓN
+PARA EL SIGUIENTE
+DÍA
+
+
+
+El    Tipo     de     Cambio                                                                                             Registro de la ganancia
+sube:                             1301        LIQUIDADORA                    5133        OTROS PRODUCTOS                 cambiaría          por        la
+                                                                                                                         valuación del monto total
+                                         21       Incumplimientos por               XX
+                                                                                                                         a liquidar, utilizando el
+Registro de la ganancia                           Intereses,                               (Utilizar subcuenta
+                                                                                                                         nuevo tipo de cambio
+cambiaría           por      la                   dividendos, premios
+                                                                                         correspondiente)                reportado por el vector
+valuación, utilizando el                          o derechos
+                                                                                                                         de precios para el día
+nuevo tipo de cambio
+                                                                                                                         siguiente.
+reportado por el vector
+de precios para el día
+siguiente.
+
+                                               OTROS PRODUCTOS                            LIQUIDADORA
+El    Tipo     de     Cambio      5133                                       1301
+baja:                                           (Utilizar subcuenta                 21   Incumplimientos           por
+                                                correspondiente)                         Intereses,        dividendos,
+Registro de la pérdida                                                                   premios o derechos
+                                         XX
+cambiaría           por      la
+valuación       del       monto
+total      a        liquidar,
+utilizando el nuevo tipo
+de      cambio     reportado
+por el vector de precios
+para el día siguiente.
+
+
+
+89.1.2.2 LIQUIDACIÓN
+
+
+Cuando se entregan los           1103      XX     BANCOS    MONEDAS                1301             LIQUIDADORA                     Se       registra       la
+títulos y se liquida el                           EXTRANJERAS                                21                                   liquidación de la cuenta
+incumplimiento                                                                                                                    por       cobrar         de
+                                                                                                    Incumplimientos         por
+                                                                                                                                  incumplimientos            a
+                                                  (Utilizar subcuenta                               Intereses,      dividendos,
+                                                                                                                                  liquidación de las divisas.
+Se cancela el saldo por                           correspondiente)                                  premios o derechos
+cuenta por cobrar de
+Incumplimiento valuado
+al tipo de cambio del
+vector de precios
+
+
+Registro del número de           7115             BANCOS, DIVISAS EN               7215               BANCOS, DIVISAS EN
+unidades en divisas                               MONEDA EXTRANJERA                                   MONEDA EXTRANJERA
+cuando se liquida el                              (Utilizar subcuenta                                 (Utilizar subcuenta
+                                          XX                                                 XX
+incumplimiento
+                                                  correspondiente)                                    correspondiente)
+
+                                                                                                                                  Se registra la liquidación
+Se cancela el saldo por          2101             ACREEEDORES                      1103              BANCOS     MONEDAS           de la cuenta por pagar de
+cuenta por pagar de                                                                                  EXTRANJERAS                  incumplimientos           a
+Incumplimiento valuado                                                                                                            liquidación de las divisas
+                                           20       Por incumplimientos                      XX       (Utilizar      subcuenta
+al tipo de cambio del                                                                                 correspondiente)
+vector de precios
+
+
+
+Registro del número de           7215             BANCOS, DIVISAS EN               7115             BANCOS, DIVISAS EN
+unidades en divisas                               MONEDA EXTRANJERA                                 MONEDA EXTRANJERA
+cuando se liquida el                                                                                (Utilizar subcuenta
+incumplimiento
+                                          XX      (Utilizar subcuenta                        XX       correspondiente)
+                                                  correspondiente)
+
+
+
+                                                                                    …”
+
+
+
+
+                                                                            “Anexo N:
+                                    Formato guía para la elaboración de los estados financieros
+                                        COMISIÓN NACIONAL DEL SISTEMA DE AHORRO PARA EL RETIRO
+                                        Anexo N: Formato guía para la elaboración de los estados financieros
+
+                        NOMBRE DE LA SOCIEDAD DE INVERSIÓN ESPECIALIZADA DE FONDOS PARA EL RETIRO
+                                                               TIPO DE SOCIEDAD DE INVERSIÓN
+                                                           ESTADO DE RESULTADO INTEGRAL
+                                                                       (Cifras en miles de pesos)
+
+
+                                                               Por los periodos al XX de XXXXXXXXXX de:
+                                                                                                                    201#          201#
+            …      …                                                                                                  …            …
+            …      …                                                                                                  …            …
+
+
+            5133       Otros premios y derechos / Otros productos (Subcuentas de la 7 a la 25)                        #            #
+                   Intereses, dividendos, premios y derechos                                                         ##           ##
+            ...    …                                                                                                  …            …
+          5133 Resultado cambiario / Otros productos (Subcuentas de la 1 a la 6, y de la 34 a la 91)   #   #
+          … ….                                                                                         …   …
+
+
+          … ….                                                                                         …   …
+
+
+          … ….                                                                                         …   …”
+
+
+
+                                                                      “ANEXO O
+
+DETERMINACIÓN DEL RESARCIMIENTO A LOS TRABAJADORES AFECTADOS Y A LA SOCIEDAD DE
+                                                                      INVERSIÓN
+
+   …
+
+   I.      …
+
+   II.     …
+
+   III.    …
+
+   Para el cálculo del resarcimiento a las Sociedades de Inversión afectadas por las variaciones en el precio
+de la acción conforme a lo dispuesto en el artículo 21 de las presentes disposiciones de carácter general la
+Administradora que opere a la Sociedad de Inversión de que se trate, deberá computar dicho monto
+considerando lo siguiente:
+
+   I. Si el precio de la acción corregido fue mayor y la Sociedad de Inversión realizó la venta de acciones
+representativas de capital, la Administradora deberá realizar el resarcimiento a la Sociedad de Inversión
+afectada con el importe que resulte de multiplicar el diferencial de precios por el número de acciones vendidas
+al trabajador. La fórmula siguiente muestra algebraicamente la mecánica anterior:
+
+                  Fórmula 1.- Cálculo del Resarcimiento a la Sociedad de Inversión por subvaluación
+
+
+
+
+                                           Dónde:
+
+                                           Q: Monto del Resarcimiento a la Sociedad de Inversión
+
+                                           P0: Precio Inicial de la acción
+
+                                           P1: Precio corregido de la acción
+
+                                           N: Numero de acciones vendidas por la Sociedad de Inversión”
+
+                                                                   TRANSITORIO
+
+   ÚNICO.- Las presentes modificaciones y adiciones a las Disposiciones de carácter general sobre el
+registro de la contabilidad, elaboración y presentación de estados financieros a las que deberán sujetarse los
+participantes en los Sistemas de Ahorro para el Retiro, entrarán en vigor al día hábil siguiente de su
+publicación en el Diario Oficial de la Federación, con excepción de lo siguiente:
+
+   I.       Lo dispuesto en los Anexos A, B, C y D, entrarán en vigor el 23 de agosto de 2024;
+
+   II.      Lo dispuesto en los Anexo K y L, entrarán en vigor el 12 de julio de 2024, antes del vencimiento de
+            dicho plazo la Comisión podrá realizar una prueba de integración de la información prevista en la
+            fracción XXIX de la SÉPTIMA de las Reglas generales a las que deberá sujetarse la información que
+            las administradoras de fondos para el retiro, las sociedades de inversión especializadas de fondos
+        para el retiro, las entidades receptoras y las empresas operadoras de la Base de Datos Nacional
+        SAR, entreguen a la Comisión Nacional del Sistema de Ahorro para el Retiro.
+
+   Con la entrada en vigor de las presentes modificaciones, se abrogan todas aquellas disposiciones que
+contravengan a las presentes modificaciones y adiciones.
+
+   Ciudad de México, 03 de junio de 2024.- El Presidente de la Comisión Nacional del Sistema de Ahorro
+para el Retiro, Mtro. Julio Cesar Cervantes Parra.- Rúbrica.

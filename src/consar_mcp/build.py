@@ -15,6 +15,7 @@ import sys
 from pathlib import Path
 
 from . import __version__
+from . import historia
 from .parser import huella, limpia, normaliza, partir, remisiones
 from .sinor import DATA, PORTAL, RAW
 
@@ -56,7 +57,9 @@ create table nodos(law_id text, unit_id text, node_id text, kind text, etiqueta 
 create table citas(law_id text, unit_id text, destino_law text, destino_unit text, literal text, resuelta integer);
 create index citas_origen on citas(law_id, unit_id);
 create index citas_destino on citas(destino_law, destino_unit);
-create table ediciones(law_id text, asociado_id integer, titulo text, fecha_dof text, archivo text, liga text);
+create table ediciones(law_id text, asociado_id integer, titulo text, fecha_dof text, archivo text, liga text, clase text, texto text, sha256 text, clausula text);
+create table ediciones_unidades(law_id text, asociado_id integer, unit_id text, accion text, vigente integer);
+create index eu_unidad on ediciones_unidades(law_id, unit_id);
 create table sin_texto(sinor_id integer, titulo text, tipo text, fecha_dof text, motivo text);
 create table meta(k text primary key, v text);
 create virtual table unidades_fts using fts5(etiqueta, texto, law_id unindexed, unit_id unindexed, tokenize="unicode61 remove_diacritics 2");
@@ -71,6 +74,17 @@ def a_texto(n):
         t = "\n".join(l.rstrip() for l in t.replace("\r", "").split("\n")).strip() + "\n"
         if len(t) > 2000 and (not txt.exists() or txt.read_text() != t):
             TEXTO.mkdir(exist_ok=True)
+            txt.write_text(t)
+    return txt.read_text() if txt.exists() else None
+
+
+def a_texto_asociado(a):
+    pdf, txt = RAW / "asociados" / f"{a['id']}.pdf", TEXTO / "asociados" / f"{a['id']}.txt"
+    if "--texto" not in sys.argv and pdf.exists():
+        t = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True, check=True).stdout
+        t = "\n".join(l.rstrip() for l in t.replace("\r", "").split("\n")).strip() + "\n"
+        if len(t) > 1500 and (not txt.exists() or txt.read_text() != t):
+            txt.parent.mkdir(parents=True, exist_ok=True)
             txt.write_text(t)
     return txt.read_text() if txt.exists() else None
 
@@ -102,9 +116,18 @@ def construir():
             for nd in u["nodos"]:
                 con.execute("insert or ignore into nodos values(?,?,?,?,?,?,?,?)", (law_id, u["unit_id"], nd["node_id"], nd["kind"], nd["etiqueta"], nd["texto"], nd["sha256"], nd["orden"]))
             pendientes += [(law_id, u["unit_id"], d or law_id, du, lit) for d, du, lit in remisiones(u, estilo == "ordinal")]
+        propias = {u["unit_id"] for u in unidades}
+        primera = min((a["fecha_dof"] or "9") for a in n["asociados"]) if n["asociados"] else None
         for a in n["asociados"]:
-            con.execute("insert into ediciones values(?,?,?,?,?,?)", (law_id, a["id"], a["titulo"], a["fecha_dof"], a["archivo"], a["liga"]))
-        resumen.append(dict(law_id=law_id, sinor_id=n["id"], fecha_dof=n["fecha_dof"], sha256_texto=huella(t), unidades=len(unidades)))
+            ta = a_texto_asociado(a) if a["archivo"] else None
+            original = historia.es_original(a["titulo"]) and a["fecha_dof"] == primera
+            clau = historia.clausula(ta) if ta and not original else None
+            con.execute("insert into ediciones values(?,?,?,?,?,?,?,?,?,?)", (law_id, a["id"], a["titulo"], a["fecha_dof"], a["archivo"], a["liga"],
+                        "publicacion original" if original else "modificacion", "\n".join(limpia(ta)[0]).strip() if ta else None, huella(ta) if ta else None, clau))
+            for uid, accion in historia.tocadas(clau, estilo) if clau else []:
+                con.execute("insert into ediciones_unidades values(?,?,?,?,?)", (law_id, a["id"], uid, accion, int(uid in propias)))
+        resumen.append(dict(law_id=law_id, sinor_id=n["id"], fecha_dof=n["fecha_dof"], sha256_texto=huella(t), unidades=len(unidades),
+                            historial=[r_[0] for r_ in con.execute("select coalesce(sha256, '') from ediciones where law_id=? order by asociado_id", (law_id,))]))
     existe = {(a, b) for a, b in con.execute("select law_id, unit_id from unidades")}
     con.executemany("insert into citas values(?,?,?,?,?,?)", [(*c, int((c[2], c[3]) in existe)) for c in pendientes])
     huella_corpus = hashlib.sha256(json.dumps(resumen, sort_keys=True).encode()).hexdigest()
@@ -115,7 +138,9 @@ def construir():
     con.execute("vacuum")
     cuenta = lambda q: con.execute(q).fetchone()[0]
     meta.update(normas=len(resumen), unidades=cuenta("select count(*) from unidades"), nodos=cuenta("select count(*) from nodos"), citas=cuenta("select count(*) from citas"),
-                citas_resueltas=cuenta("select count(*) from citas where resuelta"), sin_texto=cuenta("select count(*) from sin_texto"), detalle=resumen)
+                citas_resueltas=cuenta("select count(*) from citas where resuelta"), sin_texto=cuenta("select count(*) from sin_texto"),
+                ediciones=cuenta("select count(*) from ediciones"), ediciones_con_texto=cuenta("select count(*) from ediciones where texto is not null"),
+                unidades_con_historia=cuenta("select count(*) from (select distinct law_id, unit_id from ediciones_unidades where vigente)"), detalle=resumen)
     con.close()
     MANIFIESTO.write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n")
     return meta
@@ -124,7 +149,8 @@ def construir():
 def main():
     m = construir()
     print(f"{BASE.relative_to(DATA.parent)}: {m['normas']} normas, {m['unidades']} unidades, {m['nodos']} fracciones e incisos, "
-          f"{m['citas']} remisiones ({m['citas_resueltas']} resueltas), {m['sin_texto']} sin texto. Versión {m['release']}")
+          f"{m['citas']} remisiones ({m['citas_resueltas']} resueltas), {m['sin_texto']} sin texto; {m['ediciones']} publicaciones en el historial "
+          f"({m['ediciones_con_texto']} con texto, {m['unidades_con_historia']} unidades con modificaciones ubicadas). Versión {m['release']}")
 
 
 if __name__ == "__main__":

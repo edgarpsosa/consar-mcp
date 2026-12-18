@@ -98,3 +98,22 @@ def test_normaliza():
 def test_nota_al_pie_pegada_al_numero():
     t = "\n".join(f"    Artículo {n}. Texto del artículo {i}." for i, n in enumerate(["1", "2", "3130", "4", "5", "699", "7"], 1))
     assert [u["unit_id"] for u in partir(t)] == [f"art-{i}" for i in range(1, 8)]
+
+
+def test_clausula_de_un_decreto():
+    from consar_mcp.historia import clausula, es_original, tocadas
+    decreto = """
+MODIFICACIONES y adiciones a las Disposiciones de prueba.
+    El Presidente de la Comisión, con fundamento en el artículo 5 de la Ley, ha tenido a bien expedir las siguientes:
+    ÚNICO. Se MODIFICAN: los artículos 2, fracciones III bis y XIV, 30, 182 Quáter, los Anexos B y “S”, se ADICIONAN
+los artículos 36 bis y 66 quinquies y el Anexo “AA”, y se DEROGA el artículo 60, todos de las “Disposiciones de carácter general
+de prueba”, publicadas en el Diario Oficial de la Federación el 18 de septiembre de 2019, para quedar en los siguientes términos:
+    Artículo 2.- ...
+"""
+    c = clausula(decreto)
+    assert c.startswith("ÚNICO. Se MODIFICAN")
+    assert tocadas(c, "articulo") == [("anexo-b", "modifica"), ("anexo-s", "modifica"), ("art-2", "modifica"), ("art-30", "modifica"), ("art-182-quater", "modifica"),
+                                      ("anexo-aa", "adiciona"), ("art-36-bis", "adiciona"), ("art-66-quinquies", "adiciona"), ("art-60", "deroga")]
+    ordinales = "PRIMERO.- Se MODIFICAN las disposiciones Segunda, fracción XXXI, Cuarta y Décima Sexta, y se ADICIONA el Anexo U de las Disposiciones de carácter general"
+    assert tocadas(clausula(ordinales), "ordinal") == [("disp-2", "modifica"), ("disp-4", "modifica"), ("disp-16", "modifica"), ("anexo-u", "adiciona")]
+    assert es_original("DISPOSICIONES de carácter general en materia financiera") and not es_original("MODIFICACIONES y adiciones de la CUF")

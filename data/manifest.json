@@ -1,8 +1,8 @@
 {
- "api_version": "0.1.0",
- "release": "v2026-12-15-adec1634",
+ "api_version": "0.2.0",
+ "release": "v2026-12-15-b84c68bc",
  "ultima_publicacion": "2026-12-15",
- "manifest_sha256": "adec16340c0cad3f0abb4c5c25f896d59e2fd8758d2d66fb6ffbe1d4482d72a6",
+ "manifest_sha256": "b84c68bcb9bd2dfdda96adbcd635b5fbea0195f5a6ab9200c4496f4fa5bf13ad",
  "fuente": "https://www.consar.gob.mx/gobmx/aplicativo/SINORconsar",
  "normas": 50,
  "unidades": 2419,
@@ -10,356 +10,542 @@
  "citas": 2836,
  "citas_resueltas": 2122,
  "sin_texto": 4,
+ "ediciones": 116,
+ "ediciones_con_texto": 110,
+ "unidades_con_historia": 469,
  "detalle": [
   {
    "law_id": "lsar",
    "sinor_id": 1114,
    "fecha_dof": "2024-01-24",
    "sha256_texto": "9dd785424461daefe8ac8f20bcfa56d07bdd55231e00f09a6edb0b1a25fc8ca7",
-   "unidades": 229
+   "unidades": 229,
+   "historial": []
   },
   {
    "law_id": "reglamento-interior",
    "sinor_id": 1147,
    "fecha_dof": "2021-12-23",
    "sha256_texto": "e60c7d582d455c3a9b6806b14773cda3c46165e755df8102a32633261717c44e",
-   "unidades": 49
+   "unidades": 49,
+   "historial": []
   },
   {
    "law_id": "cuf",
    "sinor_id": 1159,
    "fecha_dof": "2025-07-21",
    "sha256_texto": "46ca1f58f797890d2f9b12c7dd46bd36cade33560e54ff7f2aabe186fa0078a3",
-   "unidades": 239
+   "unidades": 239,
+   "historial": [
+    "720d1f8e14c708bdbfb2cd98af5576411084895eb0a3f88a3171cd019f49a68d",
+    "",
+    "83e918096ba0c3d1675af93ffd6c98a9ddcb25c3d79efddb7cc91b0fe914844c",
+    "4fbebda117ed4f13ef7d70d32ac298a1f63c96cdd90f8ba15698a3e9a3c658e4",
+    "f681fd132e36859cdbb3fa0fd73fe31fab3936c6bb9305751a22dce30b658941",
+    "",
+    "",
+    "58ae0c4cb6c5576f65f02ef3edae1d9b695ef13f4ded7cbcbaf4145e3a7862d1",
+    "8a6f4cd46800ecd7450bc299b4598d24801c16fccab77ac98356b44108d63994"
+   ]
   },
   {
    "law_id": "irn",
    "sinor_id": 1160,
    "fecha_dof": "2024-04-23",
    "sha256_texto": "477fcfec3a6b013f679109d39438020d9556c1f0bea5c8a6ba71dca149f097d3",
-   "unidades": 25
+   "unidades": 25,
+   "historial": [
+    "598c456955ea336d594bf4d2100f6448c1ceabaa03dc94c9de351b45fa894285",
+    "cacd8a548cfd29a37612c525f8845e886b474b353e299e270f15e1b5bb2e9c41",
+    "d91bc799d6df7f6288b7c4e1ff3635c1c47a4ada2917c6d21147b5e6fb2d47c8",
+    "002dc31daae56a02f6a1fd544b8113fd5a530348d4ae3c34484f4c988c7a95a4",
+    "c1f57b5c8a95c1c3d6699104f263a18be43b76be8db5db88bdd5b1dffb70f965"
+   ]
   },
   {
    "law_id": "cuo",
    "sinor_id": 1161,
    "fecha_dof": "2026-12-03",
    "sha256_texto": "c96972fdc69d1798b28e2f96c44619e335ef429f772ee5db3c7753efc2c89fab",
-   "unidades": 639
+   "unidades": 639,
+   "historial": [
+    "66430e6bf4b221a55f6c57e970ea1f6df5e36abe2870855a9a5ef71d5186d6f8",
+    "4ae4be35a026e1215eddae447f34ba988824ef51140db90ab314a3b45ef23ce4",
+    "162c027049ef83ca2707cec2c2a19bf1059f537bc537960f76ca77400aa3c4c6",
+    "d4be1e8c1804df9a2533894d999f58b7dbe4bdaed5077414aa609de9495e288f",
+    "b70f7782dd048db58b310458008503ba30496e5e3d056c05a0d514505ef40e76",
+    "4bb35a08090044aa34892b6ce6280733a507af09654720daaa85ec4a1fc2ecbf",
+    "4e6fe39309d884095294d7bdee3aacbbb7ba268d539f0c5f3115bbad0d4de8c9",
+    "c0bc8fc39fc8b39bd10e38d725a43b4da1f89acecd1b9663f53bcd3b367336ee",
+    "04165807a808571c938f8c74b056ac86bb52f8cca3b12f0908792421fcacc9ec",
+    "2ea6248f7519d3f4536343f6d7487fb8405bf188d0d7ab4b5d6a4d22b0cead1d",
+    "542b97c389eca32f2dff28ddf9e49566efa5175bdbc3f8ad8481091e9c254461",
+    "6a444a6c207c3f6da64094df11be6417589aad31c4ec760ba9c319c8ef5417ea",
+    "3c39a2b3063fc967277fd20b6a65e4b2526fca1d685a74943ca896f5a3407c52",
+    "a93f1b448dec230be044ff4e0b51601f96c0dedcdce67bbfe26e3abdd6cc2cf7",
+    "322e4aa6f77a210d54a09f3211003ddd9a5650960a751b10d88f245fe034ac9a",
+    "1cc767b8547b190e71a5ed1378a59cee44d8466fbc837cd0b3fdfb4149c0ab0f",
+    "190b92ee03d5609dc0e8fe980764e6b374827c8356a6d78e9a8426be7714c4cb",
+    "65197c075a3e70fad40cc4a387f95c570e046b6e34de74e196274c54d4b7a50f",
+    "76f7059b5e6c14728768488bb62133e82c7e2927bd20408fca10fbaedc10422b",
+    "0fb4d5bbdd0c7558e8d617b864865406bd20d991e87cb21a8d2c041ff1f5a457",
+    "86476568fc26502f56c2a5b6835208089785edb59159c8f824030243344a89e7"
+   ]
   },
   {
    "law_id": "modelos-novedosos",
    "sinor_id": 1162,
    "fecha_dof": "2019-03-08",
    "sha256_texto": "2a1ca5acebb445a13533cb2821c1f0be478c65ab156aae35873f8a0035385311",
-   "unidades": 15
+   "unidades": 15,
+   "historial": []
   },
   {
    "law_id": "autocorreccion",
    "sinor_id": 1163,
    "fecha_dof": "2019-03-08",
    "sha256_texto": "e8a8e474eb3e55787e7311e49c92ff31bc6d3f14564e161993d06cad19e72f27",
-   "unidades": 17
+   "unidades": 17,
+   "historial": []
   },
   {
    "law_id": "sinor-1164",
    "sinor_id": 1164,
    "fecha_dof": "2019-03-12",
    "sha256_texto": "07a4b330f01ca9d99c4b68e14de832519c457eec29aea4c33b0cfdf6d284b999",
-   "unidades": 7
+   "unidades": 7,
+   "historial": []
   },
   {
    "law_id": "cus",
    "sinor_id": 1165,
    "fecha_dof": "2024-02-14",
    "sha256_texto": "b83cfac00e186b9462f838a19c0c38057909433c71216f65a4de169b4e1d7587",
-   "unidades": 102
+   "unidades": 102,
+   "historial": [
+    "b6ed88b73255a8c3442013fdc70576bd9b21db6f23b1d904f4785a2a38dab7e9",
+    "1ee18b9dec4777d05b5215475bd2ff5b9fb864f6aad6322f7d7cc25fc5f4a7d3",
+    "3c4e51efaa0976ae48cca18ed0eba0e0fd8112e910ce1401c6fe36f67c4d6aa6",
+    "0f5f170d025e0e16e38cc239fa3092c5e2c44189a4d9dc89a44b99e93f6c2e9d",
+    "25986045d6301253e93da985894593e67ba5d58af18927748f33ec5462b31c03",
+    "3742563e24ae6ab30379a5a68e1289b490b18d9afcfb41c3a1c976d2effef5de",
+    "a0624d5299395d448963720896b71fb6e6bc7aee0f05ae64b54d29b2b9f367ab",
+    "d9af8676cb5c30ca9b54b93f86d12440f3ecce62d07cc5bdc2c3af295c798cf4",
+    "68a329b17e25c35aeace18be73da21cfcae04261cf822d223f0996b02c8110f1"
+   ]
   },
   {
    "law_id": "controladoras",
    "sinor_id": 1167,
    "fecha_dof": "2021-12-21",
    "sha256_texto": "56c9e7a283099e45ed95b3f68ec91cc4e80fea69ce333272953c24c7f00de86d",
-   "unidades": 33
+   "unidades": 33,
+   "historial": [
+    "d1c159b006210c7a8d6c59ee26c62931d74e86c8aa42468df6c744f3eb4f1ab3",
+    "56c9e7a283099e45ed95b3f68ec91cc4e80fea69ce333272953c24c7f00de86d",
+    "deab66c4a9f79ed68be68efba7c771dcc7c9b4114195f36ed723d19c68fd70d1"
+   ]
   },
   {
    "law_id": "contralores",
    "sinor_id": 1168,
    "fecha_dof": "2022-12-29",
    "sha256_texto": "deb2655361a68fdb3a1a4a57c8644ea649314d3b5382de6e7d6252127da94dc8",
-   "unidades": 52
+   "unidades": 52,
+   "historial": [
+    "18f08f5758447ba1e07c770dea76f32baedfdd462a83b3109d91135ea4729bb1",
+    "24c8e73e4b2d358e0c61a57e97c2df30beddbc1aa44c6d3beb17f17bfbd768a9"
+   ]
   },
   {
    "law_id": "contabilidad",
    "sinor_id": 1170,
    "fecha_dof": "2024-06-13",
    "sha256_texto": "09215a66cddc7e66daf0a0162d13d056567b336c4e8f213e0dece797cdea955d",
-   "unidades": 117
+   "unidades": 117,
+   "historial": [
+    "254bd697a4dc279b719a2f7228311656ffb292f6cedbd427c117f9f757405de2",
+    "baf8136f85c206cd7ee53ab0bce9a501e886c45defc7ef1a6c42aa24f52e2df6",
+    "426bff773705916cdf39cfaf20cdb4a012343f1a059b5cb1b441eeb5ccec51a0",
+    "2e40b8ba82d3d247c35b539741d0f72bbd20de92c771f5f08fb777432e07b46e",
+    "9866446fabcbbf5635e94e419bc41d8e27d6ffd6c1356392abdea2b48a11a4ac",
+    "c2caddc3a2843919b5aae1ec46a7d66bbb232d1fd8aa9de81d23f5a2ed625787"
+   ]
   },
   {
    "law_id": "retiros-programados",
    "sinor_id": 1171,
    "fecha_dof": "2022-11-16",
    "sha256_texto": "448a76db43888103cbc2b279a06084d1d4fc2eb575f278d969152f7e795f2e5d",
-   "unidades": 61
+   "unidades": 61,
+   "historial": [
+    "73163909639a89abf75fc892bbcd195aaaa089bad6a447073d10fbbcba2c4cc9",
+    "448a76db43888103cbc2b279a06084d1d4fc2eb575f278d969152f7e795f2e5d"
+   ]
   },
   {
    "law_id": "cua",
    "sinor_id": 1172,
    "fecha_dof": "2025-11-05",
    "sha256_texto": "6affa2a0ca53569490bffa66966547a7cf3092d1d6cc730f85112d9a065d1e55",
-   "unidades": 103
+   "unidades": 103,
+   "historial": [
+    "7544b709adfea431467029caae0df58ba9f3926bbb173172289c354529cf0408",
+    "31bce46ea539ed3a33329576b9578f82ee5abec82ef149f9287844dce4a2ac27",
+    "b43ea89c24bb920a9d89fcd094333917b96efe085dc948e8f4e673f2a986fc20",
+    "21433cffa82b88c304e9515309f0412ff2fcfc874b4d37c988bd0bb5934c8c69",
+    "20182d486aa1b1d0835c37e202428a9056c71300a2edca8546bb339ae01e5390",
+    "6422fc73d9fbcf1fe36b9b03946966b1e2078c35909da8ab042b72cbbdefa49b",
+    "e59462fd15255792fc38cde5cc98298762a88d8eac7f67091d0bf154623b1626"
+   ]
   },
   {
    "law_id": "publicidad",
    "sinor_id": 1173,
    "fecha_dof": "2026-12-15",
    "sha256_texto": "826c18eb3c7769ae996ac051cb23b1fef178d5e51407fab65a6fe716442ce71d",
-   "unidades": 47
+   "unidades": 47,
+   "historial": [
+    "055391321966036405cfa6ba4add4571c6787a1e3ddf4619d90d9d8958d59819",
+    "236d36d4dfcbd41367037abca9cf0abe922464af80018bc1d5cac7bac6020806",
+    "ae43622b6ef9a650c3956f5c2f305a47db825557d634b23acc65cff8bd8548b0",
+    "4d35410e722613aeafdb0baae79f1285750cea266a03bb6335c0e42b477b5f17",
+    "8f1af64462846f9a02d09428aa907720e815b36d04eb5e45e3f41576ad4dbbd6"
+   ]
   },
   {
    "law_id": "planes-pensiones",
    "sinor_id": 1175,
    "fecha_dof": "2025-11-13",
    "sha256_texto": "41d23a6705bae8a60bd8f71edf82e591b253d24003c208598aa7bde2727ef2a2",
-   "unidades": 46
+   "unidades": 46,
+   "historial": [
+    "3ee5ccafdffefca527d194e533c926a86025e1da9a44e9b0ce827ddb5c6e978e",
+    "",
+    "2fad3b826546828a4cb289e6e950455d03478df467a13f018d640068484713fe",
+    "e8457fa646855aa0c0746a9317dd4c831f0716aadb7368989a4be7ee984f4338"
+   ]
   },
   {
    "law_id": "regimen-patrimonial",
    "sinor_id": 1177,
    "fecha_dof": "2021-12-31",
    "sha256_texto": "728d0560ffa381fdf15dfbd330f2f014332463e890e738d73ed128689bae1f6d",
-   "unidades": 21
+   "unidades": 21,
+   "historial": [
+    "acf640594d57c6fff85467eb4a3ddfffe2c0fe01791e24f0dce8c7933ed6a460",
+    "fe5bf8349952f2090a5eeb202b522d46f87d0856cc944de43f29c727fa0eae38",
+    "041ffd4dcc1a3328f64a6be0eead14d6cce2a19ebeec5fab232c8e4a3495dc42",
+    "e6085d98e841ab92f3f55bfab140acc61c7d4ddbf23ef1e94ea3df0ac1484ce8"
+   ]
   },
   {
    "law_id": "comisiones-procesar",
    "sinor_id": 1178,
    "fecha_dof": "2016-06-03",
    "sha256_texto": "fdbf73a2119b39f752e8594a9a7679a890e9c872c358560be17f3584908bcb40",
-   "unidades": 23
+   "unidades": 23,
+   "historial": []
   },
   {
    "law_id": "circular-16-2",
    "sinor_id": 1179,
    "fecha_dof": "2002-12-09",
    "sha256_texto": "76da37639e02cea3773d5efcca4fa79593d1fc078d4915679d25b83ec8ecd1f8",
-   "unidades": 11
+   "unidades": 11,
+   "historial": []
   },
   {
    "law_id": "circular-54-1",
    "sinor_id": 1180,
    "fecha_dof": "2003-02-07",
    "sha256_texto": "9a1c61ffd4181669cee91ee749323c78b0f96a37d55cb74c0c765644ec15ed0d",
-   "unidades": 20
+   "unidades": 20,
+   "historial": []
   },
   {
    "law_id": "circular-19-8",
    "sinor_id": 1182,
    "fecha_dof": "2025-04-11",
    "sha256_texto": "3679317391acab2a6bc0519b78af52039729a4a4b4ead02a3e39f6d9c2e69630",
-   "unidades": 67
+   "unidades": 67,
+   "historial": [
+    "916b2e800953cc36615954c40dad4d497fb2a370f0152044592a2b253ed70129",
+    "4d1a56ad9104bd46f2467164fecb6547a7e6796bd2c154faad66a07cf042a3e5",
+    "360d0a6a7b81343683d6dcf1ed53752c8544aff8b1d56e057750583b3dd8f86f",
+    "bc0351d3ce9d882ec56df196b7073140e2c025d079b74a7fcf3d8c7f7633109a",
+    "662da7235752276f8df74aacb7590d903d30fdd1430c2e0ec2ab29bd01726ba7",
+    "a961ba7e0eb4e09d40fc38fa50f87785f5fa55bcca16319fe79bfa49dc73aedb",
+    "230dc23253dad22a13999a41f0d746ad3027af798dfb242c7acb34dc50b2c842",
+    "936cdda9832441ac414b3f2c99dcbecaa4a9bb8cb22c9532a1fd270d044c3252",
+    "5a102637191f90ef45291eb85c2da367673f228dc7d96a6c3e47e23ef277a609",
+    "91f5a13719f0ff79cb06cd27c0acc43cad062fac5b2d07261c28bff0f6fd8c75",
+    "45aa8e5b8985ff2a84674e4f49bd32532ad494a6abb7cbce883366a4694c3af0",
+    "7f0f95904ef059d14414cb549ca8d985db37a030a74d0871a37c0c8aac37ce52",
+    "5b88d0405deec67409249d912e27e8912b34fd26a669a703db4533853726b774",
+    "510b7d9363b0c175e298678105b93c5fe53d91bf0bb9979996d23bca6ff9ffe1",
+    "5fa03c4b63d75abafad4e196853b33718b586cf0aa756d3ed484d1237bd26bf8",
+    "c85b6dcda27a011a051ca1f45945ccfd994afb876b485c4d06b52aa56d092777",
+    "1d8ee1ee9e7a68a65981b6866758eec057da9e42450520bf5c24f89d7c95761e",
+    "4017a69bd80b0b676857cfcc6447036fd9476486f9cb1e8aad05fa033a19f625",
+    "14cf128f98f5aab81fad1a8f3fb891e666627f5dbd46617f4ed9522b2728d00d",
+    "268694edecbfe710eb085de5ba0d2d43015453786b07e563cd328c08268644e3",
+    "decb2331cf5f8ee6e24031460f6e66c47743ff89d4bc64f274b6db3de18cafd0",
+    "286c0295a92f107871f778178c43ce2e4bc3c4fc3fe082ca83ae68d9afa507fc",
+    "d935175ddee86ba7817abfd58f45c20a3c940768ba9cd1e0dfbc12ba4ec2b940",
+    "e24c61327b710748a7c4b04054f6815222857eeeea5f7afc2ba001c558c2ae77",
+    "760086e1771808847a499fce7c0791cfac65aba65d2d5b34a0386e59b6140766",
+    "4fc518aa94d3e944bdb3a32fdc8e30c6a66f805a306516560c07c90787d741af"
+   ]
   },
   {
    "law_id": "ri",
    "sinor_id": 1183,
    "fecha_dof": "2025-11-04",
    "sha256_texto": "97f164d883a7f1e7a6bfc39ef553fe402dfdb5cb3a766cb7aff450599c6b4d9a",
-   "unidades": 75
+   "unidades": 75,
+   "historial": [
+    "dae76f4a3cf8d77dd1232aa863623e079e310bc4cf2694b9574ecb530f24fbfc",
+    "",
+    "29bb4c909ebb1f98bf2b6d36ac27219c508871f480db9fe5949d2037aae50d6f",
+    "2bc03576d3f37a84f045f654a1df3927c6f17f7e96dd9b48ff5536c53dc4df2f",
+    "b8e8e36d519f77b26a6e69542df703737154bb4e659c8cdf348657cdb81973e5",
+    "01c0b4dd1060fa2edd2ac3775004be143ea614245b02f7e5fc1f2b2dc6a6b2d5",
+    "",
+    "9616446196231774e90ef23cc12232b74321aa8e3280c835df2554c8365096a3",
+    "c659cf258900c8391a1d4b6ad13dfb0d889ddfc577d2e8cfbee81e7638b2449d"
+   ]
   },
   {
    "law_id": "sinor-1185",
    "sinor_id": 1185,
    "fecha_dof": "2025-12-11",
    "sha256_texto": "2fd71b29714a5934ee072996489d969bc1b09b01b9da850f9f14711947dd37f6",
-   "unidades": 5
+   "unidades": 5,
+   "historial": []
   },
   {
    "law_id": "sinor-1189",
    "sinor_id": 1189,
    "fecha_dof": "2004-05-14",
    "sha256_texto": "e0e057f235c8df947631413782c245309211cea629b773daadd3e1fa50d6455a",
-   "unidades": 51
+   "unidades": 51,
+   "historial": []
   },
   {
    "law_id": "sinor-1190",
    "sinor_id": 1190,
    "fecha_dof": "2004-12-14",
    "sha256_texto": "a2d93b8684434337a6ac1bcafc75bdcf819a0f1b0f0ebbbd4832d15adec217d2",
-   "unidades": 10
+   "unidades": 10,
+   "historial": []
   },
   {
    "law_id": "sinor-1191",
    "sinor_id": 1191,
    "fecha_dof": "2005-05-18",
    "sha256_texto": "6f18c7a7d7cc0b53b19dfe82fc0727bf257306102caad7adf90f2aed09cd5abc",
-   "unidades": 6
+   "unidades": 6,
+   "historial": []
   },
   {
    "law_id": "sinor-1200",
    "sinor_id": 1200,
    "fecha_dof": "2022-12-15",
    "sha256_texto": "a57d241d99fc4681c3bcbe5f9ef884471efed59921a048315a9f6aacd192ab61",
-   "unidades": 11
+   "unidades": 11,
+   "historial": []
   },
   {
    "law_id": "sinor-1202",
    "sinor_id": 1202,
    "fecha_dof": "2014-12-31",
    "sha256_texto": "78642cdfde4e72d35f1396ed83ec539594188179f76e0da1dca5d605f88c4f81",
-   "unidades": 16
+   "unidades": 16,
+   "historial": []
   },
   {
    "law_id": "sinor-1204",
    "sinor_id": 1204,
    "fecha_dof": "2018-05-29",
    "sha256_texto": "ee7ec32719541598e5e5390f36cb981b572f44326020890cccdbcef1a31ff717",
-   "unidades": 2
+   "unidades": 2,
+   "historial": []
   },
   {
    "law_id": "sinor-1205",
    "sinor_id": 1205,
    "fecha_dof": "2026-12-11",
    "sha256_texto": "d63654d37139cdfb7a5a62f401d3ff5fdb77c83c25288af3a848dd8b91bcbe3d",
-   "unidades": 11
+   "unidades": 11,
+   "historial": []
   },
   {
    "law_id": "sinor-1206",
    "sinor_id": 1206,
    "fecha_dof": "2016-03-10",
    "sha256_texto": "b48b074c0031b3973a1544a66567e1d1ad73209aa8c00ea63911828b11792570",
-   "unidades": 3
+   "unidades": 3,
+   "historial": []
   },
   {
    "law_id": "sinor-1207",
    "sinor_id": 1207,
    "fecha_dof": "2022-02-03",
    "sha256_texto": "68230dd9783f8cdca73ea25b88620c4a78b5903e7dc636495bcd3a0e9de1fe56",
-   "unidades": 3
+   "unidades": 3,
+   "historial": []
   },
   {
    "law_id": "sinor-1208",
    "sinor_id": 1208,
    "fecha_dof": "2016-04-05",
    "sha256_texto": "6769319e338e1a44637004355416d930a4766f3aa750f811b773c4101cb51bc2",
-   "unidades": 3
+   "unidades": 3,
+   "historial": []
   },
   {
    "law_id": "sinor-1209",
    "sinor_id": 1209,
    "fecha_dof": "2016-03-18",
    "sha256_texto": "ee63bd4f82c8ef0fa3281fd6ef5a5e184c1a63d27e044a74171ed3cc32dfc3c4",
-   "unidades": 2
+   "unidades": 2,
+   "historial": []
   },
   {
    "law_id": "sinor-1210",
    "sinor_id": 1210,
    "fecha_dof": "2026-08-18",
    "sha256_texto": "6aa135c90b9cc51089cdaf982f0724a3b5e95c65ce669de2c6640d74eab80ea8",
-   "unidades": 1
+   "unidades": 1,
+   "historial": []
   },
   {
    "law_id": "sinor-1211",
    "sinor_id": 1211,
    "fecha_dof": "2021-10-26",
    "sha256_texto": "84ffda5cb8894a5cfae3e4864dab7ed47ad6b120bca3712473ec05834dd9e0e6",
-   "unidades": 15
+   "unidades": 15,
+   "historial": [
+    "bde3d1a2d4f81b295b2f1eb40fde0d80c1e1006e65cd65cbd9d15bddaebd2322"
+   ]
   },
   {
    "law_id": "sinor-1212",
    "sinor_id": 1212,
    "fecha_dof": "2015-01-06",
    "sha256_texto": "e0ce24b37b250bc4d92edb712bb8f25db3e4bc6ad2f672dc654c242d5fb033fd",
-   "unidades": 7
+   "unidades": 7,
+   "historial": []
   },
   {
    "law_id": "sinor-1215",
    "sinor_id": 1215,
    "fecha_dof": "2008-11-05",
    "sha256_texto": "6fb3877882c31ac81ea8701c2c1373960629522c0d5e6acda18cbba82e40f21e",
-   "unidades": 5
+   "unidades": 5,
+   "historial": []
   },
   {
    "law_id": "sinor-1217",
    "sinor_id": 1217,
    "fecha_dof": "2008-11-05",
    "sha256_texto": "2377cc40b65cde04eb6a88ea98c02a643bb91a6fe06f999c21715d1c8285c50c",
-   "unidades": 3
+   "unidades": 3,
+   "historial": []
   },
   {
    "law_id": "sinor-1218",
    "sinor_id": 1218,
    "fecha_dof": "2010-06-02",
    "sha256_texto": "b038ce1a05666c90629f55f70a8fcf5b39e47b052c3103d7ee7fbef2ed5ecc4e",
-   "unidades": 4
+   "unidades": 4,
+   "historial": []
   },
   {
    "law_id": "sinor-1219",
    "sinor_id": 1219,
    "fecha_dof": "2010-08-16",
    "sha256_texto": "b6d64ed1ef23fcd63571806176b685ad97ad4fc728811ab34e70d09c788f9499",
-   "unidades": 5
+   "unidades": 5,
+   "historial": []
   },
   {
    "law_id": "sinor-1220",
    "sinor_id": 1220,
    "fecha_dof": "2010-04-29",
    "sha256_texto": "be9e46a2376cf7b119384fb73d96f0091cf83b535274e026ecd6d5ec7c40d494",
-   "unidades": 17
+   "unidades": 17,
+   "historial": [
+    "3f59d0c39d44c8117f17814e7154888a64fe8879f68212f864b5d3af148f0396",
+    "a8c7f7895642b6e269abbe4889d2d53f96fdf76621fb65a4caa10156bdd1ea6f"
+   ]
   },
   {
    "law_id": "sinor-1225",
    "sinor_id": 1225,
    "fecha_dof": "2015-09-01",
    "sha256_texto": "848db95f340d9e2031a1d307133097a5aeaabe48dd0158762a82e8256193ac96",
-   "unidades": 16
+   "unidades": 16,
+   "historial": []
   },
   {
    "law_id": "sinor-1226",
    "sinor_id": 1226,
    "fecha_dof": "2019-03-12",
    "sha256_texto": "e9c40aa3114c79d95641f440bf6fbab9ee296a9b5d671faef6f11f941a3786bd",
-   "unidades": 7
+   "unidades": 7,
+   "historial": []
   },
   {
    "law_id": "sinor-1231",
    "sinor_id": 1231,
    "fecha_dof": "2026-12-03",
    "sha256_texto": "f3fc8830b8b6d7bec42ac315a9016f8c864cf66248772d8d73a1fb2b91fdacfb",
-   "unidades": 1
+   "unidades": 1,
+   "historial": []
   },
   {
    "law_id": "sinor-1234",
    "sinor_id": 1234,
    "fecha_dof": "2024-05-01",
    "sha256_texto": "8535e10c93fb3724341150ab09666aa97903554c48efa2c8e4e2be873cb6ad66",
-   "unidades": 13
+   "unidades": 13,
+   "historial": []
   },
   {
    "law_id": "rlsar",
    "sinor_id": 1235,
    "fecha_dof": "2024-09-27",
    "sha256_texto": "583b5e3931db96c689b5b7bb27ef27ba396962fd802a20872bd7269983f44cb9",
-   "unidades": 166
+   "unidades": 166,
+   "historial": []
   },
   {
    "law_id": "sinor-1238",
    "sinor_id": 1238,
    "fecha_dof": "2025-06-24",
    "sha256_texto": "913c0b733cb1f57b9a7f8db2ac1d476e39f0b1841fb45e1314e07688ed07a3a2",
-   "unidades": 1
+   "unidades": 1,
+   "historial": []
   },
   {
    "law_id": "sinor-1240",
    "sinor_id": 1240,
    "fecha_dof": "2013-01-23",
    "sha256_texto": "aea2d6688f04199813da2c1477194c467bc4a8d8628937f0de902ad664eee3f8",
-   "unidades": 31
+   "unidades": 31,
+   "historial": [
+    "9c39c05d7797d4813f93f0f78cc0fa97167c2827926c4e5e6107fe6211789441"
+   ]
   },
   {
    "law_id": "sinor-1244",
    "sinor_id": 1244,
    "fecha_dof": "2026-10-28",
    "sha256_texto": "640a1e65f8c1a4c2b90f21d7c4df4bba2b32e3cb9a1b67a90b870ccfd024515d",
-   "unidades": 6
+   "unidades": 6,
+   "historial": []
   }
  ]
 }

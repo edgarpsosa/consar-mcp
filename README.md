@@ -10,6 +10,12 @@ Sigue el modelo de [Radar Normativo MX](https://radar-normativo.com.mx/), que cu
 de la CONSAR. Las herramientas llevan los mismos nombres y la misma forma de respuesta, y está hecho con lo mismo: Python, el SDK
 oficial de MCP y SQLite con búsqueda de texto completo.
 
+**Servidor público, sin cuenta ni llave:** `https://consar-mcp.vercel.app/mcp`
+
+```
+claude mcp add --transport http consar-normativo https://consar-mcp.vercel.app/mcp
+```
+
 ## Qué trae
 
 50 normas, 2,419 unidades citables (artículos, disposiciones, transitorios y anexos), 4,328 fracciones e incisos y 2,836
@@ -43,7 +49,8 @@ de PLD, reglas y acuerdos) sale con `search_laws`. `data/manifest.json` trae la 
 | `list_subarticles` | Fracciones e incisos de una unidad, para leer por partes un artículo largo |
 | `citations_to` | Quién remite a una unidad (por ejemplo, al Anexo S del régimen de inversión o al artículo 43 de la Ley) |
 | `citations_from` | A qué remite una unidad |
-| `list_editions` | Historial de modificaciones de una norma, con fecha del DOF |
+| `list_editions` | Historial de una norma: publicación original y cada modificación. Con `unit_id`, sólo las que tocaron ese artículo |
+| `resolve_edition` | Texto de un decreto modificatorio, su cláusula y las unidades que modificó, adicionó o derogó |
 | `verify_text_hash` | Cotejar una cita contra el texto vigente |
 
 Identificadores: `urn:consar:<law_id>:<unit_id>`, por ejemplo `urn:consar:cuf:art-30` o `urn:consar:ri:disp-4` (disposición
@@ -75,9 +82,11 @@ Por HTTP, para clientes remotos o para publicarlo detrás de un proxy:
 
 ```
 .venv/bin/python -m consar_mcp.sinor catalogo    # data/catalogo.json: normas vigentes y sus modificaciones
-.venv/bin/python -m consar_mcp.sinor pdf         # data/raw/<id>.pdf, sólo los que falten; borra el PDF de la norma que cambió
+.venv/bin/python -m consar_mcp.sinor pdf --asociados   # data/raw/<id>.pdf y los decretos del historial, sólo los que falten;
+                                                 # borra antes el PDF de la norma que cambió
 .venv/bin/consar-mcp-build                       # PDF -> data/texto -> data/consar.sqlite y data/manifest.json
 .venv/bin/pytest -q
+vercel deploy --prod                             # publica la base nueva en el servidor
 ```
 
 Necesita `pdftotext` (poppler). `git diff data/` después de construir muestra exactamente qué texto cambió. La descarga va en serie
@@ -89,6 +98,8 @@ y con pausa: el SINOR es un servidor público.
 |---|---|
 | `src/consar_mcp/sinor.py` | Cliente del SINOR: catálogo, documentos asociados y PDF |
 | `src/consar_mcp/parser.py` | Parte el texto en unidades, fracciones e incisos, y extrae las remisiones |
+| `src/consar_mcp/historia.py` | Lee la cláusula de cada decreto modificatorio y saca qué unidades tocó |
+| `api/index.py`, `vercel.json` | Entrada para Vercel: el mismo servidor por HTTP, con una portada |
 | `src/consar_mcp/build.py` | Arma la base SQLite y el manifiesto. Dos corridas dan la misma base |
 | `src/consar_mcp/server.py` | Las herramientas MCP, por stdio o HTTP |
 | `data/catalogo.json`, `data/texto/` | Lo que va a git: el catálogo y el texto extraído de cada norma |
@@ -105,7 +116,9 @@ proyecto no es de la CONSAR ni está avalado por ella, y lo que entrega no es as
 
 Límites conocidos:
 
-- Sólo la compilación vigente de cada norma. El historial lista las modificaciones con su fecha, sin su texto.
+- El texto por unidad es el de la compilación vigente. El historial trae el texto de cada decreto modificatorio y las unidades que
+  su cláusula dice modificar, adicionar o derogar; no reconstruye la norma completa a cada fecha, y esa lista se lee por reglas de
+  una oración larga, así que orienta pero no garantiza estar completa.
 - El texto sale de `pdftotext`. Se quitan números de página y notas al pie de la compilación; en algunos encabezados de anexo queda
   pegada la llamada de una nota ("ANEXO S bis103"). Fórmulas y tablas de los anexos pueden salir desalineadas.
 - Cuatro lineamientos vienen escaneados y no entran todavía: coordinación de facultades, adquisiciones, límite de participación de

@@ -1,0 +1,361 @@
+DIARIO OFICIAL                       Jueves 3 de diciembre de 2026
+
+
+             SECRETARIA DE HACIENDA Y CREDITO PUBLICO
+MODIFICACIONES y adiciones a las Disposiciones de carácter general en materia de operaciones de los Sistemas
+de Ahorro para el Retiro.
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Hacienda.- Secretaría de
+Hacienda y Crédito Público.- Comisión Nacional del Sistema de Ahorro para el Retiro.
+   MODIFICACIONES Y ADICIONES A LAS DISPOSICIONES DE CARÁCTER GENERAL EN MATERIA DE
+OPERACIONES DE LOS SISTEMAS DE AHORRO PARA EL RETIRO
+
+    El Presidente de la Comisión Nacional del Sistema de Ahorro para el Retiro, con fundamento en lo previsto
+en los artículos 1o, 2o, 5o fracciones I, II, III, IV, VI, VII, XIII bis y XVI, 12 fracciones I, VI, VIII y XVI, 18, 18 bis,
+19, 20, 21, 25, 26, 29, 30, 31, 36, 35, 37, 37 A, 37 C, 39, 40, 41, 43, 47, 47 bis, 53, 57, 58, 59, 64, 64 bis, 64
+ter, 65, 70, 74,74 bis, 74 ter, 74 quáter, 74 quinquies, 76, 77, 78, 79, 80, 88, 89 90 fracciones II, IV y XIII, 91,
+99, 111 y 113 de la Ley de los Sistemas de Ahorro para el Retiro; 167, 175, 176, 177, 179, 181, 182, 187, 188,
+191 fracción II, 192, 195, 198 y 200 de la Ley del Seguro Social; 2o., 13, 21, 26, 64, 76, 77, 78, 83, 87, 91, 93,
+97, 98, 100, 101, 102, 105 fracción VII, 106, 108 fracción II, inciso c, 119 y 123 fracción II, así como Quinto,
+Séptimo, Décimo, Décimo Primero, Vigésimo Segundo, Vigésimo Cuarto, Vigésimo Quinto, Vigésimo Sexto y
+Vigésimo Séptimo Transitorios del Decreto por el que se expide la Ley del Instituto de Seguridad y Servicios
+Sociales de los Trabajadores del Estado; 1o., 5o. último párrafo, 29 fracción II, 34, 38, 40, 43, 43 bis y Octavo
+Transitorio de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores; 1o, 14, 15, 16, 23,
+25, 28, 29, 30, 31, 32, 33, 34, 35, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 59
+61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89,
+90, 91, 92, 93, 94, 95, 96, 97, 98, 106, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122,
+123, 139, 140 y 154 del Reglamento de la Ley de los Sistemas de Ahorro para el Retiro; 1, 2 fracción III y 8o.
+primer párrafo del Reglamento Interior de la Comisión Nacional del Sistema de Ahorro para el Retiro, y
+                                                   CONSIDERANDO
+    Que el Artículo 74, párrafo sexto, 74 bis, séptimo párrafo, 74 ter, párrafo cuarto de la Ley de los Sistemas
+de Ahorro para el Retiro y 47 de su reglamento, establece el derecho de todo Trabajador afiliado y no afiliado
+a traspasar su Cuenta Individual de una Administradora a otra en los supuestos y procedimientos que se
+establezcan en la Ley y la Disposiciones que emita la Comisión Nacional del Sistema de Ahorro para el Retiro;
+    Que el derecho a elegir Administradora de Fondos para el Retiro (Afore), es uno de los más importantes
+con que cuentan los Trabajadores titulares de una Cuenta Individual, ya que la elección de Afore, puede influir
+de forma relevante en el monto de los recursos que acumulen para el financiamiento de una pensión;
+    Que ante la relevancia del derecho a elegir Afore existe la necesidad de fortalecer la seguridad y los
+controles que garanticen que el trabajador expresó auténticamente su consentimiento para iniciar un proceso
+de traspaso de una Afore a otra;
+    Que derivado de las facultades de supervisión que la Comisión ejerce a las Afore, se han detectado
+prácticas en las que se utiliza información que no corresponde a la de los trabajadores titulares de las cuentas
+individuales, situación que pone en riesgo la libertad de elección de una Administradora; es decir, la voluntad
+del trabajador se ve alterada y por tanto su consentimiento, al tiempo en que se puede ver afectado su
+patrimonio pensionario, por lo que es necesario suprimir las prácticas indebidas y garantizar la libre elección
+de los Trabajadores, colocando sus intereses en el centro del Sistema y no los intereses comerciales de las
+Afore;
+    Que para proteger la confidencialidad y garantizar el libre consentimiento de los Trabajadores en los
+procesos de traspaso resulta necesario establecer mecanismos mediante los cuales se validen los datos de
+los Trabajadores contra aquellos registrados en el Expediente Electrónico Único y Portable de la Base de
+Datos Nacional SAR;
+    Que considerando el uso de las tecnologías de la información, así como la atención que las
+Administradoras Receptoras ofrecen a través de sus Asesores Previsionales a los trabajadores, se considera
+conveniente incorporar nuevos mecanismos de validación mediante los cuales el Trabajador y las
+Administradoras, corroboren la autenticidad de la información relativa a la identidad del trabajador, mediante el
+uso de elementos específicos: El envío de un código de validación de un solo uso, al teléfono celular que
+tengan registrado en el Expediente Electrónico Único y Portable de la Base de Datos Nacional SAR y el uso
+de la Firma Electrónica SAR, para la firma de la Solicitud de Traspaso;
+   Jueves 3 de diciembre de 2026                DIARIO OFICIAL
+
+    Que, en cumplimiento a lo establecido en el derivado del Acuerdo por el que se establecen acciones de
+eliminación, simplificación y mejora administrativa de trámites que se realizan ante la Comisión Nacional del
+Sistema de Ahorro para el Retiro, publicado en el Diario Oficial de la Federación el 23 de abril de así como del
+artículo 24, párrafo segundo de la Ley Nacional para Eliminar Trámites Burocráticos, es necesario modificar
+las Disposiciones de carácter general en materia de operaciones de los Sistemas de Ahorro para el Retiro,
+con la finalidad de incorporar a esta regulación la referencia a diversos formatos relacionados con
+autorizaciones que otorga esta Comisión a las entidades reguladas, se ha resuelto expedir las siguientes:
+MODIFICACIONES Y ADICIONES A LAS DISPOSICIONES DE CARÁCTER GENERAL EN MATERIA DE
+             OPERACIONES DE LOS SISTEMAS DE AHORRO PARA EL RETIRO
+     ÚNICO. Se MODIFICAN los artículos 1, fracción CXVI; 18, primero y segundo párrafo; 168 fracción II
+primero y segundo párrafo, y VII; 170 tercer párrafo; 173, último párrafo; 175, primer párrafo; 176, primer
+párrafo; 176 bis, primero y segundo párrafos; 176 quáter; 182, primer párrafo; 186; 192 bis I; 192 bis J, primer
+párrafo; 193, primer párrafo; 194, segundo párrafo; 210, párrafo segundo, fracciones I, inciso i, subincisos “i” y
+“ii” y II, párrafo segundo; así como el Anexo D, Apartado F, párrafo segundo se ADICIONAN los artículos 18,
+con un tercer párrafo, recorriéndose el actual párrafo tercero para quedar como cuarto; 26 bis; 168 fracciones
+IV ter y último párrafo; 189, con la fracción XI bis; y se DEROGAN, los artículos 168, fracciones III y VIII; 173
+fracción VII; y 189 fracción VI; todos de las Disposiciones de carácter general en materia de operaciones de
+los sistemas de ahorro para el retiro, con sus modificaciones y adiciones vigentes, para quedar como sigue:
+       “Artículo 1. …
+   I. a CXV. …
+   CXVI. Registro o Traspaso Indebido, al Registro o Traspaso de la Cuenta Individual del Trabajador que
+         se realice, de manera enunciativa más no limitativa, por una Administradora sin el consentimiento
+         de éste; o cuando se haya obtenido el consentimiento del Trabajador mediante error, engaño,
+         dolo, mala fe, violencia (coacción, intimidación, amenazas), o cualquier otra conducta similar; o
+         cuando el Registro o Traspaso se lleve a cabo mediante la utilización de documentos o información
+         falsa o alterada o, a través de la falsificación de documentos o firmas, autógrafas biométricas,
+         digitalizadas o almacenadas en Medios Electrónicos; cuando el Trabajador desconozca como suya
+         la firma que consta en la solicitud y ésta sea notoriamente diferente a la que ostenta como suya el
+         Trabajador o, en los casos en que la Administradora, actuando de común acuerdo con el patrón o
+         con representantes de éste o, con cualquier otra persona que pueda ejercer presión sobre el
+         Trabajador, obtenga su Registro a cambio de la entrega de una cantidad de dinero, o de la
+         prestación de algún servicio, o del otorgamiento de algún beneficio o contraprestación de cualquier
+         naturaleza a favor del patrón o de sus representantes, así como en los casos en los que la
+         Administradora obtenga el Registro o Traspaso del Trabajador a cambio de la entrega de una
+         cantidad de dinero, o de la prestación de algún servicio, o del otorgamiento de algún beneficio o
+         contraprestación de cualquier naturaleza, contrarios a lo autorizado, a favor del mismo; así como
+         cuando, los datos de identificación y de contacto del Trabajador a que hace referencia el
+         artículo 170 párrafo primero de las presentes Disposiciones de carácter general, no
+         correspondan o no coincidan con los registrados en la Base de Datos Nacional SAR o bien,
+         no se hubiere validado su titularidad y tales circunstancias presenten inconsistencias que
+         impidan tener certeza sobre la identidad del Trabajador o su consentimiento para elegir
+         libremente la Administradora a la que desea traspasarse.”
+   CXVII. a CLXIV. …”
+    “Artículo 18. El contrato de administración de fondos para el retiro con una Administradora, deberá
+incluirse en las Solicitudes de Registro y Traspaso, donde deberá ser firmado para su formalización. Para que
+las Administradoras recaben el consentimiento de los Trabajadores para realizar actos relacionados con sus
+Cuentas Individuales, los Trabajadores deberán emitir su consentimiento de manera expresa, por escrito o a
+través del uso de los Medios Electrónicos aprobados por la Comisión y que para tal efecto se prevean en las
+presentes disposiciones de carácter general.
+   Para la formalización del contrato de administración de fondos para el retiro, las Administradoras
+deberán asegurarse que los Medios Electrónicos que utilicen, permitan a los Trabajadores manifestar
+que conocen el alcance, contenido y condiciones del contrato, con la finalidad de que se refleje su
+consentimiento al plasmar su firma por los medios que correspondan y se pueda continuar con el
+proceso de Registro o Traspaso, de conformidad con lo previsto en estas disposiciones de carácter
+general.
+                                                 DIARIO OFICIAL                    Jueves 3 de diciembre de 2026
+
+   Para efectos de lo anterior, la Solicitud de Traspaso deberá firmarse y estar asociada con el
+contrato de administración de fondos para el retiro mediante un sello digital, folio o elemento que
+permita su autenticación.
+   …”
+   “Artículo 26 bis- Las Administradoras, Sociedades de Inversión o personas interesadas que
+presenten ante la Comisión las solicitudes relacionadas con los siguientes trámites podrán utilizar los
+formatos publicados mediante el Acuerdo por el que se establecen acciones de eliminación,
+simplificación y mejora administrativa de trámites que se realizan ante la Comisión Nacional del
+Sistema de Ahorro para el Retiro publicado en el Diario Oficial de la Federación el 23 de abril de 2026:
+   I.      Formato FF-CONSAR-01-001, Autorización para organizarse y operar como Administradora de
+           Fondos para el Retiro o Sociedad de Inversión Especializada de Fondos para el Retiro, con
+           homoclave CONSAR-01-001.
+   II.     Formato FF-CONSAR-01-003, Autorización para aumentar del 40% al 60% la inversión del
+           capital mínimo pagado exigido en activos, con homoclave CONSAR-01-003.
+   III.    Formato FF-CONSAR-01-005, Autorización para que las AFORES inviertan en las empresas
+           que les presten servicios complementarios o auxiliares en la realización de su objeto, con
+           homoclave CONSAR-01-005.
+   IV.     Formato FF-CONSAR-01-006, Enajenación o Adquisición de acciones representativas del
+           capital social de una Administradora de Fondos para el Retiro, con homoclave CONSAR-01-
+           006.
+    Los formatos pueden consultarse y descargarse página                      de    internet   de   la   Comisión
+https://www.gob.mx/consar, en la sección de normatividad.”
+          “Artículo 168. …
+   I. …
+   II. Asegurarse que el Trabajador asiente su nombre completo y su Firma Electrónica SAR con lo que
+        manifieste que conoce su contenido y otorgue su consentimiento para realizar el trámite, en los
+        siguientes documentos:
+             a. a d. …
+          Los documentos a que se refiere la presente fracción deberán estar vigentes a la fecha de firma y
+          cumplir con la información y características previstas en la Ley, el Reglamento, el presente Capítulo y
+          en los Anexos “A”, “C” y “E” de estas disposiciones. Para efectos de esta fracción, el Trabajador
+          deberá contar con Expediente de Identificación conformado o actualizado.
+   III. Se deroga.
+   IV. a IV bis. …
+   IV ter. Validar con el Trabajador que el correo electrónico y el teléfono celular que proporcione en la
+       Solicitud de Traspaso coincidan con los registrados en el Expediente Electrónico Único y
+       Portable conformado y registrado en la Base de Datos Nacional SAR, a efecto de verificar la
+       validez de la información y verificar su titularidad en ambos medios mediante un mecanismo de
+       un solo uso. No podrá continuarse el trámite mientras la validación no resulte exitosa;
+   V. a VI. …
+   VII. Realizar un análisis de la Solicitud de Traspaso, a efecto de verificar el consentimiento y la
+identificación del Trabajador que realiza el trámite, de acuerdo con lo previsto en el artículo 182 siguiente;
+   VIII. Se deroga.
+   Las Administradoras Receptoras, una vez que cumplan con los requisitos previstos en este artículo
+deberán enviar a las Empresas Operadoras, de forma electrónica, la información, datos y elementos
+asociados a las solicitudes señaladas en el presente artículo.”
+   Jueves 3 de diciembre de 2026               DIARIO OFICIAL
+
+   “Artículo 170. …
+   …
+   Las Administradoras Transferentes deberán establecer esquemas a través de las Empresas
+Operadoras para atender la modificación o actualización de los datos a que se refiere el párrafo
+anterior, en los plazos que dichas Administradoras establezcan conforme a las disposiciones de
+carácter general.
+    …
+   …”
+        “Artículo 173. …
+   I. a VI. …
+   VII. Se deroga.
+   VIII. a XI. …
+   …
+   …
+   Las Administradoras deberán recabar la Firma Electrónica SAR del Trabajador en las Solicitudes de
+Traspaso, a través de los Medios Electrónicos. Para tal efecto, el Trabajador deberá contar con
+Expediente Electrónico Único y Portable conformado y registrado en la Base de Datos Nacional SAR.”
+   “Artículo 175. Las Administradoras Receptoras deberán asegurarse que los Trabajadores asienten su
+Firma Electrónica SAR a través de los Medios Electrónicos que las Administradoras pongan a su disposición,
+una vez que la solicitud se encuentre debidamente llenada, en los siguientes documentos: I. Solicitud de
+Traspaso, y II. Documento de Rendimiento Neto.
+   I. a II. …
+   …”
+   “Artículo 176. Las Administradoras Receptoras deberán asegurarse que los Documentos de Rendimiento
+Neto y las Solicitudes de Traspaso que pongan a disposición de los Trabajadores cumplan con los requisitos
+previstos en el artículo 173, y en los Anexos “A”, “C” y “E” de las presentes disposiciones de carácter general,
+se encuentren vigentes, personalizados, así como que los campos para que los Trabajadores ingresen su
+Firma Electrónica SAR y los Agentes Promotores o Asesores Previsionales ingresen su Firma Biométrica y
+su Firma Manuscrita Digital, se encuentren dentro del mismo documento y a la vista del Trabajador.
+   …
+   …”
+   “Artículo 176 bis. Las Administradoras Receptoras tendrán un plazo máximo de cinco días hábiles
+contados a partir de la fecha en que el Trabajador haya firmado la Solicitud de Traspaso, con su Firma
+Electrónica SAR para notificar la solicitud a las Empresas Operadoras.
+    El mismo día en que el trabajador haya firmado la solicitud a la que se refiere el párrafo anterior en
+conjunto con la firma biométrica del Asesor Previsional o Agente Promotor, la Administradora
+Receptora deberá notificar al Trabajador, a través de, correo electrónico y teléfono celular, registrados
+en el Expediente Electrónico Único y Portable conformado y registrado en la Base de Datos Nacional
+SAR el plazo y el mecanismo con los que cuenta para confirmar su consentimiento, o cancelar su
+solicitud, de conformidad con lo establecido en el artículo 176 quáter siguiente.”
+    “Artículo 176 quáter. Las Empresas Operadoras, una vez que reciban la notificación de la Solicitud
+de Traspaso que realice la Administradora Receptora en términos del artículo 176 bis de las presentes
+disposiciones de carácter general, deberán operar un mecanismo de confirmación del consentimiento
+del Trabajador de un solo uso, mediante el envío de una liga personalizada en mensaje de texto al
+teléfono celular registrado en la Base de Datos Nacional SAR.
+                                               DIARIO OFICIAL                Jueves 3 de diciembre de 2026
+
+    La confirmación se tendrá como un acto expreso, trazable y verificable del consentimiento del
+Trabajador, que deberá recabarse dentro del plazo de vigencia de la Solicitud de Traspaso previsto en
+el artículo 176 ter y de manera previa al vencimiento del plazo de cancelación, conforme los criterios
+que se establezcan en el Manual de Procedimientos Transaccionales.
+   La confirmación de la Solicitud de Traspaso no extingue el derecho del Trabajador de cancelarla
+dentro del plazo previsto en el presente artículo, conforme los criterios que se establezcan en el
+Manual de Procedimientos Transaccionales.
+    La confirmación a que se refiere el presente artículo constituirá un requisito para la certificación de
+la Solicitud de Traspaso, por lo que la Administradora Receptora únicamente deberá llevar a cabo el
+proceso previsto en el artículo 176 ter de las presentes disposiciones de carácter general
+    Con independencia de lo anterior, el Trabajador podrá cancelar la Solicitud de Traspaso que
+hubiere tramitado, dentro de los cuatro días hábiles contados a partir de la fecha en la que fue
+notificada su solicitud a las Empresas Operadoras, de acuerdo con lo establecido en el artículo 176
+bis. En este caso, las Empresas Operadoras informarán la cancelación en línea y tiempo real a la
+Administradora Receptora, la cual, el mismo día, enviará un aviso al Trabajador haciéndole saber que,
+de acuerdo con sus instrucciones, no se continuará con el trámite de Traspaso.
+   Las Empresas Operadoras deberán habilitar en la Aplicación Móvil y Afore Web, un módulo para
+que los Trabajadores puedan solicitar la cancelación de las Solicitudes de Traspaso.
+   Las Empresas Operadoras deberán conservar evidencia electrónica de la confirmación o
+cancelación, según sea el caso y mantenerla a disposición de la Comisión, implementando las
+medidas de seguridad que garanticen que dicha información no sea manipulable.
+    El mecanismo de confirmación del consentimiento del Trabajador de un solo uso referido en el
+primer párrafo de este artículo se sujetará a los criterios, términos, plazos, lineamientos y condiciones
+que establezca el Manual de Procedimientos Transaccionales, de conformidad con el artículo 5 de las
+presentes disposiciones de carácter general, incluyendo al menos, los canales y la secuencia de las
+notificaciones por mensaje de texto con la liga personalizada y su vigencia, el contenido que se
+despliegue al Trabajador, Número de Identificación Personal NIP, los supuestos y orígenes de
+aplicación del mecanismo, los plazos operativos y los elementos de la evidencia electrónica.”
+    “Artículo 182. Las Administradoras Receptoras, deberán establecer en sus Manuales de Políticas y
+Procedimientos, controles de verificación orientados a asegurar la identidad del trabajador; garantizar el
+ejercicio de su voluntad, verificar que la calidad y consistencia de los datos de identificación y de
+contacto proporcionados por el Trabajador sean los reflejados el Expediente Electrónico Único y
+Portable conformado y registrado en la Base de Datos Nacional SAR y cumplan con las
+especificaciones del artículo 170, de las presentes disposiciones de carácter general, siendo la
+aplicación de dichos controles responsabilidad exclusiva de las Administradoras Receptoras.
+   …
+   …
+   …”
+    “Artículo 186. Las Administradoras Transferentes podrán enviar al Trabajador que solicita el Traspaso
+de su Cuenta Individual o la de sus menores de edad registrados, de ser el caso, a otra Administradora,
+información adicional sobre los beneficios que aporta esa Administradora, a través de:
+   I.     Mensajes de texto con información oficial respecto de los servicios y rendimiento que otorga.
+   II.    Infografía a través de correo electrónico o teléfono celular.
+   III.   Apoyo vía telefónica automatizado, de la Administradora.
+    Para tales efectos, las Administradoras deberán atender lo establecido en el artículo 25 de las
+Disposición de carácter general en materia de publicidad y promoción de los Sistemas de Ahorro para
+el Retiro.”
+   Jueves 3 de diciembre de 2026               DIARIO OFICIAL
+
+        “Artículo 189. …
+   I. a V. …
+   VI. Se deroga.
+   VII. a XI. …
+   XI bis. Que el correo electrónico y el número de teléfono celular utilizados en la Solicitud de
+        Traspaso coincidan con los registrados en el Expediente Electrónico Único y Portable
+        conformado y registrado en la Base de Datos Nacional SAR y que conste la validación exitosa
+        de la titularidad en ambos medios;
+   XII. a XIV. …
+        …
+        …
+        …
+         a. a b. …
+         …”
+    “Artículo 192 bis I. Las Administradoras Receptoras deberán cotejar los datos y elementos contenidos en
+la solicitud de Traspaso Móvil a que se refiere la fracción I del artículo 192 bis A, y obtener la confirmación
+del Trabajador y la validación del correo electrónico y teléfono celular proporcionados por el
+Trabajador, en términos del artículo 176 quáter, con el objeto de asegurar la congruencia de la información,
+el consentimiento y la identidad del Trabajador.”
+    “Artículo 192 bis J.- Las Administradoras Receptoras, una vez que cumplan con lo establecido en el
+artículo 192 bis I, y se haya obtenido la confirmación del Trabajador, al quinto día hábil contado a partir de
+la fecha de la generación de la solicitud realizada por el Trabajador, deberán solicitar a las Empresas
+Operadoras la certificación de la solicitud Traspaso Móvil, debiéndose llevar a cabo íntegramente el proceso
+establecido en la Sección V “Del proceso de Certificación” de este Capítulo, siempre que no se hubiera
+recibido una cancelación por parte del Trabajador, durante los cuatro días previos.”
+    “Artículo 193. Cuando en los procesos de Registro y Traspaso se detecten errores, operaciones
+incorrectas, inconsistencias o irregularidades, derivadas de los procesos de verificación de las
+Administradoras o como resultado de la aclaración a que se refiere la Sección II del Capítulo III del Título
+Sexto de las presentes disposiciones de carácter general, así como derivado de las quejas presentadas por
+los Trabajadores o por Registros o Traspasos Indebidos que detecte la Comisión en ejercicio de sus
+facultades de supervisión; las Administradoras deberán hacer la devolución del saldo total de la Cuenta
+Individual traspasada, así como resarcir el importe correspondiente por concepto de comisiones cobradas
+durante el tiempo que la Cuenta Individual hubiere sido administrada por dicha Administradora y el monto de
+los rendimientos que hubiera obtenido si sus recursos se hubieran invertido en la Sociedad de Inversión que
+haya otorgado los rendimientos netos de comisión más altos durante dicho tiempo, de conformidad con la
+metodología establecida en el Anexo O de las presentes disposiciones de carácter general. Para efectos del
+presente artículo, se considerarán inconsistencias o irregularidades, entre otras, la falta de
+correspondencia, validación o calidad de los datos de identificación y de contacto del Trabajador
+señalados en el artículo 170 y en términos del artículo 1, fracción CXVI de estas disposiciones.
+   …
+   …
+   …”
+   “Artículo 194. …
+   En cada caso, el responsable del área comercial de las Administradoras deberá elaborar un informe
+detallado que explique las circunstancias que dieron origen al Registro o Traspaso Indebido, incluyendo, en
+su caso, las inconsistencias o deficiencias en los datos de identificación y de contacto del Trabajador
+contenidos en el artículo 170 de las presentes disposiciones de carácter general. Asimismo, el
+                                                   DIARIO OFICIAL              Jueves 3 de diciembre de 2026
+
+responsable de los procesos de control interno de la Administradora deberá elaborar un informe en el que
+registren las minusvalías o plusvalías que presentó la cuenta desde el momento en que se materializó el
+Registro o Traspaso Indebido y las medidas correctivas que deban implementarse.
+        …
+        …
+        …”
+        “Artículo 210. …
+        …
+   I. …
+             a. a h. …
+             i. Datos de contacto:
+                 i. Teléfono celular para contactar al Trabajador, y
+                 ii. Correo electrónico;
+             j. a n. …
+   II. …
+             a. y b. …
+   Las imágenes de la identificación oficial del Trabajador que se integren al Expediente de Identificación del
+Trabajador se deberán actualizar de acuerdo a la vigencia de los documentos de identificación oficial
+que la Administradora resguarde, y que hayan sido previamente verificados y autenticados por ésta.
+Lo anterior, sin perjuicio de que la Administradora pueda realizar consultas y actualizaciones,
+recurrentes de conformidad con lo que establecen los artículos 216 y 216 bis de las presentes
+disposiciones de carácter general.
+   III a VIII…
+   …”
+                                                    “ANEXO D”
+   CATÁLOGOS DE INFORMACIÓN E IDENTIFICACIÓN PERSONAL EN LOS SISTEMAS DE AHORRO
+                                  PARA EL RETIRO
+   Apartados A al E. …
+                                                     Apartado F
+                                           Características de la fotografía
+   …
+   I. a II. …
+    Las Administradoras deberán asegurarse que las fotografías de los Trabajadores se mantengan
+actualizadas y vigentes de acuerdo a los documentos de identificación oficial que la Administradora
+resguarde, y que hayan sido previamente verificados y autenticados por ésta y cumplir con los
+siguientes criterios:
+   I. a VII. …
+   …
+   …
+   …
+   …”
+   Jueves 3 de diciembre de 2026             DIARIO OFICIAL
+
+                                             TRANSITORIOS
+   PRIMERO. Las presentes Modificaciones y adiciones, entrarán en vigor a los 60 días hábiles siguientes al
+de su publicación en el Diario Oficial de la Federación.
+   Con la entrada en vigor de las presentes modificaciones, se abrogan todas aquellas disposiciones que
+contravengan a las presentes.
+    SEGUNDO. Las Solicitudes de Traspaso que se encuentren en proceso a la fecha de entrada en vigor de
+las presentes modificaciones y adiciones, deberán concluirse conforme a la norma vigente al momento en que
+se inició su trámite.
+   Ciudad de México, 25 de noviembre de 2026.- El Presidente de la Comisión Nacional del Sistema de
+Ahorro para el Retiro, Mtro. Julio Cesar Cervantes Parra.- Rúbrica.

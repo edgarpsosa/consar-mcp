@@ -1,0 +1,124 @@
+MODIFICACIONES a las Disposiciones de carácter general sobre el registro de la contabilidad, elaboración y presentación de
+estados financieros a las que deberán sujetarse los participantes en los Sistemas de Ahorro para el Retiro. 1
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- HACIENDA.- Secretaría de Hacienda y
+Crédito Público.- Comisión Nacional del Sistema de Ahorro para el Retiro.
+   MODIFICACIONES A LAS DISPOSICIONES DE CARÁCTER GENERAL SOBRE EL REGISTRO DE LA CONTABILIDAD,
+ELABORACIÓN Y PRESENTACIÓN DE ESTADOS FINANCIEROS A LAS QUE DEBERÁN SUJETARSE LOS PARTICIPANTES EN LOS
+SISTEMAS DE AHORRO PARA EL RETIRO
+    El Presidente de la Comisión Nacional del Sistema de Ahorro para el Retiro, con fundamento en lo previsto en los
+artículos 1°, 2°, 5° fracciones I, II, III, VII, XIII bis y XVI, 12 fracciones I, VI, VIII y XVI, 18, 84, 85, 86, 87 y 88 de la Ley de los
+Sistemas de Ahorro para el Retiro; 1°, 106, 107 y 108 del Reglamento de la Ley de los Sistemas de Ahorro para el Retiro; 1,
+2 fracción III y 8o. primer párrafo del Reglamento Interior de la Comisión Nacional del Sistema de Ahorro para el Retiro, y
+                                                          CONSIDERANDO
+   Que actualmente en las guías de registro en cuentas de orden, para el caso de chequeras, establecen supuestos
+genéricos para asentar lo relacionado con las disposiciones de recursos puestos a disposición no cobrados, sin embargo,
+ante tal generalidad se registran en cualquiera de las cuentas para chequeras todo tipo de operaciones sin que exista un
+orden concreto;
+    Que con la intención de contar con un mejor orden de los conceptos que actualmente se asientan en los registros
+contables para chequeras de recursos puestos a disposición no cobrados, es necesario señalar que tipo de registros deben
+asentarse en cada chequera de modo que exista orden dentro de las mismas y por un lado se facilite la supervisión que
+realiza la Comisión y por otro lado, los regulados guarden un mejor control del registro de su contabilidad;
+    Que, entre los registros contables relativos a la liquidación de cantidades a favor de los Trabajadores derivados de Saldos
+Previos, Retiros Parciales (con motivo de ayuda por matrimonio o desempleo) y otros conceptos, es necesario especificar su
+destino registral entre las subcuentas de chequeras de las Administradoras para hacer más eficiente su seguimiento y
+optimizar su operatividad contable;
+    Que las presentes modificaciones no representan un costo para su implementación ya que las mismas únicamente
+implican precisiones que permitirán a los regulados una mejor observancia de la normatividad aplicable toda vez que los
+conceptos que se precisan ya se registran actualmente, por lo que no se generan cargas adicionales; ha tenido a bien expedir
+las siguientes:
+   MODIFICACIONES A LAS DISPOSICIONES DE CARÁCTER GENERAL SOBRE EL REGISTRO DE LA CONTABILIDAD,
+ELABORACIÓN Y PRESENTACIÓN DE ESTADOS FINANCIEROS A LAS QUE DEBERÁN SUJETARSE LOS PARTICIPANTES EN LOS
+SISTEMAS DE AHORRO PARA EL RETIRO
+
+   ÚNICO.- Se MODIFICA el Anexo D denominado “Guías de Registro en Cuentas de Orden” en sus formatos de
+Cuenta 7120 subcuentas 01, 02, 03, 04, 05, 06, 07, 08, 09 y 10, para quedar como sigue:
+                                                              “ANEXO D
+                                               Guías de Registro en Cuentas de Orden
+
+    Cta.    Sub        Cuenta de        Cta.   Sub Cta.   Cuenta de naturaleza                              Descripción
+            Cta.   naturaleza deudora                         acreedora.-
+                                                            CONTRACUENTA
+
+     …       …             …             …        …                …                                             …
+
+    7120     00     Bancos cuentas      7220      00       Administración de
+                   administradas por                      Bancos por cuenta de
+                                                                                              "Recursos y Valores Administrados"
+                       cuenta de                              trabajadores
+                      trabajadores
+
+    7120     01       Chequera 1        7220      01           1 Chequera        Se presentará por cada chequera el saldo disponible de los
+                                                                                 recursos de los trabajadores correspondientes a Saldos Previos
+                                                                                 que se hayan puesto a disposición y que a la fecha de la emisión
+                                                                                 de la balanza no hayan sido COBRADOS y/o se encuentren
+                                                                                 disponibles en el proceso de solicitud de saldos.
+
+    7120     02       Chequera 2        7220      02           2 Chequera        Se presentará por cada chequera el saldo disponible de los
+                                                                                 recursos de los trabajadores correspondientes a Disposiciones de
+
+
+1
+    Publicadas en el Diario Oficial de la Federación el 22 de noviembre de 2022.
+   Martes 22 de noviembre de 2022              DIARIO OFICIAL
+                                                                       recursos diferentes a Saldos Previos que se hayan puesto a
+                                                                       disposición y que a la fecha de la emisión de la balanza no hayan
+                                                                       sido COBRADOS y/o se encuentren disponibles en el proceso de
+                                                                       solicitud de saldos.
+
+ 7120     03       Chequera 3       7220   03          3 Chequera      Se presentará por cada chequera el saldo disponible de los
+                                                                       recursos de los trabajadores diferentes a Saldos Previos y
+                                                                       disposición de recursos que se hayan puesto a disposición y que a
+                                                                       la fecha de la emisión de la balanza no hayan sido COBRADOS
+                                                                       y/o se encuentren disponibles en el proceso de solicitud de saldos.
+
+ 7120     04       Chequera 4       7220   04          4 Chequera      Se presentará por cada chequera el saldo disponible de los
+                                                                       recursos de los trabajadores diferentes a Saldos Previos y
+                                                                       disposición de recursos que se hayan puesto a disposición y que a
+                                                                       la fecha de la emisión de la balanza no hayan sido COBRADOS
+                                                                       y/o se encuentren disponibles en el proceso de solicitud de saldos.
+
+ 7120     05       Chequera 5       7220   05          5 Chequera      Se presentará por cada chequera el saldo disponible de los
+                                                                       recursos de los trabajadores diferentes a Saldos Previos y
+                                                                       disposición de recursos que se hayan puesto a disposición y que a
+                                                                       la fecha de la emisión de la balanza no hayan sido COBRADOS
+                                                                       y/o se encuentren disponibles en el proceso de solicitud de saldos.
+
+ 7120     06       Chequera 6       7220   06          6 Chequera      Se presentará por cada chequera el saldo disponible de los
+                                                                       recursos de los trabajadores diferentes a Saldos Previos y
+                                                                       disposición de recursos que se hayan puesto a disposición y que a
+                                                                       la fecha de la emisión de la balanza no hayan sido COBRADOS
+                                                                       y/o se encuentren disponibles en el proceso de solicitud de saldos.
+
+ 7120     07       Chequera 7       7220   07          7 Chequera      Se presentará por cada chequera el saldo disponible de los
+                                                                       recursos de los trabajadores diferentes a Saldos Previos y
+                                                                       disposición de recursos que se hayan puesto a disposición y que a
+                                                                       la fecha de la emisión de la balanza no hayan sido COBRADOS
+                                                                       y/o se encuentren disponibles en el proceso de solicitud de saldos.
+
+ 7120     08       Chequera 8       7220   08          8 Chequera      Se presentará por cada chequera el saldo disponible de los
+                                                                       recursos de los trabajadores diferentes a Saldos Previos y
+                                                                       disposición de recursos que se hayan puesto a disposición y que a
+                                                                       la fecha de la emisión de la balanza no hayan sido COBRADOS
+                                                                       y/o se encuentren disponibles en el proceso de solicitud de saldos.
+
+ 7120     09       Chequera 9       7220   09          9 Chequera      Se presentará por cada chequera el saldo disponible de los
+                                                                       recursos de los trabajadores diferentes a Saldos Previos y
+                                                                       disposición de recursos que se hayan puesto a disposición y que a
+                                                                       la fecha de la emisión de la balanza no hayan sido COBRADOS
+                                                                       y/o se encuentren disponibles en el proceso de solicitud de saldos.
+
+ 7120     10       Chequera 10      7220   10          10 Chequera     Se presentará por cada chequera el saldo disponible de los
+                                                                       recursos de los trabajadores diferentes a Saldos Previos y
+                                                                       disposición de recursos que se hayan puesto a disposición y que a
+                                                                       la fecha de la emisión de la balanza no hayan sido COBRADOS
+                                                                       y/o se encuentren disponibles en el proceso de solicitud de
+                                                                       saldos.”
+
+  …       …            …             …     …               …           …
+
+
+
+                                                    TRANSITORIOS
+   ÚNICO.- Las presentes modificaciones entrarán en vigor el 2 de enero de 2023.
+   Ciudad de México, 15 de noviembre de 2022.- El Presidente de la Comisión Nacional del Sistema de Ahorro para el
+Retiro, Dr. Iván Hilmardel Pliego Moreno.- Rúbrica.

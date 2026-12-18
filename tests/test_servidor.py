@@ -75,6 +75,12 @@ def test_cotejo_de_texto():
 def test_historial():
     r = server.list_editions("ri")
     assert r["returned"] >= 8 and r["editions"][0]["published_at"] <= r["editions"][-1]["published_at"]
+    assert r["editions"][0]["kind"] == "publicacion original"
+    del_30 = server.list_editions("cuf", "Artículo 30")
+    assert 1 <= del_30["returned"] < server.list_editions("cuf")["returned"] and all(e["accion"] == "modifica" for e in del_30["editions"])
+    e = server.resolve_edition("cuf", del_30["editions"][-1]["edition_id"])["edition"]
+    assert "art-30" in {u["unit_id"] for u in e["units_changed"]} and "Se MODIFICAN" in e["clausula"] and len(e["text"]) > 1000
+    assert server.resolve_edition("cuf", 1)["error_code"] == "edicion_no_encontrada"
 
 
 @pytest.mark.anyio
@@ -84,7 +90,7 @@ async def test_protocolo():
     async with Client(server.mcp) as c:
         herramientas = {t.name for t in (await c.list_tools()).tools}
         assert {"search_laws", "search_text", "resolve_urn", "resolve_many", "list_units", "list_subarticles", "citations_to", "citations_from",
-                "list_editions", "verify_text_hash"} <= herramientas
+                "list_editions", "resolve_edition", "verify_text_hash"} <= herramientas
         r = await c.call_tool("resolve_urn", {"law_id": "cuf", "unit_id": "art-1"})
         assert not r.is_error and (r.structured_content or json.loads(r.content[0].text))["unit"]["unit_id"] == "art-1"
 

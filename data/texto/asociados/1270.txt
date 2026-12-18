@@ -1,0 +1,510 @@
+SECRETARIA DE HACIENDA Y CREDITO PUBLICO
+CIRCULAR CONSAR 19-28 Modificaciones a las Reglas Generales a las que deberá sujetarse la información que
+las administradoras de fondos para el retiro, las sociedades de inversión especializadas de fondos para el retiro, las
+entidades receptoras y las empresas operadoras de la Base de Datos Nacional SAR, entreguen a la Comisión
+Nacional del Sistema de Ahorro para el Retiro. 1
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- HACIENDA.- Secretaría de
+Hacienda y Crédito Público.- Comisión Nacional del Sistema de Ahorro para el Retiro.
+                                            CIRCULAR CONSAR 19-28
+   MODIFICACIONES A LAS REGLAS GENERALES A LAS QUE DEBERÁ SUJETARSE LA INFORMACIÓN QUE LAS
+ADMINISTRADORAS DE FONDOS PARA EL RETIRO, LAS SOCIEDADES DE INVERSIÓN ESPECIALIZADAS DE
+FONDOS PARA EL RETIRO, LAS ENTIDADES RECEPTORAS Y LAS EMPRESAS OPERADORAS DE LA BASE DE
+DATOS NACIONAL SAR, ENTREGUEN A LA COMISIÓN NACIONAL DEL SISTEMA DE AHORRO PARA EL RETIRO.
+    El Presidente de la Comisión Nacional del Sistema de Ahorro para el Retiro, con fundamento en lo
+dispuesto en los artículos 5 fracciones I, II, VII y XVI, 12 fracciones I, VIII y XVI, 88, 89, 90 fracciones ll, 91 y
+113 de la Ley de los Sistemas de Ahorro para el Retiro; 106 de la Ley del Instituto de Seguridad y Servicios
+Sociales de los Trabajadores del Estado; 140 del Reglamento de la Ley de los Sistemas de Ahorro para el
+Retiro; 1, 2 fracción III y 8 primer párrafo del Reglamento Interior de la Comisión Nacional del Sistema de
+Ahorro para el Retiro, y
+                                                 CONSIDERANDO
+    Que la Circular 19-8, “Reglas generales a las que deberá sujetarse la información que las administradoras
+de fondos para el retiro, las sociedades de inversión especializadas de fondos para el retiro, las entidades
+receptoras y las empresas operadoras de la Base de Datos Nacional SAR, entreguen a la Comisión Nacional
+del Sistema de Ahorro para el Retiro” con sus modificaciones y adiciones, tienen por objeto establecer el
+procedimiento y requisitos a los que deberán sujetarse las Administradoras de Fondos para el Retiro,
+Sociedades de Inversión Especializadas de Fondos para el Retiro, Entidades Receptoras y Empresas
+Operadoras de la Base de Datos Nacional SAR, en cuanto a la información que deberán proporcionar a la
+Comisión, para que ésta cuente con los elementos necesarios para supervisar su adecuado funcionamiento;
+    Que para contar con toda la información necesaria para supervisar el funcionamiento de los Participantes
+en los Sistemas de Ahorro para el Retiro, es necesario que se lleven a cabo algunas precisiones en el anexo
+68, con el objeto de facilitar la entrega de información que las Administradoras hacen llegar a la Comisión de
+los depósitos y retiros de Aportaciones de Ahorro Voluntario, y
+    Que con la finalidad de simplificar los envíos de información es necesario precisar los tipos de envíos y las
+rutas que las AFORES deben utilizar, sin que esto afecte el envío habitual de información que se lleva a cabo
+hoy en día, ha tenido a bien expedir las siguientes:
+ MODIFICACIONES A LAS REGLAS GENERALES A LAS QUE DEBERÁ SUJETARSE LA INFORMACIÓN
+    QUE LAS ADMINISTRADORAS DE FONDOS PARA EL RETIRO, LAS SOCIEDADES DE INVERSIÓN
+ ESPECIALIZADAS DE FONDOS PARA EL RETIRO, LAS ENTIDADES RECEPTORAS Y LAS EMPRESAS
+  OPERADORAS DE LA BASE DE DATOS NACIONAL SAR, ENTREGUEN A LA COMISIÓN NACIONAL
+                                 DEL SISTEMA DE AHORRO PARA EL RETIRO
+    ÚNICO.- Se MODIFICA el anexo 68, de la Circular CONSAR 19-8, “Reglas generales a las que deberá
+sujetarse la información que las administradoras de fondos para el retiro, las sociedades de inversión
+especializadas de fondos para el retiro, las entidades receptoras y las empresas operadoras de la Base de
+Datos Nacional SAR, entreguen a la Comisión Nacional del Sistema de Ahorro para el Retiro”, modificada y
+adicionada por las Circulares CONSAR 19-9, CONSAR 19-10, CONSAR 19-11, CONSAR 19-12, CONSAR
+19-13, CONSAR 19-14, CONSAR 19-15, CONSAR 19-16, CONSAR 19-17, CONSAR 19-18, CONSAR 19-19,
+CONSAR 19-20, CONSAR 19-21, CONSAR 19-22, CONSAR 19-23, CONSAR 19-24, CONSAR 19-25,
+CONSAR 19-26 y CONSAR 19-27 publicadas en el Diario Oficial de la Federación los días 18 de agosto de
+2008, 22 de enero de 2010, 2 de julio de 2010, 15 de agosto de 2011, 6 de julio de 2012, 16 de octubre de
+2012, 7 de junio de 2013, 27 de septiembre de 2013, 9 de septiembre de 2014, 17 de agosto de 2015, 6 de
+junio de 2016, 6 de septiembre de 2017, 15 de marzo de 2018, 18 de enero de 2019, 31 de mayo de 2019, 8
+de octubre de 2019, 5 de diciembre de 2019, 17 de diciembre de 2020, 31 de mayo de 2021 y 4 de febrero de
+2022, para quedar en los términos precisados del Anexo 68 de las presentes modificaciones.
+                                                  TRANSITORIAS
+    PRIMERO.- Las presentes modificaciones entrarán en vigor el día 01 de agosto de 2022.
+
+
+
+1
+    Publicada en el Diario Oficial de la Federación el 25 de julio de 2022
+    SEGUNDO.- Con la entrada en vigor de las presentes disposiciones, se abrogan todas aquellas
+disposiciones que contravengan a las presentes.
+    Ciudad de México, a 18 de julio de 2022.- El Presidente de la Comisión Nacional del Sistema de Ahorro
+para el Retiro, Iván Hilmardel Pliego Moreno.- Rúbrica.
+                                                           Anexo 68
+
+
+
+
+                                               DESCRIPCIÓN DEL FORMATO
+
+ Información de Tipo Detalle.- Este archivo contiene la información de los depósitos y retiros de Aportaciones de
+ Ahorro Voluntario
+
+                   PERIODICIDAD DE ENVÍO:                                            PERÍODO DE RECEPCIÓN:
+
+                                                                      El primer día hábil de la semana posterior a la que se
+                            Semanal                                   reporta (Se recibirá información de cada uno de los días
+                                                                      de la semana que se reporta)
+
+
+
+      ENCABEZADO
+
+
+
+                                                          Posición
+  Id       Concepto         Dato   Tipo      Longitud                                        Observaciones
+                                                          De:    A:
+
+                                                                           Identificador de registro   (control   del   sistema).
+  1     Tipo de Registro              N         3         1       3
+                                                                           Constante = “000” 1
+
+                                                                           Identificador de archivo    (control   del   sistema).
+  2     Tipo de Archivo               N         4         4       7
+                                                                           Constante = “0518” 1
+
+                                                                           Clave del Tipo de Entidad que reporta la información,
+                                                                           de acuerdo al Catálogo de Tipos de Entidad del
+  3     Tipo de Entidad               N         3         8      10
+                                                                           Catálogo General Apartado Circular 19 vigente,
+                                                                           Constante = “001”.1
+
+                                                                           Clave de Entidad Afores que reporta la información de
+  4     Entidad                       N         3         11     13        acuerdo al Catálogo de Entidades (AFORES) del
+                                                                           Catálogo General Apartado Circular 19 vigente. 1
+
+        Fecha de envío
+  5                                   F         8         14     21        Fecha de envío del archivo a CONSAR.3
+        de la información
+
+        Tamaño del                                                         Número de caracteres por registro. Constante
+  6                                   N         3         22     24
+        Registro                                                           =“268”.1
+
+        Número de                                                          Número de Registros que contiene el archivo,
+  7                                   N         9         25     33
+        Registros                                                          incluyendo el encabezado. 1
+
+        Espacios en
+  8                                AN          235        34     268 Vacíos. 6
+        blanco
+
+
+
+      DETALLE(S)
+
+
+
+ DETALLE 1: CONTIENE LA INFORMACIÓN DE LOS IMPORTES DE APORTACIÓN VOLUNTARIA RECAUDADOS
+
+                                                              Posición
+  Id       Concepto         Dato      Tipo     Longitud                                       Observaciones
+                                                           De:        A:
+                                             Identificador de registro (control del sistema).
+1    Tipo de registro   N    3    1      3
+                                             Constante = “301”.1
+
+     Clave del Origen                        Ver catálogo de Origen de la Aportación del
+2                       N    2    4      5
+     de la Aportación                        Catálogo General Apartado Circular 19 vigente.1
+
+     Tipo de                                 Ver catálogo Tipo de Aportación del Catálogo
+3                       N    2    6      7
+     Aportación                              General Apartado Circular 19 vigente.1
+
+                                             Ver catálogo de Canal de Solicitud/Operación del
+     Clave del Canal                         Catálogo General Apartado Circular 19 vigente. 1
+4                       N    2    8      9
+     de Operación                            “Deberá indicarse con “00” (NA) cuando la Clave de
+                                             Origen de la Aportación sea 02, 04 y 05”
+
+
+
+                                             Ver catálogo Método de Pago del Catálogo General
+                                             Apartado Circular 19 vigente.1
+5    Tipo de Depósito   N    2    10    11
+                                             “Deberá indicarse con “00” (NA) cuando la Clave de
+                                             Origen de la Aportación sea 02, 04 y 05”
+
+     Fecha de
+                                             Fecha      en   la   que   el   Trabajador       Realizó   la
+6    recepción de la    F    8    12    19
+                                             aportación.3
+     aportación
+
+     Fecha de abono
+                                             Fecha en la que la Administradora recibió el importe
+7    en cuenta de       F    8    20    27
+                                             de la aportación. 3
+     cheques
+
+     Fecha de                                Fecha en la que la Administradora registró los
+8    inversión en la    F    8    28    35   títulos    comprados       en   la    SIEFORE       que    le
+     SIEFORE                                 corresponde al Trabajador. 3
+
+                                             Clave de Tipo de Entidad Siefore del Catálogo de
+     Tipo de Entidad                         Tipos de Entidades del Catálogo General Apartado
+9                       N    3    36    38
+     (SIEFORE)                               Circular 19 vigente. Aplica sólo para claves (2, 3, 4
+                                             y 17). 1
+
+                                             Clave de Entidad Siefore del catálogo de Tipos de
+     Entidad                                 Entidades       Siefores   Básicas,     Complementarias,
+10                      N    3    39    41
+     (SIEFORE)                               Previsión Social y Aportaciones Voluntarias del
+                                             Catálogo General Apartado Circular 19 vigente1.
+
+                                             Clave de Subtipo de Entidades Siefores del
+                                             catálogo        de    Entidades       Siefores     Básicas,
+     Subtipo de
+                                             Complementarias, Previsión Social y Aportaciones
+11   Entidad            N    3    42    44
+                                             Voluntarias del Catálogo General Apartado Circular
+     (SIEFORE)
+                                             19 vigente, que reporta la Información de acuerdo al
+                                             Catálogo de Subtipos de Entidades1.
+
+                                             Número de seguridad social del trabajador. 5 Todos
+12   NSS                AN   11   45    55   los registros deben contener alguno de los campos
+                                             de NSS o CURP
+
+13   CURP               AN   18   56    73   Clave única de registro de población del trabajador.5
+
+14   RFC                AN   13   74    86   Registro Federal de Contribuyentes del trabajador. 5
+
+15   Nombre             AN   40   87    126 Nombre(s) del trabajador. 5
+
+16   Apellido paterno   AN   40   127   166 Apellido paterno del trabajador. 5
+
+17   Apellido materno   AN   40   167   206 Apellido materno del trabajador. 5
+     Fecha              de
+18                                   F        8       207   214 Año, mes y día de nacimiento del trabajador. 3
+     nacimiento
+
+     Monto     de       la
+19                                   N       14,2     215   230 Es el monto recibido de aportaciones voluntarias. 2
+     aportación
+
+     Número de
+20                                   N       9,6      231   245 Número de acciones compradas con la aportación. 2
+     acciones
+
+                                                                  Clave del catálogo de Tipo de Trabajador del
+21   Tipo de trabajador              N        1       246   246
+                                                                  Catálogo General Apartado Circular 19 vigente1.
+
+     Marca de                                                     1: Con Beneficio Fiscal
+22                                   N        1       247   247
+     Beneficio Fiscal                                             2: Sin Beneficio Fiscal1
+
+                                                                  1:SIRI/SUA
+
+                                                                  0: Otro1
+     Medio de
+23                                   N        1       248   248
+     Recaudación                                                  Aquellos recursos o aportaciones abonados a la
+                                                                  subcuenta de Ahorro Solidario Trabajador o Patrón
+                                                                  deberán reportarse con el ID 1 (SIRI/SUA).
+
+                                                                En caso de que el Canal de Operación sea “03
+     Clave del Sub-                                             Redes Comerciales”, Clave del catálogo de Claves
+24   Canal de                        N        3       249   251 de Sub-Canal de Operación del Catálogo General
+     Operación                                                  Apartado Circular 19 vigente. En otro caso, se
+                                                                reportará la clave “000” 1
+
+     Folio de                                                   Folio de Transacción Red Comercial asignado por
+     aportación del                                             el Sub-Canal de Operación. Si el valor de la Clave
+25                                  AN       15       252   266
+     Sub-Canal de                                               del Sub-Canal reportado es ”00” (Ninguna), se
+     Operación                                                  reportará vacío 5
+
+                                                                  Entidad Federativa donde se realiza la aportación.
+                                                                  De acuerdo al Catálogo de Entidades Federativas
+     Entidad                                                      del Catálogo General vigente1
+26                                   N        2       267   268
+     Federativa                                                   En caso de que por cuestiones ajenas a la AFORE
+                                                                  no se cuente con la Entidad Federativa, se
+                                                                  reportará la clave “00” 1
+
+
+
+DETALLE 2: CONTIENE LA INFORMACIÓN DE LOS IMPORTES DE APORTACIONES VOLUNTARIAS RETIRADOS
+
+                                                      Posición
+Id       Concepto            Dato   Tipo   Longitud                                  Observaciones
+                                                      De:   A:
+
+                                                                  Identificador de registro (control del sistema).
+1    Tipo de Registro                N        3        1     3
+                                                                  Constante = “302”. 1
+
+     Tipo de                                                      Ver catálogo Tipo de Aportación del Catálogo
+2                                    N        2        4     5
+     aportación                                                   General Apartado Circular 19 vigente. 1
+
+     Clave del Canal                                              Ver catálogo de Canal de Operación del Catálogo
+3                                    N        2        6     7
+     de Operación                                                 General Apartado Circular 19 vigente. 1
+
+                                                                  Ver catálogo Método de Pago del Catálogo General
+4    Tipo de retiro                  N        2        8     9
+                                                                  Apartado Circular 19 vigente. 1
+
+     Fecha de
+                                                                  Fecha en la que la Administradora recibió la
+5    recepción de la                 F        8       10    17
+                                                                  solicitud de retiro. 3
+     solicitud de retiro
+     Fecha de
+                                                 Fecha en la que la Administradora puso a
+6    disposición de      F     8     18    25
+                                                 disposición del trabajador los recursos solicitados. 3
+     recursos
+
+     Fecha de venta                              Fecha en la que la Administradora vendió las
+7    de las acciones     F     8     26    33    acciones de la Siefore, que correspondan al monto
+     de la SIEFORE                               solicitado. 3
+
+                                                 Clave de Tipo de Entidad Siefore del Catálogo de
+                                                 Tipos de Entidades del Catálogo General Apartado
+     Tipo de Entidad                             Circular 19 vigente. Aplica sólo para claves (2, 3, 4
+8                        N     3     34    36
+     (SIEFORE)                                   y 17). Si el valor de la subcuenta reportada es “03”
+                                                 (Vivienda), entonces el Tipo de Entidad Siefore
+                                                 será “000”. 1
+
+                                                 Clave de Entidad Siefore del catálogo de Tipos de
+                                                 Entidades Siefores Básicas, Complementarias,
+     Entidad                                     Previsión Social y Aportaciones Voluntarias del
+9                        N     3     37    39
+     (SIEFORE)                                   Catálogo General Apartado Circular 19 vigente. Si
+                                                 el valor de la subcuenta reportada es “03”
+                                                 (Vivienda), entonces la Entidad Siefore será “000”. 1
+
+                                                 Clave de Subtipo de Entidades Siefores del
+                                                 catálogo    de    Entidades     Siefores    Básicas,
+                                                 Complementarias, Previsión Social y Aportaciones
+   Subtipo de
+                                                 Voluntarias que reporta la Información de acuerdo
+10 Entidad               N     3     40    42
+                                                 al Catálogo de Subtipos de Entidades, del Catálogo
+   (SIEFORE)
+                                                 General Apartado Circular 19 vigente. Si el valor de
+                                                 la subcuenta reportada es “03” (Vivienda), entonces
+                                                 el Subtipo de Siefore será “000” 1
+
+11 NSS                   AN   11     43    53    Número de seguridad social del trabajador. 5
+
+                                                 Clave única      de   registro   de   población   del
+12 CURP                  AN   18     54    71
+                                                 trabajador.5
+
+13 RFC                   AN   13     72    84    Registro Federal de Contribuyentes del trabajador. 5
+
+14 Nombre                AN   40     85    124   Nombre(s) del trabajador.5
+
+
+
+15 Apellido paterno      AN   40     125   164   Apellido paterno del trabajador. 5
+
+16 Apellido materno      AN   40     165   204   Apellido materno del trabajador. 5
+
+     Fecha de
+17                       F     8     205   212   Año, mes y día de nacimiento del trabajador. 3
+     nacimiento
+
+18 Monto del retiro      N    14,2   213   228   Es el monto puesto a disposición del trabajador. 2
+
+     Número de                                   Número de acciones vendidas correspondiente al
+19                       N    9,6    229   243
+     acciones                                    monto solicitado por el trabajador. 2
+
+                                                 Clave del catálogo de Tipo de Trabajador del
+20 Tipo de trabajador    N     1     244   244
+                                                 Catálogo General Apartado Circular 19 vigente.
+
+                                                 Clave del catálogo de Redes comerciales del
+   Clave del Sub-
+                                                 Catálogo General Apartado Circular 19 vigente. En
+21 Canal de              N     3     245   247
+                                                 caso de que el retiro no se realice a través de un
+   Operación
+                                                 Sub-Canal de Operación, se reportará la clave “00”1
+
+   Folio de retiro del                           Folio del retiro asignado por el Sub-Canal de
+22 Sub-Canal de          AN   15     248   262   Operación. Si el valor de la Clave del Sub-Canal
+   Operación                                     reportado es ”00” (Ninguna), se reportará vacío 5
+
+     Entidad                                     Entidad Federativa donde se realiza el retiro. De
+23                       N     2     263   264
+     Federativa                                  acuerdo al Catálogo de Entidades Federativas del
+                                                                Catálogo General vigente1
+
+                                                                En caso de que por cuestiones ajenas a la AFORE
+                                                                no se cuente con la Entidad Federativa, se
+                                                                reportará la clave “00” 1
+
+      Marca            de                                       1: Con Beneficio Fiscal
+ 24                               N         1       265   265
+      Beneficio Fiscal                                          2: Sin Beneficio Fiscal1
+
+                                                                Ver catálogo de Origen/Retiro de la Aportación del
+                                                                Catálogo General Apartado Circular 19 vigente.1
+                                                                Las únicas claves que se pueden utilizar son:
+
+      Clave del Origen                                          1: Trabajador
+ 25                               N         2       266   267
+      de la Aportación                                          10: Contracargos
+                                                                11: Reclasificación de Aportaciones Obligatoria -
+                                                                AV
+                                                                12: Reclasificación AV - AV
+
+      Espacios en
+ 26                               AN        1       268   268   Vacíos. 6
+      blanco
+
+
+
+      VALIDACIONES GENERALES DEL PROCESO
+
+
+
+   Validaciones para formato de los datos
+   Notas generales para la validación del formato de datos en los archivos.
+    1 Dato numérico entero (cantidades o claves numéricas). Debe estar justificado a la derecha; si la longitud
+
+del dato real es menor a la especificada, se llenarán los espacios vacíos con ceros.
+   2 Dato numérico con decimal (geolocalización). Debe estar justificado a la derecha; si la longitud del dato
+
+real es menor a la especificada, se llenarán los espacios vacíos con ceros. Se omiten signo de pesos, comas
+y puntos decimales. Si la cantidad es negativa el signo ocupará la 1ª posición de la izquierda.
+   3 Fechas. El formato para fecha deberá ser de 8 caracteres numéricos = “AAAAMMDD” donde:
+
+
+         DD = día
+         MM = mes
+         AAAA = año
+   4 Periodo. El formato para periodo (rango de fechas) deberá ser = “AAAAMMDDAAAAMMDD” donde:
+
+
+         DD = día
+         MM = mes
+         AAAA = año
+    El primer bloque de 8 caracteres numéricos representa la fecha inicial del periodo y el segundo la fecha
+final del periodo.
+   5 Dato alfabético. Debe estar justificado a la izquierda, con mayúsculas sin acentos; si la longitud del dato
+
+real es menor a la especificada, se llenarán los espacios vacíos con blancos o espacios; en el caso de existir
+una Ñ debe ser el código ASCII “ALT+0209” de Windows. Todos los caracteres deberán estar en mayúsculas.
+   6 Espacios en Blanco (Vacíos). Sirve para rellenar el espacio sobrante del registro con respecto a la
+
+longitud máxima, esto con el fin de que no contenga información fuera de la especificada.
+
+
+      POLÍTICAS ESPECÍFICAS DEL PROCESO
+
+
+
+   Políticas a seguir en la transmisión de la información
+    La información que será transmitida a la Comisión en base a este formato se sujetará a las siguientes
+políticas:
+   I.     Las entidades responsables de transmitir este formato a la Comisión son las Administradoras
+          (Afores).
+   II.    Los campos NSS y CURP no son obligatorios pero cada aportación debe contener al menos uno de
+          ellos.
+   III.   El nombre que deberá presentar el archivo al ser transmitido a la Comisión es el siguiente;
+  No.       TIPO DE DATO                                         DESCRIPCIÓN
+
+             8 Caracteres     En donde la entidad deberá incluir la Fecha de Envío en que está transmitiendo el
+    1
+              Numéricos       archivo en formato “AAAAMMDD”.
+
+                              Estos representarán la abreviación del Tipo de Entidad que transmite, conforme al
+             2 Caracteres
+    2                         Catálogo de Tipos de Entidad del Catálogo General Apartado Circular 19 vigente.
+             Alfanuméricos
+                              Constante = “AF”.
+
+             3 Caracteres     Los cuáles serán conforme a la Clave de Entidad Afores que se reporta conforme al
+    3
+              Numéricos       Catálogo de entidades del Catálogo General Apartado Circular 19 vigente.
+
+             3 Caracteres     Clave del Proceso Según Catálogo de Procesos definido en el encabezado CLAVE
+    4
+              Numéricos       PROCESO CONSAR).
+
+             5 Caracteres     Número consecutivo empezando en el cero, este número es obligatorio, en caso de que
+    5
+              Numéricos       sea necesario dividir la información en varios archivos.
+
+             3 Caracteres     Clave del formato Según CONSAR (Definido en el encabezado CLAVE FORMATO
+    6
+              Numéricos       CONSAR)
+
+             3 Caracteres
+    7                         Extensión gpg, generada después de encriptar el archivo de origen.
+             Alfanuméricos
+
+  NOTA: La separación entre el paso 1, 2, 3, 4 y 5 serán con un guion bajo, después del paso 5 será
+mediante un signo de punto.
+    Para ejemplificarlo a continuación se presenta el caso en que la Afore XXI - BANORTE envía su
+información a CONSAR a través del archivo de Tipo 0518, el nombre del archivo tiene que ser de la siguiente
+manera:
+
+
+
+
+    La recuperación de los acuses de transmisión se llevará a cabo en la ruta de Recuperación de Acuse, las
+entidades participantes deberán tomar su acuse con el mismo nombre del archivo sin la extensión gpg, solo
+tendrán que agregar el carácter “A” al inicio del nombre del archivo, ejemplo:
+                                     A20220530_AF_530_005_00000.518
+   IV.    Las rutas de envío a CONSAR para producción serán:
+                DIRECTORIO                                               RUTA
+
+           RECEPCIÓN               /export/home/rec/OPERADORA/RECAUD/RECEPCION/
+
+           RETRANSMISIÓN           /export/home/rec/OPERADORA/RECAUD/RETRANSMISION/
+
+           ACUSES                  /export/home/rec/OPERADORA/RECAUD/TRANSMISION/
+V.   Las rutas de envío a CONSAR para pruebas serán:
+          DIRECTORIO                                     RUTA
+
+      RECEPCIÓN             /export/home/rec/OPERADORA/RECAUD/PRUEBAS/RECEPCION/
+
+      ACUSES                /export/home/rec/OPERADORA/RECAUD/PRUEBAS/TRANSMISION/
+
+
+
+                           ___________________________________

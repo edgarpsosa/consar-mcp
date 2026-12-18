@@ -27,7 +27,7 @@ INSTRUCCIONES = (
     "Empieza con search_laws para ubicar la norma y su law_id, o con search_text para buscar por contenido. Lee el texto exacto con resolve_urn antes de citar; "
     "no cites de memoria. Cita siempre norma, unidad y fecha de publicación en el DOF de la compilación. "
     "Las normas que numeran con ordinales (régimen de inversión, circulares) usan unit_id 'disp-4' para la disposición Cuarta; las demás, 'art-30'. "
-    "Los anexos son 'anexo-s-bis'. " + AVISO)
+    "Los anexos son 'anexo-s-bis'. Para saber cuándo y cómo cambió una unidad usa list_editions con unit_id y lee el decreto con resolve_edition. " + AVISO)
 MAX_TEXTO = 60_000
 
 mcp = MCPServer("consar-normativo", title="Normatividad CONSAR", version=__version__, instructions=INSTRUCCIONES, website_url=PORTAL)
@@ -40,7 +40,7 @@ def con():
         if not BASE.exists():
             from .build import construir
             construir()
-        _con = sqlite3.connect(f"file:{BASE}?mode=ro", uri=True, check_same_thread=False)
+        _con = sqlite3.connect(f"file:{BASE}?mode=ro&immutable=1", uri=True, check_same_thread=False)
         _con.row_factory = sqlite3.Row
     return _con
 
@@ -169,12 +169,13 @@ def search_laws(query: Consulta | None = None, tipo: TIPO | None = None, offset:
             identificadores={"articulo": "art-30, art-2-bis", "disposicion (normas con ordinales)": "disp-4 = Cuarta", "transitorio": "trans-<bloque>-<número>; cada modificación publicada es un bloque",
                              "anexo": "anexo-s, anexo-s-bis", "fracción o inciso": "urn:consar:cuf:art-30#fr-I/inc-a"},
             sin_texto=[dict(r_) for r_ in c.execute("select sinor_id, titulo, motivo from sin_texto")],
-            limites=["Sólo la compilación vigente de cada norma; el historial lista las modificaciones con su fecha, sin su texto.",
+            limites=["El texto por unidad es el de la compilación vigente. El historial trae el texto de cada decreto modificatorio y qué unidades tocó, no la norma completa a cada fecha.",
                      "Las notas al pie de la compilación y los números de página se quitan; fórmulas y tablas de los anexos pueden salir desalineadas.",
                      "No incluye criterios del CAR, oficios, ni las disposiciones de Banxico o de la CNBV."],
             ejemplos=[{"tool": "search_text", "arguments": {"query": "instrumentos estructurados límite", "law_id": "ri"}},
                       {"tool": "resolve_urn", "arguments": {"law_id": "cuf", "unit_id": "art-30"}},
-                      {"tool": "citations_to", "arguments": {"law_id": "ri", "unit_id": "anexo-s"}}])
+                      {"tool": "citations_to", "arguments": {"law_id": "ri", "unit_id": "anexo-s"}},
+                      {"tool": "list_editions", "arguments": {"law_id": "cuf", "unit_id": "art-30"}}])
     return r
 
 
@@ -326,15 +327,53 @@ def citations_from(urn: str | None = None, law_id: str | None = None, unit_id: s
 
 
 @mcp.tool(annotations=LECTURA)
-def list_editions(law_id: str) -> dict[str, Any]:
-    """Historial de una norma según el SINOR: la publicación original y cada modificación, con su fecha en el DOF. Sólo metadatos; el texto disponible es el de la compilación vigente."""
+def list_editions(law_id: str, unit_id: str | None = None) -> dict[str, Any]:
+    """Historial de una norma: la publicación original y cada modificación, con su fecha en el DOF y cuántas unidades tocó.
+    Con unit_id devuelve sólo las modificaciones que tocaron ese artículo, disposición o anexo, y si lo modificaron, adicionaron o derogaron.
+    El texto de cada decreto se lee con resolve_edition. La lista de unidades sale de leer por reglas la cláusula del decreto: orienta, no garantiza estar completa."""
+    n, u, _, err = identifica(None, law_id, unit_id)
+    if err:
+        return err
+    c = con()
+    filas = c.execute("select e.*, (select count(*) from ediciones_unidades x where x.law_id=e.law_id and x.asociado_id=e.asociado_id) tocadas from ediciones e "
+                      "where e.law_id=? order by e.fecha_dof, e.asociado_id", (n["law_id"],)).fetchall()
+    acciones = {r_["asociado_id"]: r_["accion"] for r_ in c.execute("select asociado_id, accion from ediciones_unidades where law_id=? and unit_id=?", (n["law_id"], u["unit_id"]))} if u else {}
+    eds = [{k: v for k, v in dict(edition_id=e["asociado_id"], published_at=e["fecha_dof"], kind=e["clase"], titulo=e["titulo"], has_text=e["texto"] is not None,
+                                  units_changed=e["tocadas"] or None, accion=acciones.get(e["asociado_id"]), url=e["liga"]).items() if v is not None}
+           for e in filas if not u or e["asociado_id"] in acciones]
+    r = sobre(law=ficha_norma(n), vigente=dict(published_at=n["fecha_dof"], archivo=n["archivo"]), returned=len(eds), editions=eds)
+    if u:
+        r["unit"] = ficha_unidad(n, u, texto=False)
+        r["hint"] = ("Modificaciones cuya cláusula menciona esta unidad. " if eds else "Ninguna cláusula de modificación menciona esta unidad; puede venir de la publicación original. ") + \
+                    "Lee el decreto con resolve_edition para ver el texto que publicó."
+    else:
+        r["hint"] = f"Lee un decreto con resolve_edition. Los PDF originales se descargan en {PORTAL}."
+    return r
+
+
+@mcp.tool(annotations=LECTURA)
+def resolve_edition(law_id: str, edition_id: int, text_offset: Annotated[int, Field(ge=0, le=5_000_000)] = 0, include_text: bool = True) -> dict[str, Any]:
+    """Texto de una publicación del historial (la original o un decreto modificatorio), su cláusula operativa y las unidades que modificó, adicionó o derogó.
+    El decreto trae sólo lo que cambia, con puntos suspensivos en lo que deja igual; no es una versión completa de la norma a esa fecha. Textos largos se entregan por tramos."""
     n = norma(law_id)
     if not n:
         return falla("norma_no_encontrada", f"No hay norma '{law_id}'.", "search_laws", {"query": law_id})
-    eds = [dict(titulo=e["titulo"], published_at=e["fecha_dof"], sinor_asociado_id=e["asociado_id"], **({"url": e["liga"]} if e["liga"] else {}))
-           for e in con().execute("select * from ediciones where law_id=? order by fecha_dof, asociado_id", (n["law_id"],))]
-    return sobre(law=ficha_norma(n), vigente=dict(published_at=n["fecha_dof"], archivo=n["archivo"]), returned=len(eds), editions=eds,
-                 hint=f"Los PDF de cada modificación se descargan en {PORTAL}.")
+    e = con().execute("select * from ediciones where law_id=? and asociado_id=?", (n["law_id"], edition_id)).fetchone()
+    if not e:
+        return falla("edicion_no_encontrada", f"No hay publicación {edition_id} en el historial de {n['law_id']}.", "list_editions", {"law_id": n["law_id"]})
+    d = dict(edition_id=e["asociado_id"], published_at=e["fecha_dof"], kind=e["clase"], titulo=e["titulo"], has_text=e["texto"] is not None)
+    if e["clausula"]:
+        d["clausula"] = e["clausula"]
+    d["units_changed"] = [dict(unit_id=x["unit_id"], accion=x["accion"], **({"urn": urn(n["law_id"], x["unit_id"])} if x["vigente"] else {"en_compilacion_vigente": False}))
+                          for x in con().execute("select * from ediciones_unidades where law_id=? and asociado_id=? order by rowid", (n["law_id"], edition_id))]
+    if e["texto"] is None:
+        d["hint"] = f"Sin texto: el PDF viene escaneado o es una liga externa. Descárgalo en {e['liga'] or PORTAL}."
+    elif include_text:
+        t = e["texto"]
+        d["text"], d["total_chars"], d["text_offset"] = t[text_offset:text_offset + MAX_TEXTO], len(t), text_offset
+        d["next_text_offset"] = text_offset + MAX_TEXTO if text_offset + MAX_TEXTO < len(t) else None
+        d["sha256_fuente"] = e["sha256"]
+    return sobre(law=ficha_norma(n), edition=d)
 
 
 @mcp.tool(annotations=LECTURA)
